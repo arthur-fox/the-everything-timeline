@@ -36,6 +36,7 @@ import { nepalPolities } from '../src/globe-pack-nepal.js';
 import { indiaPolities } from '../src/globe-pack-india.js';
 import { chinaPolities } from '../src/globe-pack-china.js';
 import { koreaPolities } from '../src/globe-pack-south-korea.js';
+import { japanPolities } from '../src/globe-pack-japan.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -548,6 +549,23 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('balhae', 800, [129.07, 44.13]) && !over('tang-china', 750, [129.07, 44.13]), 'Sanggyeong Balhae, not Tang');
     assert(over('goryeo', 1280, [126.55, 37.97]) && !over('mongol-empire', 1280, [126.55, 37.97]), 'Kaegyeong Goryeo, not the Mongol ring');
     assert(over('joseon', 1780, [129.98, 42.45]) && !over('qing-china', 1780, [129.98, 42.45]), 'the Six Garrisons Joseon, not Qing');
+  }
+  // Day 100: Japan — Wa and Yamato, the Emishi and Hayato, the Northern Fujiwara, the Sengoku daimyo, the unifiers,
+  // Ezo, Matsumae and the Ryukyus, with Heian, Kamakura–Muromachi and Tokugawa redrawn; all off by 1815.
+  assert(gIn('wa-yamatai', 57, 264) && gIn('yamato', 266, 709) && gIn('hayato', 400, 719), 'Wa 57–266, Yamato 266–710, the Hayato to 720');
+  assert(gIn('oshu-fujiwara', 1090, 1188) && gIn('hokuzan', 1314, 1414) && gIn('nanzan', 1314, 1427), 'Northern Fujiwara to 1189, Hokuzan to 1416, Nanzan to 1429');
+  assert(gIn('oda-toyotomi', 1559, 1602) && gIn('go-hojo-clan', 1495, 1589) && gIn('takeda-clan', 1541, 1581), 'Oda–Toyotomi 1559–1603, Go-Hōjō to 1590, Takeda to 1582');
+  assert(idsAt(1000).has('heian-japan') && !idsAt(1190).has('heian-japan') && idsAt(1200).has('kamakura-muromachi') && !idsAt(1575).has('kamakura-muromachi'), 'Heian to 1185, Kamakura–Muromachi to 1573');
+  assert(idsAt(1700).has('tokugawa') && idsAt(1813).has('tokugawa') && idsAt(1700).has('ryukyu-kingdom') && idsAt(1700).has('ainu-ezo'), 'Tokugawa, Ryukyu and Ezo to the 1815 hand-off');
+  assert(japanPolities.every((e) => !idsAt(1815).has(e.id)), 'Japan pack polities off at the 1815 nations hand-off');
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    assert(over('emishi', 750, [141.12, 38.99]) && over('heian-japan', 850, [141.12, 38.99]) && over('oshu-fujiwara', 1150, [141.12, 38.99]) && over('kamakura-muromachi', 1200, [141.12, 38.99]), 'Hiraizumi Emishi, Heian from 803, Northern Fujiwara, then Kamakura');
+    assert(over('kamakura-muromachi', 1400, [138.57, 35.67]) && !over('kamakura-muromachi', 1550, [138.57, 35.67]) && over('takeda-clan', 1550, [138.57, 35.67]), 'Kōfu Muromachi, then the Takeda');
+    assert(over('oda-toyotomi', 1595, [139.15, 35.25]) && over('go-hojo-clan', 1580, [139.15, 35.25]) && over('tokugawa', 1700, [139.15, 35.25]), 'Odawara Go-Hōjō, Toyotomi, then Tokugawa');
+    assert(over('ryukyu-kingdom', 1500, [127.72, 26.22]) && over('nanzan', 1400, [127.68, 26.13]) && over('ryukyu-kingdom', 1450, [127.68, 26.13]), 'Nanzan until 1429, then Ryukyu');
+    assert(over('matsumae-domain', 1700, [140.10, 41.43]) && !over('ainu-ezo', 1700, [140.10, 41.43]) && over('ainu-ezo', 1700, [142.8, 43.3]), 'Matsumae on the Oshima tip, Ainu Ezo beyond');
+    assert(over('ryukyu-kingdom', 1600, [129.49, 28.38]) && over('tokugawa', 1650, [129.49, 28.38]), 'Amami Ryukyu’s until 1609, then Satsuma’s');
   }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);
