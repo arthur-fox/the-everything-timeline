@@ -67,6 +67,7 @@ import { indiaPolities, applyIndiaShapeFixes } from './globe-pack-india.js';
 import { chinaPolities, applyChinaShapeFixes } from './globe-pack-china.js';
 import { koreaPolities, applyKoreaShapeFixes } from './globe-pack-south-korea.js';
 import { japanPolities, applyJapanShapeFixes } from './globe-pack-japan.js';
+import { vietNamPolities, applyVietNamShapeFixes } from './globe-pack-viet-nam.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6624,6 +6625,14 @@ for (const ent of japanPolities) {
   if (i >= 0) spatialEntities[i] = ent;
   else spatialEntities.push(ent);
 }
+// Day 101 — Viet Nam globe refinement (globe-pack-viet-nam.js): Văn Lang, Âu Lạc, Nanyue, the Chinese provinces,
+// the Trưng sisters and Vạn Xuân, Ngô and Đại Cồ Việt, the Ming province, the Later Lê, the Mạc, the restored Lê and
+// the Nguyễn lords, Hà Tiên, the Tây Sơn and Gia Long's Vietnam, with Đại Việt and Champa redrawn (700 BCE–1813).
+for (const ent of vietNamPolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
 
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
@@ -6740,6 +6749,8 @@ applyChinaShapeFixes(spatialEntities);
 applyKoreaShapeFixes(spatialEntities);
 // Day 100 — rings over Japan trimmed off the Japan pack; see globe-pack-japan.js.
 applyJapanShapeFixes(spatialEntities);
+// Day 101 — rings over Viet Nam trimmed off the Viet Nam pack; see globe-pack-viet-nam.js.
+applyVietNamShapeFixes(spatialEntities, resolveRegionRing);
 
 export { peopleEntities, PEOPLE_PACK_IDS, presenceEntities, PRESENCE_PACK_IDS };
 

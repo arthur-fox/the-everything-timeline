@@ -21,6 +21,11 @@
       "color": "#6366F1"
     },
     {
+      "id": "south",
+      "name": "Champa, Funan & the South",
+      "color": "#14B8A6"
+    },
+    {
       "id": "colonial",
       "name": "Colonial & Conflict",
       "color": "#78716C"
@@ -51,6 +56,196 @@
           "start": -700,
           "end": -111
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Đông Sơn culture",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%C3%B4ng_S%C6%A1n_culture"
+        },
+        {
+          "title": "Wikipedia — Đông Sơn drum",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%C3%B4ng_S%C6%A1n_drum"
+        },
+        {
+          "title": "Wikipedia — Hồng Bàng dynasty",
+          "url": "https://en.wikipedia.org/wiki/H%E1%BB%93ng_B%C3%A0ng_dynasty"
+        },
+        {
+          "title": "Wikipedia — Phùng Nguyên culture",
+          "url": "https://en.wikipedia.org/wiki/Ph%C3%B9ng_Nguy%C3%AAn_culture"
+        }
+      ]
+    },
+    {
+      "id": "vn-van-lang",
+      "name": "Văn Lang and the Hùng kings",
+      "start": -700,
+      "end": -258,
+      "region": "ancient",
+      "icon": "🥁",
+      "description": "Vietnamese tradition, written down much later, makes the Hùng kings of Văn Lang the first rulers of the Lạc Việt, with their seat at Phong Châu near Việt Trì. Archaeology shows the Bronze Age Đông Sơn culture of the Red River, Mã and Cả valleys (from about 700 BCE), with its great decorated bronze drums, rice fields and boats; how far a single kingdom ruled it is unknown.",
+      "periods": [
+        {
+          "name": "Early Đông Sơn",
+          "start": -700,
+          "end": -400
+        },
+        {
+          "name": "Late Đông Sơn and the last Hùng kings",
+          "start": -400,
+          "end": -258
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Văn Lang",
+          "url": "https://en.wikipedia.org/wiki/V%C4%83n_Lang"
+        },
+        {
+          "title": "Wikipedia — Hùng king",
+          "url": "https://en.wikipedia.org/wiki/H%C3%B9ng_king"
+        },
+        {
+          "title": "Wikipedia — Đông Sơn culture",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%C3%B4ng_S%C6%A1n_culture"
+        },
+        {
+          "title": "Wikipedia — Lạc Việt",
+          "url": "https://en.wikipedia.org/wiki/L%E1%BA%A1c_Vi%E1%BB%87t"
+        },
+        {
+          "title": "Wikipedia — Phong Châu",
+          "url": "https://en.wikipedia.org/wiki/Phong_Ch%C3%A2u"
+        }
+      ]
+    },
+    {
+      "id": "vn-au-lac",
+      "name": "Âu Lạc and Cổ Loa",
+      "start": -257,
+      "end": -179,
+      "region": "ancient",
+      "icon": "🏯",
+      "description": "An Dương Vương, a leader of the Âu Việt from the north, overthrew the last Hùng king and joined the Âu and Lạc peoples as Âu Lạc. His spiral citadel of Cổ Loa, north of Hà Nội, is the largest pre-modern earthwork in Southeast Asia, with tens of thousands of bronze arrowheads found there. Legend tells of a magic crossbow lost through the betrayal of his daughter Mỵ Châu; in fact Zhao Tuo of Nanyue conquered Âu Lạc around 179 BCE.",
+      "periods": [
+        {
+          "name": "An Dương Vương",
+          "start": -257,
+          "end": -208
+        },
+        {
+          "name": "War with Zhao Tuo",
+          "start": -208,
+          "end": -179
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Âu Lạc",
+          "url": "https://en.wikipedia.org/wiki/%C3%82u_L%E1%BA%A1c"
+        },
+        {
+          "title": "Wikipedia — An Dương Vương",
+          "url": "https://en.wikipedia.org/wiki/An_D%C6%B0%C6%A1ng_V%C6%B0%C6%A1ng"
+        },
+        {
+          "title": "Wikipedia — Cổ Loa Citadel",
+          "url": "https://en.wikipedia.org/wiki/C%E1%BB%95_Loa_Citadel"
+        },
+        {
+          "title": "Wikipedia — Mỵ Châu",
+          "url": "https://en.wikipedia.org/wiki/M%E1%BB%B5_Ch%C3%A2u"
+        },
+        {
+          "title": "Wikipedia — Âu Việt",
+          "url": "https://en.wikipedia.org/wiki/%C3%82u_Vi%E1%BB%87t"
+        }
+      ]
+    },
+    {
+      "id": "vn-nanyue",
+      "name": "Nanyue",
+      "start": -204,
+      "end": -111,
+      "region": "chinese-rule",
+      "icon": "🐉",
+      "description": "After the fall of the Qin, its commander in the south, Zhao Tuo (Triệu Đà), founded Nanyue (Nam Việt) at Panyu (Guangzhou), covering Guangdong and Guangxi. He took Âu Lạc around 179 BCE and ruled the Red River delta as the commanderies of Jiaozhi and Jiuzhen through the Lạc lords. Nanyue accepted Han overlordship but kept its own emperor; when a pro-Han faction was overthrown, Emperor Wu of Han conquered it in 111 BCE.",
+      "periods": [
+        {
+          "name": "Zhao Tuo",
+          "start": -204,
+          "end": -137
+        },
+        {
+          "name": "Zhao Mo to the Han conquest",
+          "start": -137,
+          "end": -111
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Nanyue",
+          "url": "https://en.wikipedia.org/wiki/Nanyue"
+        },
+        {
+          "title": "Wikipedia — Zhao Tuo",
+          "url": "https://en.wikipedia.org/wiki/Zhao_Tuo"
+        },
+        {
+          "title": "Wikipedia — Han conquest of Nanyue",
+          "url": "https://en.wikipedia.org/wiki/Han_conquest_of_Nanyue"
+        },
+        {
+          "title": "Wikipedia — Panyu",
+          "url": "https://en.wikipedia.org/wiki/Panyu"
+        },
+        {
+          "title": "Wikipedia — Jiaozhi",
+          "url": "https://en.wikipedia.org/wiki/Jiaozhi"
+        }
+      ]
+    },
+    {
+      "id": "vn-han-jiaozhi",
+      "name": "Jiaozhi under the Han",
+      "start": -111,
+      "end": 40,
+      "region": "chinese-rule",
+      "icon": "🏛️",
+      "description": "The Han split the conquered south into commanderies: Jiaozhi (the Red River delta), Jiuzhen (Thanh Hóa and Nghệ An) and Rinan (Nhật Nam, the coast south to about Quảng Nam), under the Jiaozhi circuit (Giao Chỉ bộ). At first the Lạc lords kept their lands; governors such as Xi Guang and Ren Yan in the early 1st century CE pushed Chinese law, marriage customs and taxation, and the pressure grew.",
+      "periods": [
+        {
+          "name": "The commanderies",
+          "start": -111,
+          "end": 1
+        },
+        {
+          "name": "Xi Guang and Ren Yan",
+          "start": 1,
+          "end": 40
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Jiaozhi",
+          "url": "https://en.wikipedia.org/wiki/Jiaozhi"
+        },
+        {
+          "title": "Wikipedia — Jiuzhen Commandery",
+          "url": "https://en.wikipedia.org/wiki/Jiuzhen_Commandery"
+        },
+        {
+          "title": "Wikipedia — Rinan Commandery",
+          "url": "https://en.wikipedia.org/wiki/Rinan_Commandery"
+        },
+        {
+          "title": "Wikipedia — Han–Nanyue War",
+          "url": "https://en.wikipedia.org/wiki/Han%E2%80%93Nanyue_War"
+        },
+        {
+          "title": "Wikipedia — First Chinese domination of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/First_Chinese_domination_of_Vietnam"
+        }
       ]
     },
     {
@@ -76,6 +271,377 @@
           "name": "Late Chinese Rule",
           "start": 600,
           "end": 939
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Chinese domination of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Chinese_domination_of_Vietnam"
+        },
+        {
+          "title": "Wikipedia — Jiaozhi",
+          "url": "https://en.wikipedia.org/wiki/Jiaozhi"
+        },
+        {
+          "title": "Wikipedia — Trưng sisters",
+          "url": "https://en.wikipedia.org/wiki/Tr%C6%B0ng_sisters"
+        },
+        {
+          "title": "Wikipedia — Protectorate General to Pacify the South",
+          "url": "https://en.wikipedia.org/wiki/Protectorate_General_to_Pacify_the_South"
+        }
+      ]
+    },
+    {
+      "id": "vn-trung-sisters",
+      "name": "The Trưng sisters",
+      "start": 40,
+      "end": 43,
+      "region": "chinese-rule",
+      "icon": "🐘",
+      "description": "In 40 CE Trưng Trắc, whose husband had been executed by the governor Su Ding, and her sister Trưng Nhị raised the Lạc lords; some 65 citadels across Jiaozhi, Jiuzhen and Rinan joined them and they ruled from Mê Linh. The Han general Ma Yuan returned with a large army, defeated them at Lãng Bạc (42–43) and the sisters died; Ma Yuan then rooted out the Lạc aristocracy and imposed direct Han rule.",
+      "periods": [
+        {
+          "name": "The rising",
+          "start": 40,
+          "end": 42
+        },
+        {
+          "name": "Ma Yuan’s campaign",
+          "start": 42,
+          "end": 43
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Trưng sisters",
+          "url": "https://en.wikipedia.org/wiki/Tr%C6%B0ng_sisters"
+        },
+        {
+          "title": "Wikipedia — Trưng sisters' rebellion",
+          "url": "https://en.wikipedia.org/wiki/Tr%C6%B0ng_sisters%27_rebellion"
+        },
+        {
+          "title": "Wikipedia — Ma Yuan (Han dynasty)",
+          "url": "https://en.wikipedia.org/wiki/Ma_Yuan_(Han_dynasty)"
+        },
+        {
+          "title": "Wikipedia — Mê Linh district",
+          "url": "https://en.wikipedia.org/wiki/M%C3%AA_Linh_district"
+        }
+      ]
+    },
+    {
+      "id": "vn-jiaozhou",
+      "name": "Jiaozhou from Shi Xie to the Southern dynasties",
+      "start": 43,
+      "end": 544,
+      "region": "chinese-rule",
+      "icon": "📜",
+      "description": "Under the Later Han, Wu, Jin and the Southern dynasties the province of Jiaozhou (Giao Châu) was a distant frontier and an entrepôt for the South Seas trade. Shi Xie (Sĩ Nhiếp, 187–226) ruled it almost as a king from Luy Lâu, a centre of Buddhism. Lady Triệu led a rising in Jiuzhen in 248, and the south of Rinan broke away as Lâm Ấp (Champa) from 192; Jiaozhou repeatedly rebelled against weak governors.",
+      "periods": [
+        {
+          "name": "Later Han",
+          "start": 43,
+          "end": 187
+        },
+        {
+          "name": "Shi Xie",
+          "start": 187,
+          "end": 226
+        },
+        {
+          "name": "Wu and Jin",
+          "start": 226,
+          "end": 420
+        },
+        {
+          "name": "Southern dynasties",
+          "start": 420,
+          "end": 544
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Jiaozhou (region)",
+          "url": "https://en.wikipedia.org/wiki/Jiaozhou_(region)"
+        },
+        {
+          "title": "Wikipedia — Shi Xie",
+          "url": "https://en.wikipedia.org/wiki/Shi_Xie"
+        },
+        {
+          "title": "Wikipedia — Lady Triệu",
+          "url": "https://en.wikipedia.org/wiki/Lady_Tri%E1%BB%87u"
+        },
+        {
+          "title": "Wikipedia — Luy Lâu",
+          "url": "https://en.wikipedia.org/wiki/Luy_L%C3%A2u"
+        },
+        {
+          "title": "Wikipedia — Second Chinese domination of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Second_Chinese_domination_of_Vietnam"
+        }
+      ]
+    },
+    {
+      "id": "vn-funan-oc-eo",
+      "name": "Funan and Óc Eo",
+      "start": 68,
+      "end": 550,
+      "region": "south",
+      "icon": "⚓",
+      "description": "Chinese envoys described Funan, a kingdom of the lower Mekong whose rulers claimed descent from the Brahmin Kaundinya and the naga princess Soma. Its port of Óc Eo in An Giang, linked by canals to Angkor Borei, traded Roman coins, Indian beads and Chinese mirrors. Funan declined in the 6th century as Chenla rose; the Mekong delta stayed Khmer land until the 17th century.",
+      "periods": [
+        {
+          "name": "Early Funan",
+          "start": 68,
+          "end": 225
+        },
+        {
+          "name": "Fan Shiman’s maritime power",
+          "start": 225,
+          "end": 480
+        },
+        {
+          "name": "Decline",
+          "start": 480,
+          "end": 550
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Funan",
+          "url": "https://en.wikipedia.org/wiki/Funan"
+        },
+        {
+          "title": "Wikipedia — Óc Eo",
+          "url": "https://en.wikipedia.org/wiki/%C3%93c_Eo"
+        },
+        {
+          "title": "Wikipedia — Óc Eo culture",
+          "url": "https://en.wikipedia.org/wiki/%C3%93c_Eo_culture"
+        },
+        {
+          "title": "Wikipedia — Angkor Borei",
+          "url": "https://en.wikipedia.org/wiki/Angkor_Borei"
+        },
+        {
+          "title": "Wikipedia — Kaundinya I",
+          "url": "https://en.wikipedia.org/wiki/Kaundinya_I"
+        }
+      ]
+    },
+    {
+      "id": "vn-champa",
+      "name": "Champa",
+      "start": 192,
+      "end": 1832,
+      "region": "south",
+      "icon": "🛕",
+      "description": "The Cham kingdoms of the central coast began as Lâm Ấp (Linyi), which broke from Han Rinan in 192. Indianised rulers built the brick temples of Mỹ Sơn and the capitals of Simhapura (Trà Kiệu), Indrapura (Đồng Dương, 875–982) and Vijaya (Chà Bàn, from about 1000); Champa was a federation of regions — Amaravati, Vijaya, Kauthara (Po Nagar) and Panduranga. It fought the Khmer and Đại Việt for centuries, lost Vijaya in 1471 and survived in Panduranga until 1832.",
+      "periods": [
+        {
+          "name": "Lâm Ấp",
+          "start": 192,
+          "end": 875
+        },
+        {
+          "name": "Indrapura",
+          "start": 875,
+          "end": 1000
+        },
+        {
+          "name": "Vijaya",
+          "start": 1000,
+          "end": 1471
+        },
+        {
+          "name": "Panduranga",
+          "start": 1471,
+          "end": 1832
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Champa",
+          "url": "https://en.wikipedia.org/wiki/Champa"
+        },
+        {
+          "title": "Wikipedia — Lâm Ấp",
+          "url": "https://en.wikipedia.org/wiki/L%C3%A2m_%E1%BA%A4p"
+        },
+        {
+          "title": "Wikipedia — Mỹ Sơn Sanctuary",
+          "url": "https://en.wikipedia.org/wiki/M%E1%BB%B9_S%C6%A1n_Sanctuary"
+        },
+        {
+          "title": "Wikipedia — Indrapura (Champa)",
+          "url": "https://en.wikipedia.org/wiki/Indrapura_(Champa)"
+        },
+        {
+          "title": "Wikipedia — Vijaya (Champa)",
+          "url": "https://en.wikipedia.org/wiki/Vijaya_(Champa)"
+        },
+        {
+          "title": "Wikipedia — Panduranga (Champa)",
+          "url": "https://en.wikipedia.org/wiki/Panduranga_(Champa)"
+        },
+        {
+          "title": "Wikipedia — Po Nagar",
+          "url": "https://en.wikipedia.org/wiki/Po_Nagar"
+        }
+      ]
+    },
+    {
+      "id": "vn-van-xuan",
+      "name": "Early Lý and Vạn Xuân",
+      "start": 544,
+      "end": 602,
+      "region": "independence",
+      "icon": "🗡️",
+      "description": "Lý Bí drove out the Liang governor and in 544 proclaimed himself emperor of Vạn Xuân (“Ten Thousand Springs”). The Liang general Chen Baxian defeated him (545–546), but Triệu Quang Phục kept up the resistance from the Dạ Trạch swamp and Lý Phật Tử later ruled from Phong Châu. The Sui general Liu Fang forced Lý Phật Tử to surrender in 602.",
+      "periods": [
+        {
+          "name": "Lý Nam Đế",
+          "start": 544,
+          "end": 548
+        },
+        {
+          "name": "Triệu Quang Phục",
+          "start": 548,
+          "end": 571
+        },
+        {
+          "name": "Lý Phật Tử",
+          "start": 571,
+          "end": 602
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Early Lý dynasty",
+          "url": "https://en.wikipedia.org/wiki/Early_L%C3%BD_dynasty"
+        },
+        {
+          "title": "Wikipedia — Lý Nam Đế",
+          "url": "https://en.wikipedia.org/wiki/L%C3%BD_Nam_%C4%90%E1%BA%BF"
+        },
+        {
+          "title": "Wikipedia — Triệu Việt Vương",
+          "url": "https://en.wikipedia.org/wiki/Tri%E1%BB%87u_Vi%E1%BB%87t_V%C6%B0%C6%A1ng"
+        },
+        {
+          "title": "Wikipedia — Lý Phật Tử",
+          "url": "https://en.wikipedia.org/wiki/L%C3%BD_Ph%E1%BA%ADt_T%E1%BB%AD"
+        },
+        {
+          "title": "Wikipedia — Vạn Xuân",
+          "url": "https://en.wikipedia.org/wiki/V%E1%BA%A1n_Xu%C3%A2n"
+        }
+      ]
+    },
+    {
+      "id": "vn-annan",
+      "name": "Sui and Tang Annan",
+      "start": 602,
+      "end": 905,
+      "region": "chinese-rule",
+      "icon": "🏯",
+      "description": "The Sui and then the Tang ruled the Red River from Tống Bình (Hà Nội); in 679 the Tang made it the Protectorate General to Pacify the South (Annan). Risings broke out under Mai Thúc Loan (722) and Phùng Hưng (c. 766–791), and the Nanzhao kingdom of Yunnan sacked the citadel in 863 until the Tang general Gao Pian retook it (866) and built the walls of Đại La.",
+      "periods": [
+        {
+          "name": "Sui and early Tang",
+          "start": 602,
+          "end": 679
+        },
+        {
+          "name": "Annan Protectorate",
+          "start": 679,
+          "end": 863
+        },
+        {
+          "name": "Nanzhao and Gao Pian",
+          "start": 863,
+          "end": 905
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Protectorate General to Pacify the South",
+          "url": "https://en.wikipedia.org/wiki/Protectorate_General_to_Pacify_the_South"
+        },
+        {
+          "title": "Wikipedia — Mai Thúc Loan",
+          "url": "https://en.wikipedia.org/wiki/Mai_Th%C3%BAc_Loan"
+        },
+        {
+          "title": "Wikipedia — Phùng Hưng",
+          "url": "https://en.wikipedia.org/wiki/Ph%C3%B9ng_H%C6%B0ng"
+        },
+        {
+          "title": "Wikipedia — Gao Pian",
+          "url": "https://en.wikipedia.org/wiki/Gao_Pian"
+        },
+        {
+          "title": "Wikipedia — Đại La",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_La"
+        },
+        {
+          "title": "Wikipedia — Third Chinese domination of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Third_Chinese_domination_of_Vietnam"
+        }
+      ]
+    },
+    {
+      "id": "vn-khuc-ngo",
+      "name": "The Khúc and Ngô Quyền’s victory",
+      "start": 905,
+      "end": 965,
+      "region": "independence",
+      "icon": "⚔️",
+      "description": "As the Tang collapsed, the local Khúc family took over as military governors (905), followed by Dương Đình Nghệ. When the Southern Han sent a fleet to restore Chinese rule, Ngô Quyền planted iron-tipped stakes in the Bạch Đằng river and destroyed it as the tide turned (938). He made himself king at Cổ Loa in 939, ending a thousand years of Chinese rule; after his death (944) his dynasty weakened and broke up among the twelve warlords.",
+      "periods": [
+        {
+          "name": "The Khúc",
+          "start": 905,
+          "end": 931
+        },
+        {
+          "name": "Dương Đình Nghệ and Bạch Đằng",
+          "start": 931,
+          "end": 939
+        },
+        {
+          "name": "The Ngô kings",
+          "start": 939,
+          "end": 965
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Khúc family",
+          "url": "https://en.wikipedia.org/wiki/Kh%C3%BAc_family"
+        },
+        {
+          "title": "Wikipedia — Dương Đình Nghệ",
+          "url": "https://en.wikipedia.org/wiki/D%C6%B0%C6%A1ng_%C4%90%C3%ACnh_Ngh%E1%BB%87"
+        },
+        {
+          "title": "Wikipedia — Ngô Quyền",
+          "url": "https://en.wikipedia.org/wiki/Ng%C3%B4_Quy%E1%BB%81n"
+        },
+        {
+          "title": "Wikipedia — Battle of Bạch Đằng (938)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(938)"
+        },
+        {
+          "title": "Wikipedia — Ngô dynasty",
+          "url": "https://en.wikipedia.org/wiki/Ng%C3%B4_dynasty"
+        },
+        {
+          "title": "Wikipedia — Anarchy of the 12 Warlords",
+          "url": "https://en.wikipedia.org/wiki/Anarchy_of_the_12_Warlords"
         }
       ]
     },
@@ -108,6 +674,605 @@
           "start": 1788,
           "end": 1858
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — History of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/History_of_Vietnam"
+        },
+        {
+          "title": "Wikipedia — Đại Việt",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t"
+        },
+        {
+          "title": "Wikipedia — Lý dynasty",
+          "url": "https://en.wikipedia.org/wiki/L%C3%BD_dynasty"
+        },
+        {
+          "title": "Wikipedia — Trần dynasty",
+          "url": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty"
+        },
+        {
+          "title": "Wikipedia — Later Lê dynasty",
+          "url": "https://en.wikipedia.org/wiki/Later_L%C3%AA_dynasty"
+        },
+        {
+          "title": "Wikipedia — Nguyễn dynasty",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_dynasty"
+        }
+      ]
+    },
+    {
+      "id": "vn-dinh-early-le",
+      "name": "Đinh and Early Lê: Đại Cồ Việt",
+      "start": 966,
+      "end": 1009,
+      "region": "independence",
+      "icon": "🐎",
+      "description": "Đinh Bộ Lĩnh defeated the twelve warlords (966–968), took the title of emperor and named the country Đại Cồ Việt, with its capital at Hoa Lư among the limestone hills of Ninh Bình. After his murder (979) the general Lê Hoàn took the throne, beat a Song invasion (981) and sacked the Cham capital Indrapura (982).",
+      "periods": [
+        {
+          "name": "The twelve warlords",
+          "start": 966,
+          "end": 968
+        },
+        {
+          "name": "Đinh",
+          "start": 968,
+          "end": 980
+        },
+        {
+          "name": "Early Lê",
+          "start": 980,
+          "end": 1009
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Đinh dynasty",
+          "url": "https://en.wikipedia.org/wiki/%C4%90inh_dynasty"
+        },
+        {
+          "title": "Wikipedia — Đinh Bộ Lĩnh",
+          "url": "https://en.wikipedia.org/wiki/%C4%90inh_B%E1%BB%99_L%C4%A9nh"
+        },
+        {
+          "title": "Wikipedia — Early Lê dynasty",
+          "url": "https://en.wikipedia.org/wiki/Early_L%C3%AA_dynasty"
+        },
+        {
+          "title": "Wikipedia — Lê Hoàn",
+          "url": "https://en.wikipedia.org/wiki/L%C3%AA_Ho%C3%A0n"
+        },
+        {
+          "title": "Wikipedia — Hoa Lư Ancient Capital",
+          "url": "https://en.wikipedia.org/wiki/Hoa_L%C6%B0_Ancient_Capital"
+        },
+        {
+          "title": "Wikipedia — Song–Đại Cồ Việt war",
+          "url": "https://en.wikipedia.org/wiki/Song%E2%80%93%C4%90%E1%BA%A1i_C%E1%BB%93_Vi%E1%BB%87t_war"
+        }
+      ]
+    },
+    {
+      "id": "vn-ly",
+      "name": "The Lý dynasty",
+      "start": 1009,
+      "end": 1225,
+      "region": "independence",
+      "icon": "🐉",
+      "description": "Lý Công Uẩn moved the capital to Đại La and renamed it Thăng Long (“Rising Dragon”, 1010). The Lý built a Buddhist and Confucian state — the Temple of Literature (1070) and the first examinations (1075) — and named the country Đại Việt (1054). Lý Thường Kiệt struck into Song China (1075) and held the Như Nguyệt river against the counter-invasion (1077), and the treaty of 1069 took the northern Cham provinces of Bố Chính, Địa Lý and Ma Linh.",
+      "periods": [
+        {
+          "name": "Thăng Long",
+          "start": 1009,
+          "end": 1054
+        },
+        {
+          "name": "Đại Việt and the Song war",
+          "start": 1054,
+          "end": 1127
+        },
+        {
+          "name": "Late Lý",
+          "start": 1127,
+          "end": 1225
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Lý dynasty",
+          "url": "https://en.wikipedia.org/wiki/L%C3%BD_dynasty"
+        },
+        {
+          "title": "Wikipedia — Lý Thái Tổ",
+          "url": "https://en.wikipedia.org/wiki/L%C3%BD_Th%C3%A1i_T%E1%BB%95"
+        },
+        {
+          "title": "Wikipedia — Imperial Citadel of Thăng Long",
+          "url": "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Th%C4%83ng_Long"
+        },
+        {
+          "title": "Wikipedia — Lý Thường Kiệt",
+          "url": "https://en.wikipedia.org/wiki/L%C3%BD_Th%C6%B0%E1%BB%9Dng_Ki%E1%BB%87t"
+        },
+        {
+          "title": "Wikipedia — Song–Đại Việt war",
+          "url": "https://en.wikipedia.org/wiki/Song%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_war"
+        },
+        {
+          "title": "Wikipedia — Temple of Literature, Hanoi",
+          "url": "https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi"
+        }
+      ]
+    },
+    {
+      "id": "vn-nam-tien",
+      "name": "Nam tiến: the march south",
+      "start": 1069,
+      "end": 1757,
+      "region": "south",
+      "icon": "🧭",
+      "description": "Over seven centuries the Vietnamese frontier moved from the Hoành Sơn range to the Gulf of Thailand: the Cham provinces of Bố Chính, Địa Lý and Ma Linh (1069), Ô and Lý (Thuận Hóa, 1306), Quảng Nam and Vijaya (1471), Phú Yên (1611), Kauthara (1653) and Panduranga (as a vassal, 1693–1697), then the Khmer lands of the Mekong delta — Gia Định (1698), Long Hồ (1732) and the Bassac (1757). Settlers, soldier-colonists and Ming refugees followed the conquests.",
+      "periods": [
+        {
+          "name": "Bố Chính to Thuận Hóa",
+          "start": 1069,
+          "end": 1306
+        },
+        {
+          "name": "Quảng Nam and Vijaya",
+          "start": 1306,
+          "end": 1471
+        },
+        {
+          "name": "Phú Yên to Panduranga",
+          "start": 1471,
+          "end": 1697
+        },
+        {
+          "name": "The Mekong delta",
+          "start": 1697,
+          "end": 1757
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Nam tiến",
+          "url": "https://en.wikipedia.org/wiki/Nam_ti%E1%BA%BFn"
+        },
+        {
+          "title": "Wikipedia — History of the Cham–Vietnamese wars",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_Cham%E2%80%93Vietnamese_wars"
+        },
+        {
+          "title": "Wikipedia — Champa–Đại Việt War (1471)",
+          "url": "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)"
+        },
+        {
+          "title": "Wikipedia — Nguyễn lords",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_lords"
+        },
+        {
+          "title": "Wikipedia — Panduranga (Champa)",
+          "url": "https://en.wikipedia.org/wiki/Panduranga_(Champa)"
+        }
+      ]
+    },
+    {
+      "id": "vn-tran-mongols",
+      "name": "The Trần and the Mongol invasions",
+      "start": 1225,
+      "end": 1400,
+      "region": "independence",
+      "icon": "🛡️",
+      "description": "The Trần clan took power by marriage in 1225. Three times the Mongols invaded — in 1258, 1285 and 1287–1288 — and three times the Trần retreated, harried and struck back: Trần Hưng Đạo destroyed the Yuan fleet on the Bạch Đằng in 1288 with the stakes of Ngô Quyền. The marriage of Princess Huyền Trân to the Cham king brought the districts of Ô and Lý (Thuận Hóa, 1306), but Chế Bồng Nga of Champa sacked Thăng Long three times (1371–1383).",
+      "periods": [
+        {
+          "name": "Early Trần",
+          "start": 1225,
+          "end": 1258
+        },
+        {
+          "name": "The Mongol wars",
+          "start": 1258,
+          "end": 1288
+        },
+        {
+          "name": "Thuận Hóa and Chế Bồng Nga",
+          "start": 1288,
+          "end": 1400
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Trần dynasty",
+          "url": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_dynasty"
+        },
+        {
+          "title": "Wikipedia — Mongol invasions of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam"
+        },
+        {
+          "title": "Wikipedia — Trần Hưng Đạo",
+          "url": "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o"
+        },
+        {
+          "title": "Wikipedia — Battle of Bạch Đằng (1288)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(1288)"
+        },
+        {
+          "title": "Wikipedia — Huyền Trân",
+          "url": "https://en.wikipedia.org/wiki/Huy%E1%BB%81n_Tr%C3%A2n"
+        },
+        {
+          "title": "Wikipedia — Chế Bồng Nga",
+          "url": "https://en.wikipedia.org/wiki/Ch%E1%BA%BF_B%E1%BB%93ng_Nga"
+        }
+      ]
+    },
+    {
+      "id": "vn-ho-ming",
+      "name": "The Hồ and the Ming occupation",
+      "start": 1400,
+      "end": 1427,
+      "region": "chinese-rule",
+      "icon": "🏰",
+      "description": "Hồ Quý Ly deposed the Trần (1400), renamed the country Đại Ngu, built the stone citadel of Tây Đô in Thanh Hóa, issued paper money and took Cham land in Quảng Nam (1402). In 1406–1407 the Ming invaded on the pretext of restoring the Trần and annexed the country as the province of Jiaozhi (Giao Chỉ); the Later Trần held out in the south until 1413. Ming rule, with forced labour and the removal of books, provoked Lê Lợi’s rising at Lam Sơn (1418).",
+      "periods": [
+        {
+          "name": "Hồ dynasty",
+          "start": 1400,
+          "end": 1407
+        },
+        {
+          "name": "Ming Jiaozhi and the Later Trần",
+          "start": 1407,
+          "end": 1418
+        },
+        {
+          "name": "Lam Sơn",
+          "start": 1418,
+          "end": 1427
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Hồ dynasty",
+          "url": "https://en.wikipedia.org/wiki/H%E1%BB%93_dynasty"
+        },
+        {
+          "title": "Wikipedia — Hồ Quý Ly",
+          "url": "https://en.wikipedia.org/wiki/H%E1%BB%93_Qu%C3%BD_Ly"
+        },
+        {
+          "title": "Wikipedia — Citadel of the Hồ Dynasty",
+          "url": "https://en.wikipedia.org/wiki/Citadel_of_the_H%E1%BB%93_Dynasty"
+        },
+        {
+          "title": "Wikipedia — Ming–Hồ War",
+          "url": "https://en.wikipedia.org/wiki/Ming%E2%80%93H%E1%BB%93_War"
+        },
+        {
+          "title": "Wikipedia — Fourth Chinese domination of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Fourth_Chinese_domination_of_Vietnam"
+        },
+        {
+          "title": "Wikipedia — Later Trần dynasty",
+          "url": "https://en.wikipedia.org/wiki/Later_Tr%E1%BA%A7n_dynasty"
+        },
+        {
+          "title": "Wikipedia — Lam Sơn uprising",
+          "url": "https://en.wikipedia.org/wiki/Lam_S%C6%A1n_uprising"
+        }
+      ]
+    },
+    {
+      "id": "vn-later-le",
+      "name": "The Later Lê: Lê Lợi to Lê Thánh Tông",
+      "start": 1428,
+      "end": 1527,
+      "region": "independence",
+      "icon": "⚖️",
+      "description": "After ten years of war Lê Lợi destroyed the Ming armies at Chi Lăng and Tốt Động and let them withdraw (1427); he took the throne as Lê Thái Tổ in 1428 and Nguyễn Trãi wrote the Great Proclamation upon the Pacification of the Wu. Lê Thánh Tông (1460–1497) issued the Hồng Đức code, reorganised the provinces, conquered the Cham capital Vijaya (1471) and campaigned into the Lao lands (1479). The dynasty weakened after 1505 until the general Mạc Đăng Dung seized the throne.",
+      "periods": [
+        {
+          "name": "Lê Lợi and Lê Thái Tông",
+          "start": 1428,
+          "end": 1460
+        },
+        {
+          "name": "Lê Thánh Tông",
+          "start": 1460,
+          "end": 1497
+        },
+        {
+          "name": "Decline",
+          "start": 1497,
+          "end": 1527
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Later Lê dynasty",
+          "url": "https://en.wikipedia.org/wiki/Later_L%C3%AA_dynasty"
+        },
+        {
+          "title": "Wikipedia — Lê Lợi",
+          "url": "https://en.wikipedia.org/wiki/L%C3%AA_L%E1%BB%A3i"
+        },
+        {
+          "title": "Wikipedia — Nguyễn Trãi",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Tr%C3%A3i"
+        },
+        {
+          "title": "Wikipedia — Lê Thánh Tông",
+          "url": "https://en.wikipedia.org/wiki/L%C3%AA_Th%C3%A1nh_T%C3%B4ng"
+        },
+        {
+          "title": "Wikipedia — Champa–Đại Việt War (1471)",
+          "url": "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)"
+        }
+      ]
+    },
+    {
+      "id": "vn-mac",
+      "name": "The Mạc and the Southern Court",
+      "start": 1527,
+      "end": 1677,
+      "region": "independence",
+      "icon": "⚔️",
+      "description": "Mạc Đăng Dung took the throne in 1527 and won Ming recognition by ceding border land (1540). Lê loyalists under Nguyễn Kim restored a Lê emperor in the Lao lands (1533) and Thanh Hóa (1543): the Southern Court fought the Mạc Northern Court for sixty years until Trịnh Tùng retook Thăng Long (1592). The Mạc held out in Cao Bằng under Ming and Qing protection until 1677.",
+      "periods": [
+        {
+          "name": "Mạc Đăng Dung",
+          "start": 1527,
+          "end": 1533
+        },
+        {
+          "name": "Southern and Northern Courts",
+          "start": 1533,
+          "end": 1592
+        },
+        {
+          "name": "The Mạc in Cao Bằng",
+          "start": 1592,
+          "end": 1677
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Mạc dynasty",
+          "url": "https://en.wikipedia.org/wiki/M%E1%BA%A1c_dynasty"
+        },
+        {
+          "title": "Wikipedia — Mạc Đăng Dung",
+          "url": "https://en.wikipedia.org/wiki/M%E1%BA%A1c_%C4%90%C4%83ng_Dung"
+        },
+        {
+          "title": "Wikipedia — Southern and Northern Dynasties (Vietnam)",
+          "url": "https://en.wikipedia.org/wiki/Southern_and_Northern_Dynasties_(Vietnam)"
+        },
+        {
+          "title": "Wikipedia — Nguyễn Kim",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Kim"
+        },
+        {
+          "title": "Wikipedia — Trịnh Tùng",
+          "url": "https://en.wikipedia.org/wiki/Tr%E1%BB%8Bnh_T%C3%B9ng"
+        },
+        {
+          "title": "Wikipedia — Cao Bằng",
+          "url": "https://en.wikipedia.org/wiki/Cao_B%E1%BA%B1ng"
+        }
+      ]
+    },
+    {
+      "id": "vn-trinh-nguyen",
+      "name": "Đàng Ngoài and Đàng Trong: the Trịnh–Nguyễn split",
+      "start": 1558,
+      "end": 1777,
+      "region": "independence",
+      "icon": "🧱",
+      "description": "Nguyễn Hoàng was sent to govern Thuận Hóa in 1558 and from 1600 ruled the south as a separate realm, Đàng Trong, from Phú Xuân (Huế), while the Trịnh lords ruled the north, Đàng Ngoài, in the name of the Lê emperors at Thăng Long. Seven wars (1627–1672) failed to break the Nguyễn walls at Đồng Hới; the Gianh river became the border for a century. Both sides traded with the Portuguese, Dutch and Japanese, Hội An flourished, and Alexandre de Rhodes and other missionaries romanised the Vietnamese script.",
+      "periods": [
+        {
+          "name": "Nguyễn Hoàng in Thuận Hóa",
+          "start": 1558,
+          "end": 1627
+        },
+        {
+          "name": "The Trịnh–Nguyễn wars",
+          "start": 1627,
+          "end": 1672
+        },
+        {
+          "name": "The long truce",
+          "start": 1672,
+          "end": 1777
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Trịnh lords",
+          "url": "https://en.wikipedia.org/wiki/Tr%E1%BB%8Bnh_lords"
+        },
+        {
+          "title": "Wikipedia — Nguyễn lords",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_lords"
+        },
+        {
+          "title": "Wikipedia — Trịnh–Nguyễn War",
+          "url": "https://en.wikipedia.org/wiki/Tr%E1%BB%8Bnh%E2%80%93Nguy%E1%BB%85n_War"
+        },
+        {
+          "title": "Wikipedia — Đàng Trong",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%C3%A0ng_Trong"
+        },
+        {
+          "title": "Wikipedia — Đàng Ngoài",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%C3%A0ng_Ngo%C3%A0i"
+        },
+        {
+          "title": "Wikipedia — Gianh River",
+          "url": "https://en.wikipedia.org/wiki/Gianh_River"
+        },
+        {
+          "title": "Wikipedia — Hội An Ancient Town",
+          "url": "https://en.wikipedia.org/wiki/H%E1%BB%99i_An_Ancient_Town"
+        }
+      ]
+    },
+    {
+      "id": "vn-mekong-delta",
+      "name": "The Mekong delta: Prey Nokor to Gia Định",
+      "start": 1623,
+      "end": 1780,
+      "region": "south",
+      "icon": "🌾",
+      "description": "The Khmer port of Prey Nokor let Vietnamese settlers and a Nguyễn customs post in (1623). Ming refugee generals settled at Biên Hòa and Mỹ Tho (1679), and in 1698 Nguyễn Hữu Cảnh organised Gia Định, the future Saigon. The Chinese adventurer Mạc Cửu made Hà Tiên a trading principality under Nguyễn protection (1708); Long Hồ (1732) and the Bassac lands (1757) completed the delta, which Siam and the Khmer kings long disputed.",
+      "periods": [
+        {
+          "name": "Prey Nokor",
+          "start": 1623,
+          "end": 1698
+        },
+        {
+          "name": "Gia Định and Hà Tiên",
+          "start": 1698,
+          "end": 1732
+        },
+        {
+          "name": "Long Hồ and the Bassac",
+          "start": 1732,
+          "end": 1780
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Prey Nokor",
+          "url": "https://en.wikipedia.org/wiki/Prey_Nokor"
+        },
+        {
+          "title": "Wikipedia — Gia Định province",
+          "url": "https://en.wikipedia.org/wiki/Gia_%C4%90%E1%BB%8Bnh_province"
+        },
+        {
+          "title": "Wikipedia — Nguyễn Hữu Cảnh",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_C%E1%BA%A3nh"
+        },
+        {
+          "title": "Wikipedia — Mạc Cửu",
+          "url": "https://en.wikipedia.org/wiki/M%E1%BA%A1c_C%E1%BB%ADu"
+        },
+        {
+          "title": "Wikipedia — Principality of Hà Tiên",
+          "url": "https://en.wikipedia.org/wiki/Principality_of_H%C3%A0_Ti%C3%AAn"
+        },
+        {
+          "title": "Wikipedia — Mạc Thiên Tứ",
+          "url": "https://en.wikipedia.org/wiki/M%E1%BA%A1c_Thi%C3%AAn_T%E1%BB%A9"
+        }
+      ]
+    },
+    {
+      "id": "vn-tay-son",
+      "name": "The Tây Sơn",
+      "start": 1771,
+      "end": 1802,
+      "region": "independence",
+      "icon": "🔥",
+      "description": "Three brothers from Tây Sơn in Bình Định — Nguyễn Nhạc, Nguyễn Huệ and Nguyễn Lữ — rose against the Nguyễn lords in 1771, took Quy Nhơn, Gia Định (1777) and destroyed the lords; Nguyễn Huệ beat a Siamese army at Rạch Gầm–Xoài Mút (1785) and overthrew the Trịnh (1786). Crowned Quang Trung, he routed the Qing army sent to restore the Lê at Đống Đa (1789). After his death (1792) the brothers’ realm fell to Nguyễn Ánh.",
+      "periods": [
+        {
+          "name": "The rising",
+          "start": 1771,
+          "end": 1777
+        },
+        {
+          "name": "Quang Trung",
+          "start": 1777,
+          "end": 1792
+        },
+        {
+          "name": "The fall",
+          "start": 1792,
+          "end": 1802
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Tây Sơn dynasty",
+          "url": "https://en.wikipedia.org/wiki/T%C3%A2y_S%C6%A1n_dynasty"
+        },
+        {
+          "title": "Wikipedia — Tây Sơn rebellion",
+          "url": "https://en.wikipedia.org/wiki/T%C3%A2y_S%C6%A1n_rebellion"
+        },
+        {
+          "title": "Wikipedia — Quang Trung",
+          "url": "https://en.wikipedia.org/wiki/Quang_Trung"
+        },
+        {
+          "title": "Wikipedia — Battle of Rạch Gầm–Xoài Mút",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_R%E1%BA%A1ch_G%E1%BA%A7m%E2%80%93Xo%C3%A0i_M%C3%BAt"
+        },
+        {
+          "title": "Wikipedia — Battle of Ngọc Hồi-Đống Đa",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Ng%E1%BB%8Dc_H%E1%BB%93i-%C4%90%E1%BB%91ng_%C4%90a"
+        },
+        {
+          "title": "Wikipedia — Nguyễn Nhạc",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Nh%E1%BA%A1c"
+        }
+      ]
+    },
+    {
+      "id": "vn-nguyen-dynasty",
+      "name": "Gia Long and the Nguyễn dynasty",
+      "start": 1777,
+      "end": 1858,
+      "region": "independence",
+      "icon": "👑",
+      "description": "Nguyễn Ánh, the last of the Nguyễn lords’ family, held Gia Định from 1788 with French volunteers recruited by Bishop Pigneau de Béhaine, took Phú Xuân (1801) and Thăng Long (1802) and was crowned Gia Long at Huế. The Qing recognised the country as Việt Nam (1804). Minh Mạng (1820–1841) centralised the state, annexed Panduranga (1832), occupied Cambodia and persecuted Christians, which gave France its pretext.",
+      "periods": [
+        {
+          "name": "Nguyễn Ánh in Gia Định",
+          "start": 1777,
+          "end": 1802
+        },
+        {
+          "name": "Gia Long",
+          "start": 1802,
+          "end": 1820
+        },
+        {
+          "name": "Minh Mạng and Thiệu Trị",
+          "start": 1820,
+          "end": 1858
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Nguyễn dynasty",
+          "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_dynasty"
+        },
+        {
+          "title": "Wikipedia — Gia Long",
+          "url": "https://en.wikipedia.org/wiki/Gia_Long"
+        },
+        {
+          "title": "Wikipedia — Pigneau de Behaine",
+          "url": "https://en.wikipedia.org/wiki/Pigneau_de_Behaine"
+        },
+        {
+          "title": "Wikipedia — Minh Mạng",
+          "url": "https://en.wikipedia.org/wiki/Minh_M%E1%BA%A1ng"
+        },
+        {
+          "title": "Wikipedia — Imperial City of Huế",
+          "url": "https://en.wikipedia.org/wiki/Imperial_City_of_Hu%E1%BA%BF"
+        }
       ]
     },
     {
@@ -133,6 +1298,71 @@
           "name": "First Indochina War",
           "start": 1946,
           "end": 1954
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — French Indochina",
+          "url": "https://en.wikipedia.org/wiki/French_Indochina"
+        },
+        {
+          "title": "Wikipedia — Cochinchina Campaign",
+          "url": "https://en.wikipedia.org/wiki/Cochinchina_Campaign"
+        },
+        {
+          "title": "Wikipedia — Japanese occupation of French Indochina",
+          "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_French_Indochina"
+        },
+        {
+          "title": "Wikipedia — First Indochina War",
+          "url": "https://en.wikipedia.org/wiki/First_Indochina_War"
+        },
+        {
+          "title": "Wikipedia — Battle of Điện Biên Phủ",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7"
+        }
+      ]
+    },
+    {
+      "id": "vn-august-revolution",
+      "name": "The August Revolution and Điện Biên Phủ",
+      "start": 1945,
+      "end": 1954,
+      "region": "colonial",
+      "icon": "⭐",
+      "description": "As Japan surrendered, the Việt Minh took power in the August Revolution and Hồ Chí Minh declared the independence of the Democratic Republic of Vietnam in Hà Nội on 2 September 1945. War with returning France began in 1946; Võ Nguyên Giáp’s victory at Điện Biên Phủ (1954) led to the Geneva Accords and the division of the country at the 17th parallel.",
+      "periods": [
+        {
+          "name": "August Revolution",
+          "start": 1945,
+          "end": 1946
+        },
+        {
+          "name": "Resistance war",
+          "start": 1946,
+          "end": 1954
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — August Revolution",
+          "url": "https://en.wikipedia.org/wiki/August_Revolution"
+        },
+        {
+          "title": "Wikipedia — Proclamation of Independence of the Democratic Republic of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Proclamation_of_Independence_of_the_Democratic_Republic_of_Vietnam"
+        },
+        {
+          "title": "Wikipedia — Việt Minh",
+          "url": "https://en.wikipedia.org/wiki/Vi%E1%BB%87t_Minh"
+        },
+        {
+          "title": "Wikipedia — Battle of Điện Biên Phủ",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7"
+        },
+        {
+          "title": "Wikipedia — 1954 Geneva Conference",
+          "url": "https://en.wikipedia.org/wiki/1954_Geneva_Conference"
         }
       ]
     },
@@ -160,6 +1390,76 @@
           "start": 1969,
           "end": 1975
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Vietnam War",
+          "url": "https://en.wikipedia.org/wiki/Vietnam_War"
+        },
+        {
+          "title": "Wikipedia — Geneva Conference (1954)",
+          "url": "https://en.wikipedia.org/wiki/Geneva_Conference_(1954)"
+        },
+        {
+          "title": "Wikipedia — Ngô Đình Diệm",
+          "url": "https://en.wikipedia.org/wiki/Ng%C3%B4_%C4%90%C3%ACnh_Di%E1%BB%87m"
+        },
+        {
+          "title": "Wikipedia — Tet Offensive",
+          "url": "https://en.wikipedia.org/wiki/Tet_Offensive"
+        },
+        {
+          "title": "Wikipedia — Fall of Saigon",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon"
+        }
+      ]
+    },
+    {
+      "id": "vn-tet-fall-of-saigon",
+      "name": "Tết and the fall of Saigon",
+      "start": 1968,
+      "end": 1976,
+      "region": "colonial",
+      "icon": "🚁",
+      "description": "The Tết Offensive (1968) failed militarily but turned American opinion against the war; the Paris Peace Accords (1973) withdrew US forces, and the North’s spring offensive took Saigon on 30 April 1975. The country was formally reunified as the Socialist Republic of Vietnam in 1976.",
+      "periods": [
+        {
+          "name": "Tết",
+          "start": 1968,
+          "end": 1973
+        },
+        {
+          "name": "Paris and the last offensive",
+          "start": 1973,
+          "end": 1975
+        },
+        {
+          "name": "Reunification",
+          "start": 1975,
+          "end": 1976
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Tet Offensive",
+          "url": "https://en.wikipedia.org/wiki/Tet_Offensive"
+        },
+        {
+          "title": "Wikipedia — Paris Peace Accords",
+          "url": "https://en.wikipedia.org/wiki/Paris_Peace_Accords"
+        },
+        {
+          "title": "Wikipedia — 1975 spring offensive",
+          "url": "https://en.wikipedia.org/wiki/1975_spring_offensive"
+        },
+        {
+          "title": "Wikipedia — Fall of Saigon",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon"
+        },
+        {
+          "title": "Wikipedia — Reunification Day",
+          "url": "https://en.wikipedia.org/wiki/Reunification_Day"
+        }
       ]
     },
     {
@@ -180,6 +1480,24 @@
           "name": "Cambodia & Sino-Vietnamese War",
           "start": 1978,
           "end": 1986
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Socialist Republic of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Socialist_Republic_of_Vietnam"
+        },
+        {
+          "title": "Wikipedia — Cambodian–Vietnamese War",
+          "url": "https://en.wikipedia.org/wiki/Cambodian%E2%80%93Vietnamese_War"
+        },
+        {
+          "title": "Wikipedia — Sino-Vietnamese War",
+          "url": "https://en.wikipedia.org/wiki/Sino-Vietnamese_War"
+        },
+        {
+          "title": "Wikipedia — Vietnamese boat people",
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_boat_people"
         }
       ]
     },
@@ -206,6 +1524,24 @@
           "name": "Modern Manufacturing Power",
           "start": 2010,
           "end": 2025
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Đổi Mới",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BB%95i_M%E1%BB%9Bi"
+        },
+        {
+          "title": "Wikipedia — Economy of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Economy_of_Vietnam"
+        },
+        {
+          "title": "Wikipedia — Vietnam–United States relations",
+          "url": "https://en.wikipedia.org/wiki/Vietnam%E2%80%93United_States_relations"
+        },
+        {
+          "title": "Wikipedia — Communist Party of Vietnam",
+          "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Vietnam"
         }
       ]
     }
