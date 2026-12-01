@@ -66,6 +66,7 @@ import { nepalPolities, applyNepalShapeFixes } from './globe-pack-nepal.js';
 import { indiaPolities, applyIndiaShapeFixes } from './globe-pack-india.js';
 import { chinaPolities, applyChinaShapeFixes } from './globe-pack-china.js';
 import { koreaPolities, applyKoreaShapeFixes } from './globe-pack-south-korea.js';
+import { japanPolities, applyJapanShapeFixes } from './globe-pack-japan.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6615,6 +6616,15 @@ for (const ent of koreaPolities) {
   else spatialEntities.push(ent);
 }
 
+// Day 100 — Phase 5 item 7, Japan globe refinement (globe-pack-japan.js): Wa and Yamatai, Yamato, the Emishi
+// and Hayato, the Northern Fujiwara, the Sengoku daimyo, the unifiers, Ezo and Matsumae, the Sanzan and Ryukyu,
+// and Heian, Kamakura–Muromachi and Tokugawa redrawn from the same pieces (57–1813).
+for (const ent of japanPolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
+
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
  * the Delian League" from 478). Entities without `nameAt` always use `name`.
@@ -6728,6 +6738,8 @@ applyIndiaShapeFixes(spatialEntities);
 applyChinaShapeFixes(spatialEntities);
 // Day 99 — rings over Korea and Manchuria trimmed off the South Korea pack; see globe-pack-south-korea.js.
 applyKoreaShapeFixes(spatialEntities);
+// Day 100 — rings over Japan trimmed off the Japan pack; see globe-pack-japan.js.
+applyJapanShapeFixes(spatialEntities);
 
 export { peopleEntities, PEOPLE_PACK_IDS, presenceEntities, PRESENCE_PACK_IDS };
 

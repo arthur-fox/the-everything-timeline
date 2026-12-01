@@ -10,7 +10,7 @@
  * Haiti/Dominican Republic (Day 79, src/globe-pack-haiti-dr.js), Jamaica (Day 80,
  * src/globe-pack-jamaica.js), Guatemala (Day 81, src/globe-pack-guatemala.js), the Mexico refinement (Day 82,
  * src/globe-pack-mexico.js), DR Congo (Day 83, src/globe-pack-dr-congo.js) Angola (Day 84,
- * src/globe-pack-angola.js), Cameroon (Day 85, src/globe-pack-cameroon.js), Chad (Day 86, src/globe-pack-chad.js), Serbia (Day 87, src/globe-pack-serbia.js), Bulgaria (Day 88, src/globe-pack-bulgaria.js), Romania (Day 89, src/globe-pack-romania.js), Croatia (Day 90, src/globe-pack-croatia.js), Albania (Day 91, src/globe-pack-albania.js), the Greece refinement (Day 92, src/globe-pack-greece.js), Pakistan (Day 93, src/globe-pack-pakistan.js), Bangladesh (Day 94, src/globe-pack-bangladesh.js), Sri Lanka (Day 95, src/globe-pack-sri-lanka.js), Nepal (Day 96, src/globe-pack-nepal.js), India (Day 97, src/globe-pack-india.js), the China globe refinement (Day 98, src/globe-pack-china.js) and the South Korea globe refinement (Day 99, src/globe-pack-south-korea.js). Add a pack to PACKS to cover it. `PACK=<country>` checks one
+ * src/globe-pack-angola.js), Cameroon (Day 85, src/globe-pack-cameroon.js), Chad (Day 86, src/globe-pack-chad.js), Serbia (Day 87, src/globe-pack-serbia.js), Bulgaria (Day 88, src/globe-pack-bulgaria.js), Romania (Day 89, src/globe-pack-romania.js), Croatia (Day 90, src/globe-pack-croatia.js), Albania (Day 91, src/globe-pack-albania.js), the Greece refinement (Day 92, src/globe-pack-greece.js), Pakistan (Day 93, src/globe-pack-pakistan.js), Bangladesh (Day 94, src/globe-pack-bangladesh.js), Sri Lanka (Day 95, src/globe-pack-sri-lanka.js), Nepal (Day 96, src/globe-pack-nepal.js), India (Day 97, src/globe-pack-india.js), the China globe refinement (Day 98, src/globe-pack-china.js), the South Korea globe refinement (Day 99, src/globe-pack-south-korea.js) and the Japan globe refinement (Day 100, src/globe-pack-japan.js). Add a pack to PACKS to cover it. `PACK=<country>` checks one
  * pack.
  *  - every ring is closed and does not cross itself;
  *  - shapes stay on land: every vertex is on land or the coast, and ≥97% of an interior grid is
@@ -64,6 +64,7 @@ import { nepalPolities, nepalShapeFixes } from '../src/globe-pack-nepal.js';
 import { indiaPolities, indiaShapeFixes } from '../src/globe-pack-india.js';
 import { chinaPolities, chinaShapeFixes } from '../src/globe-pack-china.js';
 import { koreaPolities, koreaShapeFixes } from '../src/globe-pack-south-korea.js';
+import { japanPolities, japanShapeFixes } from '../src/globe-pack-japan.js';
 import { MERGE_STATS } from '../src/globe-med-pieces.js';
 import { getActiveOverlaysAtYear, getOverlayPolygonFeatures, spatialEntities, resolveRegionRing } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
@@ -3467,6 +3468,110 @@ const PACKS = [
       with: ['zhou-china', 'yan-state', 'qi-state', 'han-china', 'cao-wei', 'western-jin', 'later-zhao', 'former-yan', 'former-qin', 'later-yan', 'northern-yan', 'northern-wei', 'eastern-jin', 'eastern-wei-northern-qi',
         'southern-dynasties', 'sui-dynasty', 'tang-china', 'five-dynasties', 'liao-dynasty', 'song-china', 'jin-dynasty-jurchen', 'mongol-empire', 'yuan-dynasty', 'ming-china', 'later-jin-manchu', 'qing-china',
         'gokturk-khaganate', 'heian-japan', 'kamakura-muromachi', 'tokugawa'],
+      remnants: [],
+    },
+  },
+  {
+    // Day 100 — Japan: Wa and Yamato to the Tokugawa, with Ezo, Matsumae and the Ryukyus. Heian, Kamakura–
+    // Muromachi and Tokugawa are replaced wholesale (same ids); no older ring reached the islands, so nothing is
+    // trimmed, and the notOver tests guard the Mongol, Yuan and Qing rings off Japan and Ezo.
+    country: 'japan',
+    polities: japanPolities,
+    fixes: japanShapeFixes,
+    // Amami Ōshima, Miyako and Ishigaki are only in the close-zoom land.
+    fineLand: true,
+    redrawn: {},
+    trimmed: [],
+    capitals: [
+      ['wa-yamatai', 57, 130.40, 33.59, 'Na (Hakata)'],
+      ['wa-yamatai', 180, 135.84, 34.55, 'Makimuku'],
+      ['yamato', 266, 135.84, 34.55, 'Makimuku'],
+      ['yamato', 538, 135.82, 34.47, 'Asuka'],
+      ['yamato', 694, 135.81, 34.50, 'Fujiwara-kyō'],
+      ['emishi', 400, 141.10, 39.13, 'Isawa'],
+      ['emishi', 801, 141.15, 39.70, 'Morioka'],
+      ['hayato', 400, 130.76, 31.74, 'Kokubu (Ōsumi)'],
+      ['heian-japan', 710, 135.80, 34.69, 'Heijō-kyō (Nara)'],
+      ['heian-japan', 721, 130.52, 33.51, 'Dazaifu'],
+      ['heian-japan', 794, 135.77, 35.01, 'Heian-kyō (Kyoto)'],
+      ['heian-japan', 803, 141.10, 39.13, 'Isawa'],
+      ['oshu-fujiwara', 1090, 141.12, 38.99, 'Hiraizumi'],
+      ['kamakura-muromachi', 1186, 139.55, 35.32, 'Kamakura'],
+      ['kamakura-muromachi', 1336, 135.77, 35.01, 'Kyoto'],
+      ['kamakura-muromachi', 1467, 135.77, 35.01, 'Kyoto'],
+      ['imagawa-clan', 1490, 138.38, 34.98, 'Sunpu'],
+      ['go-hojo-clan', 1495, 139.15, 35.25, 'Odawara'],
+      ['takeda-clan', 1541, 138.57, 35.67, 'Kōfu'],
+      ['uesugi-clan', 1550, 138.23, 37.14, 'Kasugayama'],
+      ['kaga-ikko-ikki', 1546, 136.66, 36.56, 'Oyama Gobō (Kanazawa)'],
+      ['mori-clan', 1555, 132.70, 34.67, 'Yoshida-Kōriyama'],
+      ['otomo-clan', 1550, 131.61, 33.24, 'Funai'],
+      ['shimazu-clan', 1550, 130.56, 31.60, 'Kagoshima'],
+      ['chosokabe-clan', 1575, 133.64, 33.59, 'Okō'],
+      ['tokugawa-ieyasu-domain', 1561, 137.17, 34.95, 'Okazaki'],
+      ['tokugawa-ieyasu-domain', 1583, 138.38, 34.98, 'Sunpu'],
+      ['oda-toyotomi', 1559, 136.85, 35.22, 'Kiyosu'],
+      ['oda-toyotomi', 1580, 136.14, 35.16, 'Azuchi'],
+      ['oda-toyotomi', 1583, 135.52, 34.69, 'Osaka'],
+      ['tokugawa', 1603, 139.76, 35.69, 'Edo'],
+      ['tokugawa', 1611, 129.49, 28.38, 'Naze (Amami)'],
+      ['tokugawa', 1808, 140.73, 41.77, 'Hakodate'],
+      ['ainu-ezo', 1669, 142.36, 42.33, 'Shibuchari'],
+      ['matsumae-domain', 1515, 140.10, 41.43, 'Ōdate (Matsumae)'],
+      ['hokuzan', 1314, 127.93, 26.69, 'Nakijin'],
+      ['nanzan', 1314, 127.68, 26.13, 'Nanzan gusuku'],
+      ['ryukyu-kingdom', 1314, 127.72, 26.25, 'Urasoe'],
+      ['ryukyu-kingdom', 1429, 127.72, 26.22, 'Shuri'],
+      ['ryukyu-kingdom', 1500, 124.16, 24.34, 'Ishigaki'],
+    ],
+    on: {
+      100: ['wa-yamatai'],
+      300: ['yamato'],
+      500: ['yamato', 'emishi', 'hayato'],
+      750: ['heian-japan', 'emishi'],
+      1100: ['heian-japan', 'oshu-fujiwara'],
+      1250: ['kamakura-muromachi', 'ainu-ezo'],
+      1350: ['kamakura-muromachi', 'hokuzan', 'nanzan', 'ryukyu-kingdom', 'ainu-ezo'],
+      1500: ['kamakura-muromachi', 'imagawa-clan', 'go-hojo-clan', 'kaga-ikko-ikki', 'ryukyu-kingdom', 'ainu-ezo'],
+      1560: ['kamakura-muromachi', 'imagawa-clan', 'go-hojo-clan', 'takeda-clan', 'uesugi-clan', 'kaga-ikko-ikki', 'mori-clan', 'otomo-clan', 'shimazu-clan', 'oda-toyotomi', 'matsumae-domain'],
+      1580: ['go-hojo-clan', 'takeda-clan', 'uesugi-clan', 'mori-clan', 'otomo-clan', 'shimazu-clan', 'chosokabe-clan', 'tokugawa-ieyasu-domain', 'oda-toyotomi'],
+      1595: ['oda-toyotomi', 'ryukyu-kingdom', 'matsumae-domain', 'ainu-ezo'],
+      1700: ['tokugawa', 'ryukyu-kingdom', 'matsumae-domain', 'ainu-ezo'],
+      1810: ['tokugawa', 'ryukyu-kingdom', 'ainu-ezo'],
+    },
+    gone: {
+      300: ['wa-yamatai'],
+      712: ['yamato'],
+      722: ['hayato'],
+      1090: ['emishi'],
+      1187: ['heian-japan'],
+      1190: ['oshu-fujiwara'],
+      1420: ['hokuzan'],
+      1430: ['nanzan'],
+      1575: ['kamakura-muromachi', 'imagawa-clan'],
+      1580: ['kaga-ikko-ikki'],
+      1583: ['takeda-clan'],
+      1587: ['otomo-clan'],
+      1588: ['shimazu-clan'],
+      1591: ['go-hojo-clan', 'uesugi-clan', 'mori-clan', 'chosokabe-clan', 'tokugawa-ieyasu-domain'],
+      1604: ['oda-toyotomi'],
+      1808: ['matsumae-domain'],
+      1815: japanPolities.map((e) => e.id),
+    },
+    absent: [],
+    present: [],
+    notOver: [
+      ['mongol-empire', 1281, 130.40, 33.59, 'Hakata (the Kamakura shogunate)'],
+      ['yuan-dynasty', 1330, 129.87, 32.75, 'Hizen (the Kamakura shogunate)'],
+      ['qing-china', 1780, 142.80, 43.30, 'Ezo (the Ainu lands)'],
+      ['qing-china', 1780, 127.72, 26.22, 'Shuri (the Ryukyu Kingdom)'],
+    ],
+    noOverlap: {
+      from: 50,
+      to: 1813,
+      box: [122, 23, 150, 47],
+      planar: true,
+      with: ['silla', 'goryeo', 'joseon', 'tang-china', 'song-china', 'liao-dynasty', 'jin-dynasty-jurchen', 'mongol-empire', 'yuan-dynasty', 'ming-china', 'later-jin-manchu', 'qing-china'],
       remnants: [],
     },
   },
