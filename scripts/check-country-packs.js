@@ -10,7 +10,7 @@
  * Haiti/Dominican Republic (Day 79, src/globe-pack-haiti-dr.js), Jamaica (Day 80,
  * src/globe-pack-jamaica.js), Guatemala (Day 81, src/globe-pack-guatemala.js), the Mexico refinement (Day 82,
  * src/globe-pack-mexico.js), DR Congo (Day 83, src/globe-pack-dr-congo.js) Angola (Day 84,
- * src/globe-pack-angola.js), Cameroon (Day 85, src/globe-pack-cameroon.js), Chad (Day 86, src/globe-pack-chad.js), Serbia (Day 87, src/globe-pack-serbia.js), Bulgaria (Day 88, src/globe-pack-bulgaria.js), Romania (Day 89, src/globe-pack-romania.js), Croatia (Day 90, src/globe-pack-croatia.js), Albania (Day 91, src/globe-pack-albania.js), the Greece refinement (Day 92, src/globe-pack-greece.js), Pakistan (Day 93, src/globe-pack-pakistan.js), Bangladesh (Day 94, src/globe-pack-bangladesh.js), Sri Lanka (Day 95, src/globe-pack-sri-lanka.js), Nepal (Day 96, src/globe-pack-nepal.js), India (Day 97, src/globe-pack-india.js), the China globe refinement (Day 98, src/globe-pack-china.js), the South Korea globe refinement (Day 99, src/globe-pack-south-korea.js), the Japan globe refinement (Day 100, src/globe-pack-japan.js) and the Viet Nam globe refinement (Day 101, src/globe-pack-viet-nam.js). Add a pack to PACKS to cover it. `PACK=<country>` checks one
+ * src/globe-pack-angola.js), Cameroon (Day 85, src/globe-pack-cameroon.js), Chad (Day 86, src/globe-pack-chad.js), Serbia (Day 87, src/globe-pack-serbia.js), Bulgaria (Day 88, src/globe-pack-bulgaria.js), Romania (Day 89, src/globe-pack-romania.js), Croatia (Day 90, src/globe-pack-croatia.js), Albania (Day 91, src/globe-pack-albania.js), the Greece refinement (Day 92, src/globe-pack-greece.js), Pakistan (Day 93, src/globe-pack-pakistan.js), Bangladesh (Day 94, src/globe-pack-bangladesh.js), Sri Lanka (Day 95, src/globe-pack-sri-lanka.js), Nepal (Day 96, src/globe-pack-nepal.js), India (Day 97, src/globe-pack-india.js), the China globe refinement (Day 98, src/globe-pack-china.js), the South Korea globe refinement (Day 99, src/globe-pack-south-korea.js), the Japan globe refinement (Day 100, src/globe-pack-japan.js), the Viet Nam globe refinement (Day 101, src/globe-pack-viet-nam.js) and the Thailand globe refinement (Day 102, src/globe-pack-thailand.js). Add a pack to PACKS to cover it. `PACK=<country>` checks one
  * pack.
  *  - every ring is closed and does not cross itself;
  *  - shapes stay on land: every vertex is on land or the coast, and ≥97% of an interior grid is
@@ -66,6 +66,7 @@ import { chinaPolities, chinaShapeFixes } from '../src/globe-pack-china.js';
 import { koreaPolities, koreaShapeFixes } from '../src/globe-pack-south-korea.js';
 import { japanPolities, japanShapeFixes } from '../src/globe-pack-japan.js';
 import { vietNamPolities, vietNamShapeFixes } from '../src/globe-pack-viet-nam.js';
+import { thailandPolities, thailandShapeFixes } from '../src/globe-pack-thailand.js';
 import { MERGE_STATS } from '../src/globe-med-pieces.js';
 import { getActiveOverlaysAtYear, getOverlayPolygonFeatures, spatialEntities, resolveRegionRing } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
@@ -3700,6 +3701,114 @@ const PACKS = [
       planar: true,
       with: ['zhou-china', 'qin-china', 'han-china', 'southern-dynasties', 'sui-dynasty', 'tang-china', 'five-dynasties', 'southern-han', 'song-china', 'mongol-empire', 'yuan-dynasty', 'ming-china', 'qing-china',
         'nanzhao', 'dali-kingdom', 'lan-xang', 'khmer-empire', 'funan', 'chenla', 'ayutthaya', 'sukhothai', 'lan-na'],
+      remnants: [],
+    },
+  },
+  {
+    // Day 102 — Thailand: Langkasuka to early Rattanakosin, with Dvaravati, Lavo, Haripunchai, Tambralinga, Angkor's
+    // western provinces, Suphannabhumi, Patani and the regimes of 1767. Sukhothai, Ayutthaya and Lan Na are replaced
+    // wholesale (same ids); the Khmer, Chenla, Funan, Srivijaya, Lan Xang and Burmese rings are trimmed back off the
+    // pack's pieces (Lan Xang keeps the Lao plateau, the Burmese rings Mae Hong Son, Srivijaya the isthmus to 1025).
+    country: 'thailand',
+    polities: thailandPolities,
+    fixes: thailandShapeFixes,
+    redrawn: {},
+    trimmed: ['khmer-empire', 'chenla', 'funan', 'srivijaya', 'lan-xang', 'pagan-kingdom', 'ava-kingdom', 'toungoo-dynasty', 'konbaung-dynasty'],
+    capitals: [
+      ['langkasuka', 515, 101.30, 6.75, 'Yarang'],
+      ['dvaravati', 650, 100.06, 13.82, 'Nakhon Pathom'],
+      ['dvaravati', 700, 99.89, 14.37, 'U Thong'],
+      ['lavo', 750, 100.62, 14.80, 'Lavo'],
+      ['haripunchai', 800, 99.01, 18.58, 'Haripunchai (Lamphun)'],
+      ['tambralinga', 1230, 99.96, 8.43, 'Nakhon Si Thammarat'],
+      ['tambralinga', 1290, 99.96, 8.43, 'Nakhon Si Thammarat'],
+      ['khmer-siam', 1100, 102.49, 15.22, 'Phimai'],
+      ['khmer-siam', 1181, 100.62, 14.80, 'Lavo (Lopburi)'],
+      ['lavo-luo-hu', 1289, 100.62, 14.80, 'Lavo'],
+      ['suphannabhumi', 1296, 100.12, 14.47, 'Suphanburi'],
+      ['sukhothai', 1290, 99.82, 17.01, 'Sukhothai'],
+      ['sukhothai', 1378, 99.82, 17.01, 'Sukhothai'],
+      ['sukhothai', 1436, 100.26, 16.82, 'Phitsanulok'],
+      ['lan-na', 1292, 99.01, 18.58, 'Lamphun'],
+      ['lan-na', 1450, 98.98, 18.79, 'Chiang Mai'],
+      ['lan-na', 1775, 99.49, 18.29, 'Lampang'],
+      ['lan-na', 1804, 98.98, 18.79, 'Chiang Mai'],
+      ['ayutthaya', 1351, 100.58, 14.36, 'Ayutthaya'],
+      ['ayutthaya', 1468, 100.26, 16.82, 'Phitsanulok'],
+      ['ayutthaya', 1688, 100.58, 14.36, 'Ayutthaya'],
+      ['pattani', 1584, 101.25, 6.87, 'Patani'],
+      ['chao-phra-fang', 1768, 100.10, 17.62, 'Sawangkhaburi (Fang)'],
+      ['chao-nakhon', 1768, 99.96, 8.43, 'Nakhon Si Thammarat'],
+      ['thonburi', 1767, 102.10, 12.61, 'Chanthaburi'],
+      ['thonburi', 1771, 100.48, 13.72, 'Thonburi'],
+      ['rattanakosin', 1782, 100.50, 13.75, 'Bangkok'],
+      ['rattanakosin', 1813, 100.50, 13.75, 'Bangkok'],
+    ],
+    on: {
+      300: ['langkasuka'],
+      600: ['langkasuka', 'dvaravati'],
+      800: ['langkasuka', 'dvaravati', 'lavo', 'haripunchai'],
+      950: ['langkasuka', 'dvaravati', 'lavo', 'haripunchai', 'khmer-siam'],
+      1100: ['langkasuka', 'haripunchai', 'tambralinga', 'khmer-siam'],
+      1200: ['langkasuka', 'haripunchai', 'tambralinga', 'khmer-siam'],
+      1260: ['langkasuka', 'haripunchai', 'tambralinga', 'khmer-siam', 'lavo-luo-hu', 'suphannabhumi', 'sukhothai'],
+      1350: ['langkasuka', 'tambralinga', 'khmer-siam', 'sukhothai', 'lan-na', 'lavo-luo-hu', 'suphannabhumi'],
+      1380: ['langkasuka', 'tambralinga', 'khmer-siam', 'sukhothai', 'lan-na', 'ayutthaya'],
+      1420: ['tambralinga', 'khmer-siam', 'sukhothai', 'lan-na', 'ayutthaya', 'pattani'],
+      1500: ['lan-na', 'ayutthaya', 'pattani'],
+      1650: ['lan-na', 'ayutthaya', 'pattani'],
+      1768: ['lan-na', 'pattani', 'chao-phra-fang', 'chao-nakhon', 'thonburi'],
+      1778: ['lan-na', 'pattani', 'thonburi'],
+      1800: ['lan-na', 'rattanakosin'],
+      1813: ['lan-na', 'rattanakosin'],
+    },
+    gone: {
+      190: ['langkasuka'],
+      540: ['dvaravati'],
+      1001: ['dvaravati'],
+      1002: ['lavo'],
+      1292: ['haripunchai'],
+      1351: ['lavo-luo-hu', 'suphannabhumi'],
+      1400: ['langkasuka'],
+      1432: ['khmer-siam'],
+      1438: ['sukhothai'],
+      1468: ['tambralinga'],
+      1767: ['ayutthaya'],
+      1771: ['chao-phra-fang', 'chao-nakhon'],
+      1782: ['thonburi'],
+      1786: ['pattani'],
+      1815: thailandPolities.map((e) => e.id),
+    },
+    absent: [],
+    present: [
+      ['khmer-empire', 1200, 'khmer'],
+      ['lan-xang', 1600, 'lanxang'],
+      ['toungoo-dynasty', 1570, 'toungoo'],
+      ['konbaung-dynasty', 1790, 'burma'],
+      ['srivijaya', 850, 'chaiya'],
+    ],
+    notOver: [
+      ['khmer-empire', 1200, 100.62, 14.80, 'Lavo (the Khmer-held Chao Phraya)'],
+      ['khmer-empire', 1350, 102.49, 15.22, 'Phimai'],
+      ['chenla', 700, 102.10, 14.97, 'Khorat'],
+      ['funan', 400, 100.06, 13.82, 'Nakhon Pathom'],
+      ['srivijaya', 850, 101.25, 6.87, 'Pattani (Langkasuka)'],
+      ['lan-xang', 1600, 100.78, 18.78, 'Nan (Lan Na)'],
+      ['lan-xang', 1700, 99.83, 19.91, 'Chiang Rai'],
+      ['pagan-kingdom', 1200, 99.01, 18.58, 'Lamphun (Haripunchai)'],
+      ['ava-kingdom', 1450, 98.98, 18.79, 'Chiang Mai'],
+      ['toungoo-dynasty', 1570, 100.58, 14.36, 'Ayutthaya'],
+      ['toungoo-dynasty', 1600, 98.98, 18.79, 'Chiang Mai'],
+      ['konbaung-dynasty', 1790, 98.98, 18.79, 'Chiang Mai'],
+      ['konbaung-dynasty', 1765, 99.53, 14.02, 'Kanchanaburi'],
+    ],
+    noOverlap: {
+      from: 200,
+      to: 1813,
+      box: [96, 4.5, 107, 21],
+      planar: true,
+      with: ['khmer-empire', 'chenla', 'funan', 'srivijaya', 'lan-xang', 'pagan-kingdom', 'ava-kingdom', 'toungoo-dynasty', 'konbaung-dynasty',
+        'malacca-sultanate', 'dai-viet', 'champa', 'nguyen-lords', 'tay-son', 'nguyen-dynasty', 'ha-tien', 'le-trinh', 'later-le', 'mac-dynasty'],
       remnants: [],
     },
   },

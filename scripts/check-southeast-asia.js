@@ -13,6 +13,7 @@ import { getActiveOverlaysAtYear, entityNameAt, spatialEntities } from '../src/g
 import { civilisations } from '../src/civilisations.js';
 import { philippinesPolities } from '../src/globe-pack-philippines.js';
 import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
+import { thailandPolities } from '../src/globe-pack-thailand.js';
 
 let failed = 0;
 const fail = (m) => {
@@ -66,8 +67,11 @@ const PH = new Map(philippinesPolities.map((e) => [e.id, e]));
 // Day 101: Đại Việt and Champa are redrawn by the Viet Nam pack (globe-pack-viet-nam.js); Đại Việt now ends with
 // the Hồ (1407), and the Later Lê, Lê–Trịnh, Nguyễn lords, Tây Sơn and Nguyễn dynasty carry on from there.
 const VN = new Map(vietNamPolities.map((e) => [e.id, e]));
+// Day 102: Sukhothai, Ayutthaya and Lan Na are redrawn by the Thailand pack (globe-pack-thailand.js); Ayutthaya now
+// ends with its fall (1767), and Thonburi and Rattanakosin carry on from there.
+const TH = new Map(thailandPolities.map((e) => [e.id, e]));
 for (const id of REQUIRED) {
-  const want = PH.get(id) || VN.get(id) || POLS.find((e) => e.id === id);
+  const want = PH.get(id) || VN.get(id) || TH.get(id) || POLS.find((e) => e.id === id);
   if (byId.get(id) !== want) fail(`${id} not wired into spatialEntities`);
 }
 
@@ -80,8 +84,8 @@ const NAMES = [
   ['nguyen-dynasty', 1810, 'Vietnam (Nguyễn)'],
   ['toungoo-dynasty', 1650, 'Restored Toungoo Burma'],
   ['ayutthaya', 1700, 'Ayutthaya'],
-  ['ayutthaya', 1775, 'Siam (Thonburi)'],
-  ['ayutthaya', 1800, 'Siam (Rattanakosin)'],
+  ['thonburi', 1775, 'Siam (Thonburi)'],
+  ['rattanakosin', 1800, 'Siam (Rattanakosin)'],
   ['lan-na', 1600, 'Lan Na (Burmese vassal)'],
   ['lan-xang', 1750, 'Lao kingdoms (Luang Prabang, Vientiane, Champasak)'],
   ['srivijaya', 1200, 'Srivijaya–Malayu (Jambi)'],
@@ -106,7 +110,7 @@ const CAPITALS = [
   ['konbaung-dynasty', 1785, 93.19, 20.6, 'Mrauk U'],
   ['sukhothai', 1290, 99.82, 17.01, 'Sukhothai'],
   ['ayutthaya', 1450, 100.58, 14.36, 'Ayutthaya'],
-  ['ayutthaya', 1800, 100.5, 13.75, 'Bangkok'],
+  ['rattanakosin', 1800, 100.5, 13.75, 'Bangkok'],
   ['lan-na', 1450, 98.98, 18.79, 'Chiang Mai'],
   ['lan-xang', 1560, 102.14, 19.89, 'Luang Prabang'],
   ['lan-xang', 1779, 102.61, 17.97, 'Vientiane'],
@@ -139,7 +143,7 @@ const EXPECT = {
   1370: ['khmer-empire', 'champa', 'dai-viet', 'sukhothai', 'ayutthaya', 'lan-na', 'lan-xang', 'majapahit-empire', 'ava-kingdom'],
   1480: ['champa', 'later-le', 'ava-kingdom', 'ayutthaya', 'lan-na', 'lan-xang', 'majapahit-empire', 'malacca-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'tondo'],
   1640: ['toungoo-dynasty', 'ayutthaya', 'lan-xang', 'mataram-sultanate', 'johor-sultanate', 'aceh-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'maguindanao-sultanate', 'le-trinh', 'nguyen-lords'],
-  1800: ['konbaung-dynasty', 'ayutthaya', 'tay-son', 'nguyen-dynasty', 'champa', 'aceh-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'johor-sultanate'],
+  1800: ['konbaung-dynasty', 'rattanakosin', 'tay-son', 'nguyen-dynasty', 'champa', 'aceh-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'johor-sultanate'],
 };
 const GONE = {
   700: ['funan'],
