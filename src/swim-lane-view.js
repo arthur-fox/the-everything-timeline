@@ -151,9 +151,10 @@ export function drawSwimLaneView(ctx, w, h, viewStart, viewEnd, scrollY, hovered
         roundRect(ctx, bar.xStart, barY, barW, barH, barRadius);
         ctx.fill();
 
-        // Border
-        ctx.strokeStyle = isHovered ? category.color : category.color + theme.barBorderNormal;
-        ctx.lineWidth = isHovered ? 2 : 1;
+        // Border (cradles of civilisation view: highlighted items get a gold edge)
+        const isCradle = Boolean(opts.highlightIds && opts.highlightIds.has(bar.item.id));
+        ctx.strokeStyle = isCradle ? '#E4B556' : isHovered ? category.color : category.color + theme.barBorderNormal;
+        ctx.lineWidth = isCradle ? Math.max(2, 2.5 * s) : isHovered ? 2 : 1;
         roundRect(ctx, bar.xStart, barY, barW, barH, barRadius);
         ctx.stroke();
 

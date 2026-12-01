@@ -41,6 +41,9 @@ function loadGlobeApp() {
   }
   return globeAppPromise;
 }
+// Cradles of civilisation view state (see setCradlesOn): off by default.
+let cradlesOn = false;
+let cradlesPanel = null;
 function globeSet(name, ...args) {
   if (G) return G[name](...args);
   globeCallQueue.push([name, args]);
@@ -51,6 +54,8 @@ import { initSupport } from './support.js';
 import { initShare } from './share.js';
 import { initMobileMenu } from './mobile-menu.js';
 import { initGlobeInfoToggle } from './globe-info-toggle.js';
+import { cradleHighlightSpec, CRADLE_TIMELINE_IDS } from './cradles.js';
+import { initCradlesPanel } from './cradles-ui.js';
 import { confidenceForEntity, confidenceForNationPeriod, CONFIDENCE_LABEL, CONFIDENCE_DRAWING } from './globe-confidence.js';
 
 // ============================================================
@@ -627,6 +632,9 @@ function syncDeepLinkUrl() {
     }
   }
 
+  // Cradles of civilisation view: off unless chosen, so only `cradles=1` is ever written.
+  if (cradlesOn && !compareMode) params.set('cradles', '1');
+
   const qs = params.toString();
   const next = qs
     ? location.pathname + '?' + qs + location.hash
@@ -824,6 +832,8 @@ function applyDeepLinkFromUrl() {
   const migrationsRaw = params.get('migrations');
   const constellationsRaw = params.get('constellations');
   const lidarRaw = params.get('lidar');
+  const cradlesRaw = params.get('cradles');
+  if (cradlesRaw != null && cradlesRaw !== '') setCradlesOn(!/^(0|off|false|no|none)$/i.test(cradlesRaw.trim()), { syncUrl: false });
 
   if (!comparePair && !resolved && !id && (year == null || year === '') && (filtersRaw == null || filtersRaw === '') && (layerRaw == null || layerRaw === '') && (entityRaw == null || entityRaw === '') && (fullscreenRaw == null || fullscreenRaw === '') && (hideRaw == null || hideRaw === '') && (labelsRaw == null || labelsRaw === '') && (certaintyRaw == null || certaintyRaw === '') && (citiesRaw == null || citiesRaw === '') && (eventsRaw == null || eventsRaw === '') && (flowsRaw == null || flowsRaw === '') && (migrationsRaw == null || migrationsRaw === '') && (constellationsRaw == null || constellationsRaw === '') && (lidarRaw == null || lidarRaw === '')) {
     updateActiveViewChrome();
@@ -1260,7 +1270,8 @@ function drawSwimView() {
     state.viewStart, state.viewEnd,
     state.scrollY, state.hoveredItem,
     formatFn, swimScale(),
-    visibleItems, visibleCategories
+    visibleItems, visibleCategories,
+    { highlightIds: cradlesOn ? CRADLE_TIMELINE_IDS : null }
   );
 
   state.hitAreas = result.hitAreas;
@@ -1316,7 +1327,7 @@ function drawCompareView() {
       compareScroll[panel.key], hovered,
       formatYearShort, swimScale(),
       items, categories,
-      { clear: false }
+      { clear: false, highlightIds: cradlesOn ? CRADLE_TIMELINE_IDS : null }
     );
 
     // Offset hit areas into full-canvas coordinates
@@ -1969,6 +1980,38 @@ function renderDetailGlobeLinks(context) {
     wrap.hidden = false;
   }).catch(() => {});
 }
+
+// Cradles of civilisation view (src/cradles.js; state `cradlesOn` near the top): off unless chosen
+// from the key, the toolbar or `?cradles=1`. On, it lights the cradles' existing shapes in gold on the globe (others dimmed),
+// gives their timeline items a gold edge, and opens a panel with dates, sources and jumps.
+function syncCradlesToggleUI() {
+  document.querySelectorAll('.globe-legend-item[data-cradles], #cradles-toggle').forEach((btn) => {
+    btn.setAttribute('aria-pressed', cradlesOn ? 'true' : 'false');
+    btn.classList.toggle('is-active', cradlesOn && btn.id === 'cradles-toggle');
+    if (btn.matches('.globe-legend-item')) btn.title = cradlesOn ? 'Hide the cradles of civilisation' : 'Show the cradles of civilisation';
+  });
+}
+function setCradlesOn(on, { syncUrl = true } = {}) {
+  const next = Boolean(on);
+  if (!cradlesPanel) cradlesPanel = initCradlesPanel({
+    onClose: () => setCradlesOn(false),
+    onGlobe: (c) => goToGlobeLink({ y: c.go.year, lat: c.go.lat, lng: c.go.lng, a: c.go.alt }),
+    onTimeline: (c) => jumpToRelatedTimelineItem(c.timeline.view, c.timeline.id),
+  });
+  if (next === cradlesOn) return;
+  cradlesPanel.setOpen(next);
+  cradlesOn = next;
+  globeSet('setGlobeHighlight', cradlesOn ? cradleHighlightSpec() : null);
+  syncCradlesToggleUI();
+  draw();
+  if (syncUrl) syncDeepLinkUrl();
+}
+document.querySelectorAll('.globe-legend-item[data-cradles], #cradles-toggle').forEach((btn) => {
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setCradlesOn(!cradlesOn);
+  });
+});
 
 function goToGlobeLink(link) {
   if (currentView !== 'globe') switchView('globe');

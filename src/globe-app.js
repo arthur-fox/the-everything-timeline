@@ -9,6 +9,7 @@ export {
   destroyGlobe,
   setGlobeOverlayYear,
   setGlobeSelectedEntity,
+  setGlobeHighlight,
   setOnGlobePolygonClick,
   setGlobeHiddenLayers,
   setGlobeLabelsEnabled,
