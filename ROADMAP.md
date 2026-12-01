@@ -174,6 +174,17 @@ Shipped:
 - Reading list shows icon, name, view, and date; tap to jump (switches view + focuses item); per-item remove + Clear all.
 - Persisted in `localStorage` (`timeline-bookmarks-v1`) on this device — shareable trails deferred.
 
+### Cradles of civilisation view (Arthur, 1 Dec 2026) — done-in-PR
+
+Arthur shared an “Amazing Maps” post: civilisation arose independently in several places rather than spreading out of the Fertile Crescent. A **Cradles** view now shows the primary (“pristine”) cradles together: Mesopotamia (Uruk), Egypt, the Indus Valley (Harappan), China (Erlitou and the Shang, with the Yellow and Yangtze rivers), Mesoamerica (Olmec) and the Andes (Caral–Norte Chico).
+
+- **Off unless chosen:** the globe key's **Cradles** button, the toolbar's **Cradles** button (in the ☰ menu on phones) or `?cradles=1`. Defaults are unchanged.
+- **Globe:** the cradles' existing shapes (`sumerian-city-states`, `ancient-egypt`, `indus-valley-civilisation`, `shang-china`, `olmec`, `norte-chico`) are drawn solid with a gold edge and everything else is dimmed; before the first state shape, the Fertile Crescent, Nile, Yellow River, Yangtze and Mesoamerica presence washes are lit instead. No new geometry.
+- **Timeline:** the cradles' items (Mesopotamia, Ancient Egypt, the Shang, the Olmec, and the Indus, Xia–Shang–Zhou, Caral and Sumer country items) get a gold edge in any view.
+- **Panel:** a short intro, then one card per cradle: start date, one or two lines, the debate, “Show on globe” (flies to a year and place where its shape is drawn) and “Timeline”, and sources. On phones it is a bottom sheet that folds to a pill after a jump.
+- **Honesty:** Egypt is tagged “semi-independent?” (often treated as secondary, given late-Predynastic Mesopotamian contacts); the Caral card gives the c. 3500–2600 BCE range (the app uses 3000 BCE) and the maritime foundations hypothesis; Erlitou-as-Xia is unproven; Olmec “mother culture” is debated; no single year shows all six.
+- **Data / check:** `src/cradles.js` (static, ~8 KB) and `src/cradles-ui.js` / `src/cradles.css`; `scripts/check-cradles.js` (in `npm run validate`) checks that every id and timeline item exists, each card has a date, one or two lines and at least two sources, “Show on globe” lands inside its shape in a drawn year, the Egypt and Caral debates are stated, and the view starts off.
+
 ## Additional ideas to explore later
 
 These ideas may become useful, but they are less essential than search, validation, sources, filters, compare mode, and Globe Mode.
