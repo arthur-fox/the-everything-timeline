@@ -37,6 +37,7 @@ import { indiaPolities } from '../src/globe-pack-india.js';
 import { chinaPolities } from '../src/globe-pack-china.js';
 import { koreaPolities } from '../src/globe-pack-south-korea.js';
 import { japanPolities } from '../src/globe-pack-japan.js';
+import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -566,6 +567,21 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('ryukyu-kingdom', 1500, [127.72, 26.22]) && over('nanzan', 1400, [127.68, 26.13]) && over('ryukyu-kingdom', 1450, [127.68, 26.13]), 'Nanzan until 1429, then Ryukyu');
     assert(over('matsumae-domain', 1700, [140.10, 41.43]) && !over('ainu-ezo', 1700, [140.10, 41.43]) && over('ainu-ezo', 1700, [142.8, 43.3]), 'Matsumae on the Oshima tip, Ainu Ezo beyond');
     assert(over('ryukyu-kingdom', 1600, [129.49, 28.38]) && over('tokugawa', 1650, [129.49, 28.38]), 'Amami Ryukyu’s until 1609, then Satsuma’s');
+  }
+  // Day 101: Viet Nam — Văn Lang and Âu Lạc, Nanyue, the Chinese provinces, the Trưng sisters and Vạn Xuân, Ngô,
+  // Đinh and Early Lê, Đại Việt (Lý–Trần–Hồ), the Ming province, the Later Lê, the Mạc, Trịnh and Nguyễn, Hà Tiên,
+  // the Tây Sơn and the Nguyễn dynasty, with Champa redrawn; all off by 1815.
+  assert(gIn('trung-sisters', 40, 43) && gIn('van-xuan', 544, 602) && gIn('ngo-dynasty', 939, 966), 'Trưng sisters 40–43, Vạn Xuân 544–602, Ngô 939–966');
+  assert(gIn('ming-jiaozhi', 1407, 1427) && gIn('tay-son', 1771, 1801) && gIn('mac-dynasty', 1527, 1676), 'Ming Jiaozhi 1407–27, Tây Sơn 1771–1802, Mạc to 1677');
+  assert(idsAt(1100).has('dai-viet') && !idsAt(1407).has('dai-viet') && idsAt(1450).has('later-le') && idsAt(1810).has('nguyen-dynasty') && idsAt(1810).has('champa'), 'Đại Việt to the Hồ, Later Lê, Nguyễn and Champa to the hand-off');
+  assert(vietNamPolities.every((e) => !idsAt(1815).has(e.id)), 'Viet Nam pack polities off at the 1815 nations hand-off');
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    const LUY = [106.07, 21.04], HUE = [107.59, 16.46], VIJ = [109.11, 13.87], GD = [106.70, 10.78];
+    assert(over('nanyue', -150, LUY) && over('han-jiaozhi', 0, LUY) && !over('han-china', -150, [113.26, 23.13]), 'Luy Lâu Nanyue’s, then Han Jiaozhi; Panyu not Han before 111 BCE');
+    assert(over('champa', 1200, HUE) && !over('champa', 1350, HUE) && over('dai-viet', 1350, HUE), 'Huế Cham until 1306, then Trần');
+    assert(over('champa', 1450, VIJ) && over('later-le', 1480, VIJ) && over('ming-jiaozhi', 1415, [105.85, 21.03]), 'Vijaya Cham until 1471; Ming Đông Quan');
+    assert(over('le-trinh', 1650, [105.85, 21.03]) && over('nguyen-lords', 1650, HUE) && over('nguyen-lords', 1720, GD) && over('nguyen-dynasty', 1795, GD), 'Trịnh Thăng Long, Nguyễn Huế and Gia Định');
   }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);

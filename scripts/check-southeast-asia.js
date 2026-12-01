@@ -12,6 +12,7 @@ import { southeastAsiaPolities as POLS } from '../src/globe-southeast-asia.js';
 import { getActiveOverlaysAtYear, entityNameAt, spatialEntities } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
 import { philippinesPolities } from '../src/globe-pack-philippines.js';
+import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
 
 let failed = 0;
 const fail = (m) => {
@@ -62,8 +63,11 @@ const byId = new Map(spatialEntities.map((e) => [e.id, e]));
 // Day 71: Tondo, Sulu and Maguindanao are redrawn by the Philippines pack (globe-pack-philippines.js,
 // checked in check-country-packs.js); the capital and on/gone checks below run on the wired shapes.
 const PH = new Map(philippinesPolities.map((e) => [e.id, e]));
+// Day 101: Đại Việt and Champa are redrawn by the Viet Nam pack (globe-pack-viet-nam.js); Đại Việt now ends with
+// the Hồ (1407), and the Later Lê, Lê–Trịnh, Nguyễn lords, Tây Sơn and Nguyễn dynasty carry on from there.
+const VN = new Map(vietNamPolities.map((e) => [e.id, e]));
 for (const id of REQUIRED) {
-  const want = PH.get(id) || POLS.find((e) => e.id === id);
+  const want = PH.get(id) || VN.get(id) || POLS.find((e) => e.id === id);
   if (byId.get(id) !== want) fail(`${id} not wired into spatialEntities`);
 }
 
@@ -72,8 +76,8 @@ const NAMES = [
   ['champa', 1500, 'Champa (Panduranga)'],
   ['dai-viet', 1100, 'Đại Việt (Lý)'],
   ['dai-viet', 1300, 'Đại Việt (Trần)'],
-  ['dai-viet', 1450, 'Đại Việt (Lê)'],
-  ['dai-viet', 1810, 'Vietnam (Nguyễn)'],
+  ['later-le', 1450, 'Đại Việt (Lê)'],
+  ['nguyen-dynasty', 1810, 'Vietnam (Nguyễn)'],
   ['toungoo-dynasty', 1650, 'Restored Toungoo Burma'],
   ['ayutthaya', 1700, 'Ayutthaya'],
   ['ayutthaya', 1775, 'Siam (Thonburi)'],
@@ -95,7 +99,7 @@ const CAPITALS = [
   ['khmer-empire', 1200, 103.87, 13.41, 'Angkor'],
   ['champa', 1000, 109.11, 13.87, 'Vijaya'],
   ['dai-viet', 1010, 105.85, 21.03, 'Thăng Long'],
-  ['dai-viet', 1802, 107.59, 16.46, 'Huế'],
+  ['nguyen-dynasty', 1802, 107.59, 16.46, 'Huế'],
   ['pagan-kingdom', 1100, 94.86, 21.17, 'Pagan'],
   ['ava-kingdom', 1450, 95.98, 21.85, 'Ava'],
   ['toungoo-dynasty', 1570, 96.48, 17.33, 'Pegu'],
@@ -133,9 +137,9 @@ const EXPECT = {
   750: ['chenla', 'champa', 'srivijaya', 'medang-kingdom'],
   1200: ['khmer-empire', 'champa', 'dai-viet', 'pagan-kingdom', 'srivijaya', 'tondo'],
   1370: ['khmer-empire', 'champa', 'dai-viet', 'sukhothai', 'ayutthaya', 'lan-na', 'lan-xang', 'majapahit-empire', 'ava-kingdom'],
-  1480: ['champa', 'dai-viet', 'ava-kingdom', 'ayutthaya', 'lan-na', 'lan-xang', 'majapahit-empire', 'malacca-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'tondo'],
-  1640: ['toungoo-dynasty', 'ayutthaya', 'lan-xang', 'mataram-sultanate', 'johor-sultanate', 'aceh-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'maguindanao-sultanate', 'dai-viet'],
-  1800: ['konbaung-dynasty', 'ayutthaya', 'dai-viet', 'champa', 'aceh-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'johor-sultanate'],
+  1480: ['champa', 'later-le', 'ava-kingdom', 'ayutthaya', 'lan-na', 'lan-xang', 'majapahit-empire', 'malacca-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'tondo'],
+  1640: ['toungoo-dynasty', 'ayutthaya', 'lan-xang', 'mataram-sultanate', 'johor-sultanate', 'aceh-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'maguindanao-sultanate', 'le-trinh', 'nguyen-lords'],
+  1800: ['konbaung-dynasty', 'ayutthaya', 'tay-son', 'nguyen-dynasty', 'champa', 'aceh-sultanate', 'brunei-sultanate', 'sulu-sultanate', 'johor-sultanate'],
 };
 const GONE = {
   700: ['funan'],
