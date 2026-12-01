@@ -1338,6 +1338,37 @@ export const CITIES = [
   C('ha-tien', 10.39, 104.49, 4, 1700, null, 'Hà Tiên'),
   C('my-tho', 10.36, 106.36, 4, 1679, null, 'Mỹ Tho'),
   C('bien-hoa', 10.95, 106.82, 4, 1679, null, 'Biên Hòa'),
+  // Day 102 — Thailand globe refinement (globe-pack-thailand.js): the Dvaravati and Mon towns, the Khmer and early
+  // Thai capitals, the north, the isthmus ports and Patani (Ayutthaya, Sukhothai, Bangkok, Thonburi and Chiang Mai
+  // already exist).
+  C('ban-chiang', 17.41, 103.24, 4, -1500, 200, 'Ban Chiang'),
+  C('yarang', 6.75, 101.30, 4, 200, 1400, 'Langkasuka (Yarang)'),
+  C('nakhon-pathom', 13.82, 100.06, 3, 550, null, 'Nakhon Pathom', { ranks: [[1000, 4]] }),
+  C('u-thong', 14.37, 99.89, 4, 550, 1100, 'U Thong'),
+  C('khu-bua', 13.48, 99.83, 4, 650, 1000, 'Khu Bua'),
+  C('si-thep', 15.47, 101.15, 4, 650, 1200, 'Si Thep'),
+  C('lopburi', 14.80, 100.62, 3, 650, null, 'Lavo', 1351, 'Lopburi', { ranks: [[1351, 4], [1656, 3], [1688, 4]] }),
+  C('lamphun', 18.58, 99.01, 3, 750, null, 'Haripunchai', 1292, 'Lamphun', { ranks: [[1292, 4]] }),
+  C('lampang', 18.29, 99.49, 4, 800, null, 'Khelang', 1300, 'Lampang'),
+  C('chaiya', 9.38, 99.20, 4, 775, null, 'Chaiya'),
+  C('nakhon-si-thammarat', 8.43, 99.96, 3, 775, null, 'Tambralinga', 1290, 'Nakhon Si Thammarat', { ranks: [[1468, 4]] }),
+  C('phimai', 15.22, 102.49, 3, 1000, null, 'Phimai', { ranks: [[1431, 4]] }),
+  C('phetchaburi', 13.11, 99.95, 4, 1100, null, 'Phetchaburi'),
+  C('phayao', 19.17, 99.90, 4, 1096, null, 'Phayao'),
+  C('phrae', 18.14, 100.14, 4, 1200, null, 'Phrae'),
+  C('suphan-buri', 14.47, 100.12, 4, 1240, null, 'Suphannabhumi', 1351, 'Suphanburi'),
+  C('si-satchanalai', 17.43, 99.79, 4, 1250, 1600, 'Si Satchanalai'),
+  C('chiang-rai', 19.91, 99.83, 4, 1262, null, 'Chiang Rai'),
+  C('wiang-kum-kam', 18.75, 99.00, 4, 1286, 1558, 'Wiang Kum Kam'),
+  C('phitsanulok', 16.82, 100.26, 4, 1300, null, 'Song Khwae', 1463, 'Phitsanulok', { ranks: [[1463, 3], [1488, 4]] }),
+  C('sawangkhaburi', 17.62, 100.10, 4, 1300, null, 'Sawangkhaburi (Fang)', 1915, 'Uttaradit'),
+  C('chiang-saen', 20.27, 100.08, 4, 1328, null, 'Chiang Saen'),
+  C('kamphaeng-phet', 16.48, 99.52, 4, 1350, null, 'Kamphaeng Phet'),
+  C('chanthaburi', 12.61, 102.10, 4, 1350, null, 'Chanthaburi'),
+  C('nan', 18.78, 100.78, 4, 1368, null, 'Nan'),
+  C('patani', 6.87, 101.25, 3, 1400, null, 'Patani', { ranks: [[1786, 4]] }),
+  C('songkhla', 7.20, 100.60, 4, 1600, null, 'Singora', 1842, 'Songkhla'),
+  C('nakhon-ratchasima', 14.97, 102.10, 4, 1656, null, 'Nakhon Ratchasima (Khorat)'),
 ];
 
 

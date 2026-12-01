@@ -38,6 +38,7 @@ import { chinaPolities } from '../src/globe-pack-china.js';
 import { koreaPolities } from '../src/globe-pack-south-korea.js';
 import { japanPolities } from '../src/globe-pack-japan.js';
 import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
+import { thailandPolities } from '../src/globe-pack-thailand.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -582,6 +583,21 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('champa', 1200, HUE) && !over('champa', 1350, HUE) && over('dai-viet', 1350, HUE), 'Huế Cham until 1306, then Trần');
     assert(over('champa', 1450, VIJ) && over('later-le', 1480, VIJ) && over('ming-jiaozhi', 1415, [105.85, 21.03]), 'Vijaya Cham until 1471; Ming Đông Quan');
     assert(over('le-trinh', 1650, [105.85, 21.03]) && over('nguyen-lords', 1650, HUE) && over('nguyen-lords', 1720, GD) && over('nguyen-dynasty', 1795, GD), 'Trịnh Thăng Long, Nguyễn Huế and Gia Định');
+  }
+  // Day 102: Thailand — Langkasuka, Dvaravati, Lavo, Haripunchai, Tambralinga, Angkor's western provinces, Lavo and
+  // Suphannabhumi, Patani, the regimes of 1767, Thonburi and Rattanakosin, with Sukhothai, Ayutthaya and Lan Na
+  // redrawn; all off by 1815.
+  assert(gIn('dvaravati', 550, 999) && gIn('ayutthaya', 1351, 1766) && gIn('thonburi', 1767, 1781), 'Dvaravati 550–1000, Ayutthaya 1351–1767, Thonburi 1767–1782');
+  assert(gIn('sukhothai', 1238, 1437) && gIn('haripunchai', 750, 1291) && gIn('khmer-siam', 900, 1431), 'Sukhothai 1238–1438, Haripunchai to 1292, Angkor in Siam to 1431');
+  assert(idsAt(1350).has('sukhothai') && idsAt(1350).has('lan-na') && idsAt(1360).has('ayutthaya') && idsAt(1800).has('rattanakosin') && !idsAt(1800).has('ayutthaya'), 'Sukhothai, Lan Na and Ayutthaya together; Rattanakosin after Ayutthaya');
+  assert(thailandPolities.every((e) => !idsAt(1815).has(e.id)), 'Thailand pack polities off at the 1815 nations hand-off');
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    const LOP = [100.62, 14.80], CM = [98.98, 18.79], AYU = [100.58, 14.36], PAT = [101.25, 6.87];
+    assert(over('khmer-siam', 1200, LOP) && !over('khmer-empire', 1200, LOP) && over('lavo', 800, LOP) && over('ayutthaya', 1400, LOP), 'Lavo Mon, then Angkor’s, then Ayutthaya’s');
+    assert(over('haripunchai', 1100, [99.01, 18.58]) && over('lan-na', 1450, CM) && !over('toungoo-dynasty', 1600, CM) && !over('konbaung-dynasty', 1790, CM), 'Haripunchai, then Lan Na; Burmese rings off Chiang Mai');
+    assert(over('ayutthaya', 1570, AYU) && !over('toungoo-dynasty', 1570, AYU) && over('thonburi', 1775, [100.48, 13.72]) && over('rattanakosin', 1800, AYU), 'Ayutthaya under Toungoo, then Thonburi and Rattanakosin');
+    assert(over('langkasuka', 1000, PAT) && over('pattani', 1600, PAT) && over('rattanakosin', 1800, PAT) && !over('srivijaya', 850, PAT), 'Pattani Langkasuka, Patani, then Siam’s from 1786');
   }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);

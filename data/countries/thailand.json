@@ -16,6 +16,16 @@
       "color": "#C084FC"
     },
     {
+      "id": "lanna",
+      "name": "Lan Na & the North",
+      "color": "#84CC16"
+    },
+    {
+      "id": "south",
+      "name": "The South: Tambralinga & Patani",
+      "color": "#14B8A6"
+    },
+    {
       "id": "chakri",
       "name": "Chakri Dynasty",
       "color": "#3B82F6"
@@ -56,6 +66,331 @@
           "start": 1000,
           "end": 1238
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Ban Chiang",
+          "url": "https://en.wikipedia.org/wiki/Ban_Chiang"
+        },
+        {
+          "title": "Wikipedia — Dvaravati",
+          "url": "https://en.wikipedia.org/wiki/Dvaravati"
+        },
+        {
+          "title": "Wikipedia — Mon people",
+          "url": "https://en.wikipedia.org/wiki/Mon_people"
+        },
+        {
+          "title": "Wikipedia — Khmer Empire",
+          "url": "https://en.wikipedia.org/wiki/Khmer_Empire"
+        }
+      ]
+    },
+    {
+      "id": "th-ban-chiang",
+      "name": "Ban Chiang and the Bronze Age",
+      "start": -1500,
+      "end": 200,
+      "region": "ancient",
+      "icon": "🏺",
+      "description": "At Ban Chiang in Udon Thani, burials with red-painted pottery and bronze bangles show farming villages working bronze from about 1500 BCE and iron from about 500 BCE; the site is one of Southeast Asia’s key prehistoric records and a World Heritage Site. Other Bronze and Iron Age sites — Non Nok Tha, Ban Kao, Ban Don Ta Phet with its Indian beads — show trade reaching the Bay of Bengal before the first states.",
+      "periods": [
+        {
+          "name": "Bronze Age",
+          "start": -1500,
+          "end": -500
+        },
+        {
+          "name": "Iron Age",
+          "start": -500,
+          "end": 200
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Ban Chiang",
+          "url": "https://en.wikipedia.org/wiki/Ban_Chiang"
+        },
+        {
+          "title": "Wikipedia — Ban Chiang Archaeological Site",
+          "url": "https://en.wikipedia.org/wiki/Ban_Chiang_Archaeological_Site"
+        },
+        {
+          "title": "Wikipedia — Prehistoric Thailand",
+          "url": "https://en.wikipedia.org/wiki/Prehistoric_Thailand"
+        },
+        {
+          "title": "Wikipedia — Ban Don Ta Phet",
+          "url": "https://en.wikipedia.org/wiki/Ban_Don_Ta_Phet"
+        }
+      ]
+    },
+    {
+      "id": "th-langkasuka",
+      "name": "Langkasuka",
+      "start": 100,
+      "end": 1470,
+      "region": "south",
+      "icon": "⛵",
+      "description": "An Indianised port kingdom on the east coast of the isthmus, known to the Chinese as Langyaxiu from the 6th century and usually placed near Yarang in Pattani. It traded across the peninsula and sent embassies to the Liang court; it came under Srivijaya’s sway and was named among the Chola king Rajendra’s conquests (1025). Its last mentions are in the 14th century, before the rise of Patani.",
+      "periods": [
+        {
+          "name": "Langyaxiu",
+          "start": 100,
+          "end": 700
+        },
+        {
+          "name": "Under Srivijaya",
+          "start": 700,
+          "end": 1025
+        },
+        {
+          "name": "Last mentions",
+          "start": 1025,
+          "end": 1470
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Langkasuka",
+          "url": "https://en.wikipedia.org/wiki/Langkasuka"
+        },
+        {
+          "title": "Wikipedia — Yarang district",
+          "url": "https://en.wikipedia.org/wiki/Yarang_district"
+        },
+        {
+          "title": "Wikipedia — Chola invasion of Srivijaya",
+          "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"
+        }
+      ]
+    },
+    {
+      "id": "th-dvaravati",
+      "name": "Dvaravati",
+      "start": 550,
+      "end": 1000,
+      "region": "ancient",
+      "icon": "☸️",
+      "description": "A Mon Buddhist culture of the Chao Phraya basin, known from coins inscribed “the merit of the king of Śrī Dvāravatī” and from moated towns such as Nakhon Pathom, U Thong, Khu Bua, Si Thep and Lopburi. Whether it was one kingdom or a set of city-states is unknown. Its Theravada art, dharmacakra wheels and stupas such as the first Phra Pathom Chedi shaped later Thai Buddhism.",
+      "periods": [
+        {
+          "name": "The coin towns",
+          "start": 550,
+          "end": 700
+        },
+        {
+          "name": "Si Thep and the Khorat edge",
+          "start": 700,
+          "end": 1000
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Dvaravati",
+          "url": "https://en.wikipedia.org/wiki/Dvaravati"
+        },
+        {
+          "title": "Wikipedia — Nakhon Pathom",
+          "url": "https://en.wikipedia.org/wiki/Nakhon_Pathom"
+        },
+        {
+          "title": "Wikipedia — Mueang Uthong",
+          "url": "https://en.wikipedia.org/wiki/Mueang_Uthong"
+        },
+        {
+          "title": "Wikipedia — Si Thep Historical Park",
+          "url": "https://en.wikipedia.org/wiki/Si_Thep_Historical_Park"
+        },
+        {
+          "title": "Wikipedia — Phra Pathommachedi",
+          "url": "https://en.wikipedia.org/wiki/Phra_Pathommachedi"
+        }
+      ]
+    },
+    {
+      "id": "th-lavo",
+      "name": "Lavo",
+      "start": 650,
+      "end": 1388,
+      "region": "ancient",
+      "icon": "🏛️",
+      "description": "Lavo (Lopburi) on the lower Lopburi river was a Dvaravati centre, then the seat of Angkor’s western provinces from the early 11th century — Prang Sam Yot and Wat Phra Prang show its Khmer temples. It sent its own embassies to China in the 12th and 13th centuries (Luo Hu), and with Suphannabhumi it formed the core of Ayutthaya (1351), remaining a royal city.",
+      "periods": [
+        {
+          "name": "Mon Lavo",
+          "start": 650,
+          "end": 1002
+        },
+        {
+          "name": "Angkor’s province",
+          "start": 1002,
+          "end": 1240
+        },
+        {
+          "name": "Luo Hu",
+          "start": 1240,
+          "end": 1351
+        },
+        {
+          "name": "Part of Ayutthaya",
+          "start": 1351,
+          "end": 1388
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Lavo Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Lavo_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Lopburi",
+          "url": "https://en.wikipedia.org/wiki/Lopburi"
+        },
+        {
+          "title": "Wikipedia — Phra Prang Sam Yot",
+          "url": "https://en.wikipedia.org/wiki/Phra_Prang_Sam_Yot"
+        }
+      ]
+    },
+    {
+      "id": "th-haripunchai",
+      "name": "Haripunchai",
+      "start": 750,
+      "end": 1292,
+      "region": "lanna",
+      "icon": "🛕",
+      "description": "A Mon kingdom in the Ping valley with its capital at Lamphun, founded, by its chronicles, by Queen Chamadevi from Lavo. Haripunchai kept Mon Theravada Buddhism in the north for five centuries — Wat Phra That Hariphunchai is its great shrine — until Mangrai of Ngoenyang took Lamphun about 1292 and built Chiang Mai nearby.",
+      "periods": [
+        {
+          "name": "Chamadevi’s kingdom",
+          "start": 750,
+          "end": 1000
+        },
+        {
+          "name": "Wars with Lavo",
+          "start": 1000,
+          "end": 1150
+        },
+        {
+          "name": "The last kings",
+          "start": 1150,
+          "end": 1292
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Hariphunchai",
+          "url": "https://en.wikipedia.org/wiki/Hariphunchai"
+        },
+        {
+          "title": "Wikipedia — Camadevi",
+          "url": "https://en.wikipedia.org/wiki/Camadevi"
+        },
+        {
+          "title": "Wikipedia — Wat Phra That Hariphunchai",
+          "url": "https://en.wikipedia.org/wiki/Wat_Phra_That_Hariphunchai"
+        },
+        {
+          "title": "Wikipedia — Lamphun",
+          "url": "https://en.wikipedia.org/wiki/Lamphun"
+        }
+      ]
+    },
+    {
+      "id": "th-tambralinga",
+      "name": "Tambralinga and Nakhon Si Thammarat",
+      "start": 775,
+      "end": 1468,
+      "region": "south",
+      "icon": "🏯",
+      "description": "The kingdom of the middle isthmus around Nakhon Si Thammarat (Ligor). The Ligor inscription (775) shows Srivijaya’s kings building there; after the Chola raid (1025) Tambralinga stood on its own, and under Chandrabhanu (13th century) it built the great stupa of Wat Phra Mahathat and twice invaded Sri Lanka. It came under Sukhothai’s and then Ayutthaya’s overlordship and was a southern province of Ayutthaya by the Palatine Law (c. 1468).",
+      "periods": [
+        {
+          "name": "Under Srivijaya",
+          "start": 775,
+          "end": 1025
+        },
+        {
+          "name": "Tambralinga",
+          "start": 1025,
+          "end": 1290
+        },
+        {
+          "name": "Nakhon Si Thammarat",
+          "start": 1290,
+          "end": 1468
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Tambralinga",
+          "url": "https://en.wikipedia.org/wiki/Tambralinga"
+        },
+        {
+          "title": "Wikipedia — Nakhon Si Thammarat Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Nakhon_Si_Thammarat_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Chandrabhanu",
+          "url": "https://en.wikipedia.org/wiki/Chandrabhanu"
+        },
+        {
+          "title": "Wikipedia — Wat Phra Mahathat Woramahawihan",
+          "url": "https://en.wikipedia.org/wiki/Wat_Phra_Mahathat_Woramahawihan"
+        },
+        {
+          "title": "Wikipedia — Ligor inscription",
+          "url": "https://en.wikipedia.org/wiki/Ligor_inscription"
+        }
+      ]
+    },
+    {
+      "id": "th-khmer-siam",
+      "name": "Angkor in the Khorat plateau and the Chao Phraya",
+      "start": 900,
+      "end": 1431,
+      "region": "ancient",
+      "icon": "🛕",
+      "description": "From the 10th century the Khmer kings built across the Khorat plateau — Phanom Rung, Phimai, Muang Tam, Preah Vihear on the Dangrek — and Suryavarman I took Lavo in the early 11th century. Jayavarman VII’s roads, rest houses and hospitals reached west to the Chao Phraya and north to the Mekong. The central plain broke away in the 13th century; Khmer rule on the plateau faded as Ayutthaya and Lan Xang grew, ending with the fall of Angkor (1431).",
+      "periods": [
+        {
+          "name": "The plateau temples",
+          "start": 900,
+          "end": 1002
+        },
+        {
+          "name": "Lavo under Angkor",
+          "start": 1002,
+          "end": 1240
+        },
+        {
+          "name": "Last decades",
+          "start": 1240,
+          "end": 1431
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Khmer Empire",
+          "url": "https://en.wikipedia.org/wiki/Khmer_Empire"
+        },
+        {
+          "title": "Wikipedia — Phimai Historical Park",
+          "url": "https://en.wikipedia.org/wiki/Phimai_Historical_Park"
+        },
+        {
+          "title": "Wikipedia — Phanom Rung Historical Park",
+          "url": "https://en.wikipedia.org/wiki/Phanom_Rung_Historical_Park"
+        },
+        {
+          "title": "Wikipedia — Suryavarman I",
+          "url": "https://en.wikipedia.org/wiki/Suryavarman_I"
+        },
+        {
+          "title": "Wikipedia — Jayavarman VII",
+          "url": "https://en.wikipedia.org/wiki/Jayavarman_VII"
+        }
       ]
     },
     {
@@ -81,6 +416,141 @@
           "name": "Sukhothai Decline",
           "start": 1298,
           "end": 1438
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Sukhothai Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Sukhothai_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Ram Khamhaeng",
+          "url": "https://en.wikipedia.org/wiki/Ram_Khamhaeng"
+        },
+        {
+          "title": "Wikipedia — Ram Khamhaeng Inscription",
+          "url": "https://en.wikipedia.org/wiki/Ram_Khamhaeng_Inscription"
+        },
+        {
+          "title": "Wikipedia — Sukhothai Historical Park",
+          "url": "https://en.wikipedia.org/wiki/Sukhothai_Historical_Park"
+        }
+      ]
+    },
+    {
+      "id": "th-suphannabhumi",
+      "name": "Suphannabhumi",
+      "start": 1240,
+      "end": 1438,
+      "region": "sukhothai",
+      "icon": "🐘",
+      "description": "A Thai kingdom of the western Chao Phraya basin around Suphan Buri, named Xian in Chinese records of the late 13th century. Its royal house joined Lavo’s in the founding of Ayutthaya (1351), and its kings — Borommarachathirat I and Intharacha — later won the throne of Ayutthaya; Suphannabhumi was absorbed by 1438.",
+      "periods": [
+        {
+          "name": "Xian",
+          "start": 1240,
+          "end": 1351
+        },
+        {
+          "name": "A house of Ayutthaya",
+          "start": 1351,
+          "end": 1438
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Suphannaphum",
+          "url": "https://en.wikipedia.org/wiki/Suphannaphum"
+        },
+        {
+          "title": "Wikipedia — Suphan Buri",
+          "url": "https://en.wikipedia.org/wiki/Suphan_Buri"
+        },
+        {
+          "title": "Wikipedia — Borommarachathirat I",
+          "url": "https://en.wikipedia.org/wiki/Borommarachathirat_I"
+        },
+        {
+          "title": "Wikipedia — Intharachathirat (In)",
+          "url": "https://en.wikipedia.org/wiki/Intharachathirat_(In)"
+        }
+      ]
+    },
+    {
+      "id": "th-mangrai-lan-na",
+      "name": "Mangrai and Lan Na",
+      "start": 1262,
+      "end": 1558,
+      "region": "lanna",
+      "icon": "🏔️",
+      "description": "Mangrai of Ngoenyang founded Chiang Rai (1262), took Haripunchai (c. 1292) and built Chiang Mai (1296) as the capital of Lan Na, “a million rice fields”. Under Tilokarat (1441–1487) it took Nan and Phrae, fought Ayutthaya for Sukhothai’s north and hosted the Eighth Buddhist Council (1477); Lan Na’s own script, chronicles and Buddhist art flourished until the Burmese took Chiang Mai in 1558.",
+      "periods": [
+        {
+          "name": "Mangrai",
+          "start": 1262,
+          "end": 1311
+        },
+        {
+          "name": "Golden age",
+          "start": 1355,
+          "end": 1525
+        },
+        {
+          "name": "Decline",
+          "start": 1525,
+          "end": 1558
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Lan Na",
+          "url": "https://en.wikipedia.org/wiki/Lan_Na"
+        },
+        {
+          "title": "Wikipedia — Mangrai",
+          "url": "https://en.wikipedia.org/wiki/Mangrai"
+        },
+        {
+          "title": "Wikipedia — Tilokaraj",
+          "url": "https://en.wikipedia.org/wiki/Tilokaraj"
+        },
+        {
+          "title": "Wikipedia — Chiang Mai",
+          "url": "https://en.wikipedia.org/wiki/Chiang_Mai"
+        },
+        {
+          "title": "Wikipedia — Wat Chedi Luang",
+          "url": "https://en.wikipedia.org/wiki/Wat_Chedi_Luang"
+        }
+      ]
+    },
+    {
+      "id": "th-ram-khamhaeng",
+      "name": "Ram Khamhaeng’s Sukhothai",
+      "start": 1279,
+      "end": 1298,
+      "region": "sukhothai",
+      "icon": "📜",
+      "description": "Under Ram Khamhaeng Sukhothai’s overlordship reached its widest: by the claims of the inscription dated 1292 (whose dating is debated), from Phrae and Luang Prabang in the north to Nakhon Si Thammarat in the south and Pegu in the west. He sent embassies to the Yuan, brought Theravada monks from Nakhon Si Thammarat and is credited with the Thai script.",
+      "periods": [
+        {
+          "name": "Ram Khamhaeng",
+          "start": 1279,
+          "end": 1298
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Ram Khamhaeng",
+          "url": "https://en.wikipedia.org/wiki/Ram_Khamhaeng"
+        },
+        {
+          "title": "Wikipedia — Ram Khamhaeng Inscription",
+          "url": "https://en.wikipedia.org/wiki/Ram_Khamhaeng_Inscription"
+        },
+        {
+          "title": "Wikipedia — Sukhothai Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Sukhothai_Kingdom"
         }
       ]
     },
@@ -108,6 +578,352 @@
           "start": 1700,
           "end": 1767
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Ayutthaya Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Ayutthaya_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Ramathibodi I",
+          "url": "https://en.wikipedia.org/wiki/Ramathibodi_I"
+        },
+        {
+          "title": "Wikipedia — Naresuan",
+          "url": "https://en.wikipedia.org/wiki/Naresuan"
+        },
+        {
+          "title": "Wikipedia — Narai",
+          "url": "https://en.wikipedia.org/wiki/Narai"
+        },
+        {
+          "title": "Wikipedia — Ayutthaya Historical Park",
+          "url": "https://en.wikipedia.org/wiki/Ayutthaya_Historical_Park"
+        }
+      ]
+    },
+    {
+      "id": "th-sukhothai-union",
+      "name": "Ayutthaya absorbs Sukhothai",
+      "start": 1378,
+      "end": 1438,
+      "region": "sukhothai",
+      "icon": "🤝",
+      "description": "Borommarachathirat I made Sukhothai a vassal of Ayutthaya (1378); its kings ruled from Phitsanulok and Kamphaeng Phet under Ayutthaya’s oversight, and when Maha Thammaracha IV died (1438) Sukhothai became a province governed by Ayutthaya’s heir. Ayutthaya also sacked Angkor (1431), ending the Khmer capital there.",
+      "periods": [
+        {
+          "name": "Vassal kings",
+          "start": 1378,
+          "end": 1438
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Sukhothai Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Sukhothai_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Borommarachathirat I",
+          "url": "https://en.wikipedia.org/wiki/Borommarachathirat_I"
+        },
+        {
+          "title": "Wikipedia — Borommarachathirat II",
+          "url": "https://en.wikipedia.org/wiki/Borommarachathirat_II"
+        },
+        {
+          "title": "Wikipedia — Fall of Angkor",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Angkor"
+        }
+      ]
+    },
+    {
+      "id": "th-patani",
+      "name": "The Patani sultanate",
+      "start": 1390,
+      "end": 1786,
+      "region": "south",
+      "icon": "🌙",
+      "description": "Patani grew on the Pattani river as Langkasuka faded, its rulers converting to Islam around the late 15th or early 16th century. Under four queens (1584–1688) it was a rich port of Japanese, Chinese, Portuguese, Dutch and English traders, paying the bunga mas — gold and silver flowers — to Ayutthaya. Rama I’s army sacked it in 1786 and Bangkok later split it into seven provinces (1808).",
+      "periods": [
+        {
+          "name": "Early Patani",
+          "start": 1390,
+          "end": 1500
+        },
+        {
+          "name": "The queens",
+          "start": 1584,
+          "end": 1688
+        },
+        {
+          "name": "Under Siam",
+          "start": 1786,
+          "end": 1786
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Pattani Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Pattani_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Ratu Hijau",
+          "url": "https://en.wikipedia.org/wiki/Ratu_Hijau"
+        },
+        {
+          "title": "Wikipedia — Bunga mas",
+          "url": "https://en.wikipedia.org/wiki/Bunga_mas"
+        },
+        {
+          "title": "Wikipedia — Krue Se Mosque",
+          "url": "https://en.wikipedia.org/wiki/Krue_Se_Mosque"
+        }
+      ]
+    },
+    {
+      "id": "th-trailokanat",
+      "name": "Trailokanat’s reforms and the Lan Na wars",
+      "start": 1448,
+      "end": 1488,
+      "region": "sukhothai",
+      "icon": "⚖️",
+      "description": "Borommatrailokkanat reorganised Ayutthaya’s government into civil and military departments, ranked every subject in the sakdina system and moved his court to Phitsanulok (1463) to fight Lan Na for the old Sukhothai lands; the Palatine Law of this time lists Nakhon Si Thammarat and the south as provinces.",
+      "periods": [
+        {
+          "name": "Trailokanat",
+          "start": 1448,
+          "end": 1488
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Borommatrailokkanat",
+          "url": "https://en.wikipedia.org/wiki/Borommatrailokkanat"
+        },
+        {
+          "title": "Wikipedia — Sakdina",
+          "url": "https://en.wikipedia.org/wiki/Sakdina"
+        },
+        {
+          "title": "Wikipedia — Ayutthaya–Lan Na War (1441–1474)",
+          "url": "https://en.wikipedia.org/wiki/Ayutthaya%E2%80%93Lan_Na_War_(1441%E2%80%931474)"
+        },
+        {
+          "title": "Wikipedia — Phitsanulok",
+          "url": "https://en.wikipedia.org/wiki/Phitsanulok"
+        }
+      ]
+    },
+    {
+      "id": "th-burmese-wars",
+      "name": "The Burmese wars, 1569 and Naresuan",
+      "start": 1547,
+      "end": 1605,
+      "region": "conflicts",
+      "icon": "🐘",
+      "description": "Tabinshwehti besieged Ayutthaya in 1548; Bayinnaung took Phitsanulok and Ayutthaya (1564, 1569) and made Siam a vassal of Toungoo. Prince Naresuan declared independence (1584), defeated the Burmese crown prince in an elephant duel at Nong Sarai (1593) and pushed Siam’s power into Cambodia and Tenasserim.",
+      "periods": [
+        {
+          "name": "The first siege",
+          "start": 1547,
+          "end": 1549
+        },
+        {
+          "name": "Vassal of Toungoo",
+          "start": 1564,
+          "end": 1584
+        },
+        {
+          "name": "Naresuan",
+          "start": 1584,
+          "end": 1605
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Burmese–Siamese War (1547–1549)",
+          "url": "https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1547%E2%80%931549)"
+        },
+        {
+          "title": "Wikipedia — Burmese–Siamese War (1563–1564)",
+          "url": "https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1563%E2%80%931564)"
+        },
+        {
+          "title": "Wikipedia — Burmese–Siamese War (1568–1569)",
+          "url": "https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1568%E2%80%931569)"
+        },
+        {
+          "title": "Wikipedia — Naresuan",
+          "url": "https://en.wikipedia.org/wiki/Naresuan"
+        },
+        {
+          "title": "Wikipedia — Battle of Nong Sarai",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Nong_Sarai"
+        }
+      ]
+    },
+    {
+      "id": "th-lan-na-burma",
+      "name": "Lan Na under Burma",
+      "start": 1558,
+      "end": 1775,
+      "region": "lanna",
+      "icon": "⛓️",
+      "description": "Bayinnaung took Chiang Mai in 1558, and for two centuries Lan Na was ruled through vassal kings or Burmese governors, with Chiang Saen as Burma’s base from 1701. Risings in 1727 and 1761 failed until Kawila of Lampang and Phraya Chaban joined Taksin and drove the Burmese from Chiang Mai (1774–1775).",
+      "periods": [
+        {
+          "name": "Vassal kings",
+          "start": 1558,
+          "end": 1664
+        },
+        {
+          "name": "Burmese governors",
+          "start": 1664,
+          "end": 1775
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Lan Na",
+          "url": "https://en.wikipedia.org/wiki/Lan_Na"
+        },
+        {
+          "title": "Wikipedia — Siamese conquest of Lanna (1774–1775)",
+          "url": "https://en.wikipedia.org/wiki/Siamese_conquest_of_Lanna_(1774%E2%80%931775)"
+        },
+        {
+          "title": "Wikipedia — Chiang Saen",
+          "url": "https://en.wikipedia.org/wiki/Chiang_Saen"
+        },
+        {
+          "title": "Wikipedia — Bayinnaung",
+          "url": "https://en.wikipedia.org/wiki/Bayinnaung"
+        }
+      ]
+    },
+    {
+      "id": "th-narai",
+      "name": "Narai, the VOC and the French",
+      "start": 1656,
+      "end": 1688,
+      "region": "sukhothai",
+      "icon": "⚓",
+      "description": "King Narai opened Ayutthaya to the world: Lopburi became his second capital, the Greek adventurer Constantine Phaulkon his minister, and embassies went to Louis XIV (1686). French troops in Bangkok and Mergui provoked the revolution of 1688, when Phetracha seized power, executed Phaulkon and expelled the French.",
+      "periods": [
+        {
+          "name": "Narai",
+          "start": 1656,
+          "end": 1688
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Narai",
+          "url": "https://en.wikipedia.org/wiki/Narai"
+        },
+        {
+          "title": "Wikipedia — Constantine Phaulkon",
+          "url": "https://en.wikipedia.org/wiki/Constantine_Phaulkon"
+        },
+        {
+          "title": "Wikipedia — Siamese revolution of 1688",
+          "url": "https://en.wikipedia.org/wiki/Siamese_revolution_of_1688"
+        },
+        {
+          "title": "Wikipedia — Kosa Pan",
+          "url": "https://en.wikipedia.org/wiki/Kosa_Pan"
+        },
+        {
+          "title": "Wikipedia — Siamese embassy to France (1686)",
+          "url": "https://en.wikipedia.org/wiki/Siamese_embassy_to_France_(1686)"
+        }
+      ]
+    },
+    {
+      "id": "th-fall-of-ayutthaya",
+      "name": "The fall of Ayutthaya",
+      "start": 1759,
+      "end": 1767,
+      "region": "conflicts",
+      "icon": "🔥",
+      "description": "The Konbaung kings Alaungpaya (1759–1760) and Hsinbyushin (1765–1767) invaded again; after a fourteen-month siege Ayutthaya fell on 7 April 1767 and was burnt, its king killed and tens of thousands carried to Burma. Siam broke into five regimes — Phitsanulok, Fang (Sawangkhaburi), Phimai, Nakhon Si Thammarat and Taksin at Chanthaburi.",
+      "periods": [
+        {
+          "name": "Alaungpaya’s war",
+          "start": 1759,
+          "end": 1760
+        },
+        {
+          "name": "The siege",
+          "start": 1765,
+          "end": 1767
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Burmese–Siamese War (1765–1767)",
+          "url": "https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1765%E2%80%931767)"
+        },
+        {
+          "title": "Wikipedia — Fall of Ayutthaya",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Ayutthaya"
+        },
+        {
+          "title": "Wikipedia — Hsinbyushin",
+          "url": "https://en.wikipedia.org/wiki/Hsinbyushin"
+        },
+        {
+          "title": "Wikipedia — Alaungpaya",
+          "url": "https://en.wikipedia.org/wiki/Alaungpaya"
+        }
+      ]
+    },
+    {
+      "id": "th-taksin",
+      "name": "Taksin and the five regimes",
+      "start": 1767,
+      "end": 1782,
+      "region": "chakri",
+      "icon": "⚔️",
+      "description": "Phraya Tak broke out of Ayutthaya to Chanthaburi (1767), retook the capital region and was crowned at Thonburi; in three years he defeated the regimes of Phimai (1768), Phitsanulok and Nakhon Si Thammarat (1769) and Fang (1770). With Lan Na (1775), Champasak and Vientiane (1778–1779) he rebuilt Siam larger than before, until a revolt deposed him (1782).",
+      "periods": [
+        {
+          "name": "Chanthaburi",
+          "start": 1767,
+          "end": 1768
+        },
+        {
+          "name": "The reunification",
+          "start": 1768,
+          "end": 1771
+        },
+        {
+          "name": "Thonburi",
+          "start": 1771,
+          "end": 1782
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Taksin",
+          "url": "https://en.wikipedia.org/wiki/Taksin"
+        },
+        {
+          "title": "Wikipedia — Thonburi Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Thonburi_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Taksin's reunification of Siam",
+          "url": "https://en.wikipedia.org/wiki/Taksin%27s_reunification_of_Siam"
+        },
+        {
+          "title": "Wikipedia — Nakhon Si Thammarat Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Nakhon_Si_Thammarat_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Burmese–Siamese War (1775–1776)",
+          "url": "https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1775%E2%80%931776)"
+        }
       ]
     },
     {
@@ -133,6 +949,97 @@
           "name": "Rama II & III",
           "start": 1824,
           "end": 1851
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Thonburi Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Thonburi_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Taksin",
+          "url": "https://en.wikipedia.org/wiki/Taksin"
+        },
+        {
+          "title": "Wikipedia — Rattanakosin Kingdom (1782–1932)",
+          "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782%E2%80%931932)"
+        },
+        {
+          "title": "Wikipedia — Phutthayotfa Chulalok",
+          "url": "https://en.wikipedia.org/wiki/Phutthayotfa_Chulalok"
+        }
+      ]
+    },
+    {
+      "id": "th-kawila",
+      "name": "Kawila and the restored Lan Na",
+      "start": 1774,
+      "end": 1816,
+      "region": "lanna",
+      "icon": "🦁",
+      "description": "Kawila of Lampang drove the Burmese from Chiang Mai with Taksin (1774–1775); the depopulated city was abandoned and he ruled from Lampang and Wiang Pa Sang until resettling Chiang Mai in 1796. As a vassal of Bangkok he retook Chiang Saen from the Burmese (1804) and resettled war captives across the north.",
+      "periods": [
+        {
+          "name": "Lampang",
+          "start": 1774,
+          "end": 1796
+        },
+        {
+          "name": "Chiang Mai",
+          "start": 1796,
+          "end": 1816
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Kawila",
+          "url": "https://en.wikipedia.org/wiki/Kawila"
+        },
+        {
+          "title": "Wikipedia — Kingdom of Chiang Mai",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Chiang_Mai"
+        },
+        {
+          "title": "Wikipedia — Chiang Saen",
+          "url": "https://en.wikipedia.org/wiki/Chiang_Saen"
+        }
+      ]
+    },
+    {
+      "id": "th-rama-i-bangkok",
+      "name": "Rama I and Bangkok",
+      "start": 1782,
+      "end": 1809,
+      "region": "chakri",
+      "icon": "🏯",
+      "description": "Chao Phraya Chakri took the throne as Rama I and moved the capital across the river to Bangkok (Rattanakosin), with the Grand Palace and the Emerald Buddha. His armies beat Bodawpaya’s Nine Armies (1785–1786), annexed Patani (1786), held Battambang and Siem Reap and kept Lan Na, Vientiane and Champasak as vassals.",
+      "periods": [
+        {
+          "name": "Rama I",
+          "start": 1782,
+          "end": 1809
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Phutthayotfa Chulalok",
+          "url": "https://en.wikipedia.org/wiki/Phutthayotfa_Chulalok"
+        },
+        {
+          "title": "Wikipedia — Rattanakosin Kingdom (1782–1932)",
+          "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782%E2%80%931932)"
+        },
+        {
+          "title": "Wikipedia — Nine Armies' War",
+          "url": "https://en.wikipedia.org/wiki/Nine_Armies%27_War"
+        },
+        {
+          "title": "Wikipedia — Grand Palace",
+          "url": "https://en.wikipedia.org/wiki/Grand_Palace"
+        },
+        {
+          "title": "Wikipedia — Emerald Buddha",
+          "url": "https://en.wikipedia.org/wiki/Emerald_Buddha"
         }
       ]
     },
@@ -160,6 +1067,93 @@
           "start": 1910,
           "end": 1932
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Mongkut",
+          "url": "https://en.wikipedia.org/wiki/Mongkut"
+        },
+        {
+          "title": "Wikipedia — Chulalongkorn",
+          "url": "https://en.wikipedia.org/wiki/Chulalongkorn"
+        },
+        {
+          "title": "Wikipedia — Bowring Treaty",
+          "url": "https://en.wikipedia.org/wiki/Bowring_Treaty"
+        },
+        {
+          "title": "Wikipedia — Franco-Siamese crisis of 1893",
+          "url": "https://en.wikipedia.org/wiki/Franco-Siamese_crisis_of_1893"
+        }
+      ]
+    },
+    {
+      "id": "th-bowring-treaty",
+      "name": "The Bowring Treaty",
+      "start": 1855,
+      "end": 1856,
+      "region": "chakri",
+      "icon": "📝",
+      "description": "King Mongkut signed the Bowring Treaty with Britain (1855), fixing import duties at 3%, ending royal trade monopolies and granting extraterritoriality; similar treaties with the United States, France and others followed. Rice exports grew fast, and Siam kept its independence by opening up rather than resisting.",
+      "periods": [
+        {
+          "name": "Bowring Treaty",
+          "start": 1855,
+          "end": 1856
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Bowring Treaty",
+          "url": "https://en.wikipedia.org/wiki/Bowring_Treaty"
+        },
+        {
+          "title": "Wikipedia — Mongkut",
+          "url": "https://en.wikipedia.org/wiki/Mongkut"
+        },
+        {
+          "title": "Wikipedia — John Bowring",
+          "url": "https://en.wikipedia.org/wiki/John_Bowring"
+        }
+      ]
+    },
+    {
+      "id": "th-paknam-crisis",
+      "name": "The Paknam crisis and the lost provinces",
+      "start": 1893,
+      "end": 1909,
+      "region": "conflicts",
+      "icon": "⚓",
+      "description": "French gunboats forced the Chao Phraya at Paknam (1893) and Siam gave up the lands east of the Mekong; it ceded more to France (1904, 1907: Battambang and Siem Reap) and the northern Malay states — Kedah, Kelantan, Terengganu and Perlis — to Britain (1909), drawing most of its modern borders.",
+      "periods": [
+        {
+          "name": "Paknam",
+          "start": 1893,
+          "end": 1893
+        },
+        {
+          "name": "The treaties",
+          "start": 1904,
+          "end": 1909
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Franco-Siamese crisis of 1893",
+          "url": "https://en.wikipedia.org/wiki/Franco-Siamese_crisis_of_1893"
+        },
+        {
+          "title": "Wikipedia — Paknam incident",
+          "url": "https://en.wikipedia.org/wiki/Paknam_incident"
+        },
+        {
+          "title": "Wikipedia — Anglo-Siamese Treaty of 1909",
+          "url": "https://en.wikipedia.org/wiki/Anglo-Siamese_Treaty_of_1909"
+        },
+        {
+          "title": "Wikipedia — Franco-Siamese Treaty of 1907",
+          "url": "https://en.wikipedia.org/wiki/Franco-Siamese_Treaty_of_1907"
+        }
       ]
     },
     {
@@ -186,6 +1180,24 @@
           "start": 1945,
           "end": 1957
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Siamese revolution of 1932",
+          "url": "https://en.wikipedia.org/wiki/Siamese_revolution_of_1932"
+        },
+        {
+          "title": "Wikipedia — Plaek Phibunsongkhram",
+          "url": "https://en.wikipedia.org/wiki/Plaek_Phibunsongkhram"
+        },
+        {
+          "title": "Wikipedia — Thailand in World War II",
+          "url": "https://en.wikipedia.org/wiki/Thailand_in_World_War_II"
+        },
+        {
+          "title": "Wikipedia — Free Thai Movement",
+          "url": "https://en.wikipedia.org/wiki/Free_Thai_Movement"
+        }
       ]
     },
     {
@@ -206,6 +1218,24 @@
           "name": "US Alliance & Vietnam War",
           "start": 1963,
           "end": 1973
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Sarit Thanarat",
+          "url": "https://en.wikipedia.org/wiki/Sarit_Thanarat"
+        },
+        {
+          "title": "Wikipedia — Thailand in the Vietnam War",
+          "url": "https://en.wikipedia.org/wiki/Thailand_in_the_Vietnam_War"
+        },
+        {
+          "title": "Wikipedia — Thanom Kittikachorn",
+          "url": "https://en.wikipedia.org/wiki/Thanom_Kittikachorn"
+        },
+        {
+          "title": "Wikipedia — Southeast Asia Treaty Organization",
+          "url": "https://en.wikipedia.org/wiki/Southeast_Asia_Treaty_Organization"
         }
       ]
     },
@@ -232,6 +1262,24 @@
           "name": "Political Conflict & Prayuth Junta",
           "start": 2010,
           "end": 2025
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — 1973 Thai popular uprising",
+          "url": "https://en.wikipedia.org/wiki/1973_Thai_popular_uprising"
+        },
+        {
+          "title": "Wikipedia — 6 October 1976 massacre",
+          "url": "https://en.wikipedia.org/wiki/6_October_1976_massacre"
+        },
+        {
+          "title": "Wikipedia — 2006 Thai coup d'état",
+          "url": "https://en.wikipedia.org/wiki/2006_Thai_coup_d%27%C3%A9tat"
+        },
+        {
+          "title": "Wikipedia — 2014 Thai coup d'état",
+          "url": "https://en.wikipedia.org/wiki/2014_Thai_coup_d%27%C3%A9tat"
         }
       ]
     }

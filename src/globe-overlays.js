@@ -68,6 +68,7 @@ import { chinaPolities, applyChinaShapeFixes } from './globe-pack-china.js';
 import { koreaPolities, applyKoreaShapeFixes } from './globe-pack-south-korea.js';
 import { japanPolities, applyJapanShapeFixes } from './globe-pack-japan.js';
 import { vietNamPolities, applyVietNamShapeFixes } from './globe-pack-viet-nam.js';
+import { thailandPolities, applyThailandShapeFixes } from './globe-pack-thailand.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6633,6 +6634,14 @@ for (const ent of vietNamPolities) {
   if (i >= 0) spatialEntities[i] = ent;
   else spatialEntities.push(ent);
 }
+// Day 102 — Thailand globe refinement (globe-pack-thailand.js): Langkasuka, Dvaravati, Lavo, Haripunchai,
+// Tambralinga, Angkor's western provinces, Suphannabhumi, Patani, the regimes of 1767, Thonburi and Rattanakosin,
+// with Sukhothai, Ayutthaya and Lan Na redrawn (200–1813).
+for (const ent of thailandPolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
 
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
@@ -6751,6 +6760,8 @@ applyKoreaShapeFixes(spatialEntities);
 applyJapanShapeFixes(spatialEntities);
 // Day 101 — rings over Viet Nam trimmed off the Viet Nam pack; see globe-pack-viet-nam.js.
 applyVietNamShapeFixes(spatialEntities, resolveRegionRing);
+// Day 102 — rings over Thailand trimmed off the Thailand pack; see globe-pack-thailand.js.
+applyThailandShapeFixes(spatialEntities, resolveRegionRing);
 
 export { peopleEntities, PEOPLE_PACK_IDS, presenceEntities, PRESENCE_PACK_IDS };
 
