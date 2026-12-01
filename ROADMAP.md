@@ -183,7 +183,7 @@ Arthur shared an “Amazing Maps” post: civilisation arose independently in se
 - **Timeline:** the cradles' items (Mesopotamia, Ancient Egypt, the Shang, the Olmec, and the Indus, Xia–Shang–Zhou, Caral and Sumer country items) get a gold edge in any view.
 - **Panel:** a short intro, then one card per cradle: start date, one or two lines, the debate, “Show on globe” (flies to a year and place where its shape is drawn) and “Timeline”, and sources. On phones it is a bottom sheet that folds to a pill after a jump.
 - **Honesty:** Egypt is tagged “semi-independent?” (often treated as secondary, given late-Predynastic Mesopotamian contacts); the Caral card gives the c. 3500–2600 BCE range (the app uses 3000 BCE) and the maritime foundations hypothesis; Erlitou-as-Xia is unproven; Olmec “mother culture” is debated; no single year shows all six.
-- **Data / check:** `src/cradles.js` (static, ~10 KB) and `src/cradles-ui.js` / `src/cradles.css`; `scripts/check-cradles.js` (in `npm run validate`) checks that every id and timeline item exists, each card has a date, one or two lines and at least two sources, “Show on globe” lands inside its shape in a drawn year, the Egypt and Caral debates are stated, and the view starts off.
+- **Data / check:** `src/cradles.js` (static, ~8 KB) and `src/cradles-ui.js` / `src/cradles.css`; `scripts/check-cradles.js` (in `npm run validate`) checks that every id and timeline item exists, each card has a date, one or two lines and at least two sources, “Show on globe” lands inside its shape in a drawn year, the Egypt and Caral debates are stated, and the view starts off.
 
 ## Additional ideas to explore later
 
