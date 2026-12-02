@@ -39,6 +39,7 @@ import { koreaPolities } from '../src/globe-pack-south-korea.js';
 import { japanPolities } from '../src/globe-pack-japan.js';
 import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
 import { thailandPolities } from '../src/globe-pack-thailand.js';
+import { indonesiaPolities } from '../src/globe-pack-indonesia.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -598,6 +599,22 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('haripunchai', 1100, [99.01, 18.58]) && over('lan-na', 1450, CM) && !over('toungoo-dynasty', 1600, CM) && !over('konbaung-dynasty', 1790, CM), 'Haripunchai, then Lan Na; Burmese rings off Chiang Mai');
     assert(over('ayutthaya', 1570, AYU) && !over('toungoo-dynasty', 1570, AYU) && over('thonburi', 1775, [100.48, 13.72]) && over('rattanakosin', 1800, AYU), 'Ayutthaya under Toungoo, then Thonburi and Rattanakosin');
     assert(over('langkasuka', 1000, PAT) && over('pattani', 1600, PAT) && over('rattanakosin', 1800, PAT) && !over('srivijaya', 850, PAT), 'Pattani Langkasuka, Patani, then Siam’s from 1786');
+  }
+  // Day 103: Indonesia — Kutai, Tarumanagara, Kalingga, Sunda, the Warmadewas, Kediri, Janggala, Singhasari, Pagaruyung,
+  // Samudera Pasai, Demak, Cirebon, Banten, Pajang, Surabaya, Blambangan, Gelgel, Banjar, Kutai Kartanegara, Gowa, Bone,
+  // Ternate, Tidore and the VOC, with Srivijaya, Medang, Majapahit, Mataram and Aceh redrawn; all off by 1815.
+  assert(gIn('tarumanagara', 400, 666) && gIn('medang-kingdom', 732, 1015) && gIn('singhasari', 1222, 1290), 'Tarumanagara to 669, Medang 732–1016, Singhasari 1222–1292');
+  assert(gIn('majapahit-empire', 1293, 1525) && gIn('demak', 1476, 1549) && gIn('voc', 1619, 1813), 'Majapahit 1293–1527, Demak c. 1475–1549, the VOC from 1619');
+  assert(idsAt(1350).has('majapahit-empire') && idsAt(1350).has('sunda-kingdom') && idsAt(1350).has('samudera-pasai') && !idsAt(1400).has('srivijaya'), 'Majapahit, Sunda and Pasai together; Srivijaya gone');
+  assert(indonesiaPolities.every((e) => !idsAt(1815).has(e.id)), 'Indonesia pack polities off at the 1815 nations hand-off');
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    const BAT = [106.81, -6.13], TRO = [112.38, -7.56], KG = [110.40, -7.83], SBY = [112.75, -7.25];
+    assert(over('tarumanagara', 450, BAT) && over('sunda-kingdom', 1400, BAT) && over('banten-sultanate', 1600, BAT) && over('voc', 1700, BAT) && !over('dutch-republic', 1650, BAT), 'Jakarta Taruma, Sunda, Banten, then Batavia');
+    assert(over('medang-kingdom', 950, TRO) && over('singhasari', 1250, TRO) && over('majapahit-empire', 1350, TRO) && over('demak', 1530, TRO), 'Trowulan Medang, Singhasari, Majapahit, then Demak');
+    assert(over('medang-kingdom', 800, KG) && over('majapahit-empire', 1350, KG) && over('mataram-sultanate', 1700, KG) && !over('dutch-republic', 1700, KG), 'Kotagede Medang, Majapahit, then Mataram');
+    assert(over('surabaya', 1600, SBY) && over('mataram-sultanate', 1700, SBY) && over('voc', 1750, SBY), 'Surabaya, Mataram, then the VOC from 1743');
+    assert(over('srivijaya', 850, [104.76, -2.98]) && over('majapahit-empire', 1380, [104.76, -2.98]) && over('pagaruyung', 1600, [100.62, -0.47]), 'Palembang Srivijaya’s, then Majapahit’s; Pagaruyung');
   }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);
