@@ -14,6 +14,7 @@ import { civilisations } from '../src/civilisations.js';
 import { philippinesPolities } from '../src/globe-pack-philippines.js';
 import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
 import { thailandPolities } from '../src/globe-pack-thailand.js';
+import { indonesiaPolities } from '../src/globe-pack-indonesia.js';
 
 let failed = 0;
 const fail = (m) => {
@@ -70,8 +71,11 @@ const VN = new Map(vietNamPolities.map((e) => [e.id, e]));
 // Day 102: Sukhothai, Ayutthaya and Lan Na are redrawn by the Thailand pack (globe-pack-thailand.js); Ayutthaya now
 // ends with its fall (1767), and Thonburi and Rattanakosin carry on from there.
 const TH = new Map(thailandPolities.map((e) => [e.id, e]));
+// Day 103: Medang, Majapahit, Mataram and Aceh are redrawn by the Indonesia pack (globe-pack-indonesia.js); Srivijaya
+// keeps its object, its Sumatran regions redrawn in place by applyIndonesiaShapeFixes (its peninsula regions stay).
+const ID = new Map(indonesiaPolities.map((e) => [e.id, e]));
 for (const id of REQUIRED) {
-  const want = PH.get(id) || VN.get(id) || TH.get(id) || POLS.find((e) => e.id === id);
+  const want = PH.get(id) || VN.get(id) || TH.get(id) || ID.get(id) || POLS.find((e) => e.id === id);
   if (byId.get(id) !== want) fail(`${id} not wired into spatialEntities`);
 }
 

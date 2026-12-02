@@ -72,6 +72,7 @@ const SAMPLES = [
   ['new-york', 1650, 'New Amsterdam'], ['new-york', 1700, 'New York'],
   ['jakarta', 1700, 'Batavia'], ['jakarta', 1950, 'Jakarta'], ['ho-chi-minh-city', 1970, 'Saigon'], ['ho-chi-minh-city', 1980, 'Ho Chi Minh City'],
   ['lamphun', 1000, 'Haripunchai'], ['lamphun', 1400, 'Lamphun'], ['lopburi', 900, 'Lavo'], ['lopburi', 1700, 'Lopburi'], ['nakhon-si-thammarat', 1000, 'Tambralinga'], ['nakhon-si-thammarat', 1500, 'Nakhon Si Thammarat'],
+  ['bogor', 1500, 'Pakuan Pajajaran'], ['bogor', 1800, 'Buitenzorg'], ['kediri', 1100, 'Daha'], ['kediri', 1600, 'Kediri'], ['samudera-pasai', 1600, null], ['bengkulu', 1700, 'Bencoolen'],
   ['seoul', 1920, 'Keijō'], ['kyoto', 1000, 'Heian-kyō'], ['xian', 700, "Chang'an"],
   ['huamanga', 1700, 'Huamanga'], ['huamanga', 1900, 'Ayacucho'], ['huari', 1200, null],
   ['teotihuacan', 400, 'Teotihuacan'], ['teotihuacan', 700, null], ['angkor', 1500, null], ['brasilia', 1950, null],
