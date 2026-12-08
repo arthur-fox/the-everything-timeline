@@ -48,8 +48,8 @@
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="./favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-  <script type="module" crossorigin src="/assets/index-DNhNpeoI.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-CM0urdwL.css">
+  <script type="module" crossorigin src="/assets/index-yXwOIdCE.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-D1OT6JFi.css">
 </head>
 <body>
   <div id="app-loader" class="app-loader" role="status" aria-live="polite">
@@ -136,6 +136,11 @@
           <span id="bookmarks-badge" class="bookmarks-badge hidden" aria-hidden="true"></span>
         </button>
       </div>
+      <div id="cradles-wrap" class="compare-wrap cradles-wrap">
+        <button id="cradles-toggle" class="compare-toggle cradles-toggle" type="button" aria-pressed="false" aria-controls="cradles-panel" title="Cradles of civilisation: where civilisation arose independently">
+          Cradles
+        </button>
+      </div>
       <div id="era-nav"></div>
     </div>
 
@@ -162,6 +167,20 @@
       <div id="filters-chips" class="filters-chips" role="group" aria-label="Category filters"></div>
       <div class="filters-actions">
         <button id="filters-show-all" class="filters-show-all" type="button">Show all</button>
+      </div>
+    </div>
+
+    <!-- Cradles of civilisation (src/cradles.js, src/cradles-ui.js): off unless chosen. -->
+    <div id="cradles-panel" class="cradles-panel hidden" role="dialog" aria-labelledby="cradles-title" aria-modal="false">
+      <div class="cradles-panel-header">
+        <h3 id="cradles-title">Cradles of civilisation</h3>
+        <button id="cradles-fold" class="cradles-fold" type="button" aria-expanded="true" aria-controls="cradles-body" title="Fold the list">&#9662;</button>
+        <button id="cradles-close" class="cradles-close" type="button" aria-label="Turn off the cradles view">&times;</button>
+      </div>
+      <div id="cradles-body" class="cradles-body">
+        <p id="cradles-intro" class="cradles-intro"></p>
+        <ul id="cradles-list" class="cradles-list" role="list"></ul>
+        <p class="cradles-foot">No single year shows all six: the Indus cities fade by 1700 BCE as the Olmec rise. Dates are approximate; the shapes are the app’s existing ones.</p>
       </div>
     </div>
 
@@ -248,6 +267,7 @@
           <button type="button" class="globe-legend-item" data-overlay="migrations" aria-pressed="true" title="Hide migrations"><span class="globe-legend-swatch is-migrations" aria-hidden="true"></span>Migrations <span class="globe-legend-sub">wider = more people</span></button>
           <button type="button" class="globe-legend-item is-off" data-overlay="constellations" aria-pressed="false" title="Show constellations"><span class="globe-legend-swatch is-constellations" aria-hidden="true"></span>Constellations <span class="globe-legend-sub">lines &amp; names</span></button>
           <button type="button" class="globe-legend-item" data-overlay="lidar" aria-pressed="true" title="Hide lidar finds"><span class="globe-legend-swatch is-lidar" aria-hidden="true"></span>Lidar finds <span class="globe-legend-sub">hidden cities</span></button>
+          <button type="button" class="globe-legend-item is-cradles-key" data-cradles aria-pressed="false" aria-controls="cradles-panel" title="Show the cradles of civilisation"><span class="globe-legend-swatch is-cradles" aria-hidden="true"></span>Cradles <span class="globe-legend-sub">independent origins</span></button>
         </div>
         <p class="globe-credit">Borders 1815–2025: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain), regrouped by year · Imagery: NASA Blue Marble<span class="globe-credit-tiles">, close-up tiles via <a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api" target="_blank" rel="noopener">NASA GIBS</a></span> · Place names: Natural Earth · Cities &amp; event pins: hand-curated (public domain) · Lidar finds: from the cited surveys</p>
         <div class="globe-copy">
