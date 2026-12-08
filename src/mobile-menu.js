@@ -56,7 +56,7 @@ export function initMobileMenu() {
     if (e.target.matches('#view-select') && e.target.value !== 'countries') close({ restoreFocus: false });
   });
   sheet.addEventListener('click', (e) => {
-    if (e.target.closest('#era-nav button, #filters-toggle, #compare-toggle, #bookmarks-toggle, .timeline-search-result')) {
+    if (e.target.closest('#era-nav button, #filters-toggle, #compare-toggle, #bookmarks-toggle, #cradles-toggle, .timeline-search-result')) {
       close({ restoreFocus: false });
     }
   });

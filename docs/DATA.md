@@ -211,6 +211,27 @@ Day 103 (Indonesia globe refinement) cuts Natural Earth 1:10m admin-1 Indonesian
 - optionally (`notOver`), that a fixed older shape no longer covers a place in a year (Rome over Volubilis, the French Maghreb over Fez), and (`enclaves`) that each enclave is drawn by exactly one shape in every year it changes hands;
 - that every piece merge made one outline (`MERGE_STATS`).
 
+## Cradles of civilisation (src/cradles.js)
+
+`src/cradles.js` is a small static list (`CRADLES`) for the off-by-default **Cradles** view. A cradle holds no geometry; it points at what exists:
+
+```js
+{
+  id: 'andes', name: 'Andes (Caral–Norte Chico)', region: 'Coast of Peru',
+  start: -3000, startLabel: 'c. 3000 BCE',        // matches the Caral timeline item
+  lines: ['…'],                                   // one or two sourced lines
+  debate: '…',                                    // the open questions, stated plainly
+  polities: ['norte-chico'],                      // spatial entity ids, lit whenever drawn
+  presence: [], presenceUntil: undefined,         // presence ids lit from start to presenceUntil
+  go: { year: -2500, lat: -10.89, lng: -77.52, alt: 0.32 },  // "Show on globe"
+  timeline: { view: 'country:peru', id: 'peru-caral-norte-chico' },  // "Timeline"
+  timelineIds: ['peru-caral-norte-chico'],        // gold-edged in any timeline view
+  sources: [ { title: '…', url: 'https://…' } ],
+}
+```
+
+`scripts/check-cradles.js` (in `npm run validate`) checks the ids and timeline items resolve, the go point is inside the shape in that year, each cradle has one or two lines and two or more sources, the Egypt (secondary) and Caral (3500–2600 BCE, maritime) debates are present, and the view starts off.
+
 ## How to add data
 
 1. **A new country:** add `data/countries/<id>.json` in the format above. Nothing else to register — the build lists it in the picker.

@@ -1012,7 +1012,8 @@ let THREE_NS = null;
 function capMaterialFor(d, rgba) {
   if (!THREE_NS) return undefined; // fall back to Globe.gl default until three is loaded
   const hatch = featureLayer(d) === 'people';
-  const feather = featherModeFor(d);
+  // Cradles view: lit shapes are a solid gold fill (no feathered fade), so they read on desert too.
+  const feather = isHighlightedFeature(d) ? null : featherModeFor(d);
   const key = `${rgba}|${hatch ? 'hatch' : 'solid'}|${feather || 'crisp'}`;
   let mat = capMaterialCache.get(key);
   if (!mat) {
@@ -1323,11 +1324,57 @@ function isSelectedFeature(d) {
   return Boolean(selectedEntityId && id && id === selectedEntityId);
 }
 
+// Cradles of civilisation view (src/cradles.js): entity ids lit in gold, each within [from, to]
+// years; everything else is dimmed. null = off (the default).
+let highlightSpec = null;
+
+function isHighlightedFeature(d) {
+  if (!highlightSpec) return false;
+  const ranges = highlightSpec.get(featureEntityId(d));
+  if (!ranges) return false;
+  const y = currentPolygonYear;
+  return ranges.some(([a, b]) => y >= a && y <= b);
+}
+
+/**
+ * Highlight a set of existing shapes (no new geometry): [{ id, from, to }], or null to clear.
+ * @param {{ id: string, from: number, to: number }[]|null} spec
+ */
+export function setGlobeHighlight(spec) {
+  let next = null;
+  if (Array.isArray(spec) && spec.length) {
+    next = new Map();
+    for (const { id, from, to } of spec) {
+      if (!next.has(id)) next.set(id, []);
+      next.get(id).push([Number.isFinite(from) ? from : -Infinity, Number.isFinite(to) ? to : Infinity]);
+    }
+  }
+  if (!next && !highlightSpec) return;
+  highlightSpec = next;
+  if (globe && mounted) {
+    applyPolygonLayer();
+    if (Number.isFinite(currentPolygonYear)) {
+      try {
+        globe.polygonsData(polygonsForYear(currentPolygonYear));
+      } catch (err) {
+        console.warn('Failed to refresh highlighted globe polygons:', err);
+      }
+    }
+  }
+}
+
 function capColorFor(d) {
   const base = d.opacity ?? d.properties?.opacity;
-  const opacity = isSelectedFeature(d)
+  let opacity = isSelectedFeature(d)
     ? Math.min(0.72, Math.max(0.38, (Number(base) || 0.43) * 1.45))
     : base;
+  if (highlightSpec && !isSelectedFeature(d)) {
+    const b = Number(base) || 0.43;
+    // Lit shapes keep their own colour, solid and stronger, inside a gold edge (gold fill vanished
+    // on desert); everything else is dimmed.
+    if (isHighlightedFeature(d)) return hexToRgba(d.color || d.properties?.color, featureLayer(d) === 'presence' ? 0.5 : 0.66);
+    opacity = Math.round(b * 0.3 * 100) / 100;
+  }
   return hexToRgba(d.color || d.properties?.color, opacity);
 }
 
@@ -1531,6 +1578,8 @@ function applyPolygonLayer() {
     // presence no edge (soft wash). Day 34 removed the depth shimmer that forced 0.12 strokes.
     .polygonStrokeColor((d) => {
       if (isSelectedFeature(d)) return 'rgba(255, 255, 255, 0.95)';
+      if (isHighlightedFeature(d)) return 'rgba(243, 205, 122, 0.95)';
+      if (highlightSpec && featureLayer(d) !== 'presence') return 'rgba(255, 255, 255, 0.1)';
       const layer = featureLayer(d);
       // Day 64: lidar-mapped landscapes are small (35–300 km across) and have no interior for the
       // wash to build up in, so they get a teal edge (dotted when conjectural) to read on the map.
