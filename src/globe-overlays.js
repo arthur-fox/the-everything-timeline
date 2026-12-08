@@ -69,6 +69,7 @@ import { koreaPolities, applyKoreaShapeFixes } from './globe-pack-south-korea.js
 import { japanPolities, applyJapanShapeFixes } from './globe-pack-japan.js';
 import { vietNamPolities, applyVietNamShapeFixes } from './globe-pack-viet-nam.js';
 import { thailandPolities, applyThailandShapeFixes } from './globe-pack-thailand.js';
+import { indonesiaPolities, applyIndonesiaShapeFixes } from './globe-pack-indonesia.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6642,6 +6643,15 @@ for (const ent of thailandPolities) {
   if (i >= 0) spatialEntities[i] = ent;
   else spatialEntities.push(ent);
 }
+// Day 103 — Indonesia globe refinement (globe-pack-indonesia.js): Kutai, Tarumanagara, Kalingga, Sunda, the
+// Warmadewas, Kediri, Janggala, Singhasari, Pagaruyung, Samudera Pasai, Demak, Cirebon, Banten, Pajang, Surabaya,
+// Blambangan, Gelgel, Banjar, Kutai Kartanegara, Gowa, Bone, Ternate, Tidore and the VOC, with Medang, Majapahit,
+// Mataram and Aceh redrawn (400–1813); Srivijaya is redrawn by applyIndonesiaShapeFixes below.
+for (const ent of indonesiaPolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
 
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
@@ -6762,6 +6772,9 @@ applyJapanShapeFixes(spatialEntities);
 applyVietNamShapeFixes(spatialEntities, resolveRegionRing);
 // Day 102 — rings over Thailand trimmed off the Thailand pack; see globe-pack-thailand.js.
 applyThailandShapeFixes(spatialEntities, resolveRegionRing);
+// Day 103 — Srivijaya redrawn (keeping its peninsula regions) and the rings over Indonesia trimmed off the
+// Indonesia pack; see globe-pack-indonesia.js.
+applyIndonesiaShapeFixes(spatialEntities, resolveRegionRing);
 
 export { peopleEntities, PEOPLE_PACK_IDS, presenceEntities, PRESENCE_PACK_IDS };
 
