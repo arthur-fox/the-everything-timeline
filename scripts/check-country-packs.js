@@ -10,7 +10,7 @@
  * Haiti/Dominican Republic (Day 79, src/globe-pack-haiti-dr.js), Jamaica (Day 80,
  * src/globe-pack-jamaica.js), Guatemala (Day 81, src/globe-pack-guatemala.js), the Mexico refinement (Day 82,
  * src/globe-pack-mexico.js), DR Congo (Day 83, src/globe-pack-dr-congo.js) Angola (Day 84,
- * src/globe-pack-angola.js), Cameroon (Day 85, src/globe-pack-cameroon.js), Chad (Day 86, src/globe-pack-chad.js), Serbia (Day 87, src/globe-pack-serbia.js), Bulgaria (Day 88, src/globe-pack-bulgaria.js), Romania (Day 89, src/globe-pack-romania.js), Croatia (Day 90, src/globe-pack-croatia.js), Albania (Day 91, src/globe-pack-albania.js), the Greece refinement (Day 92, src/globe-pack-greece.js), Pakistan (Day 93, src/globe-pack-pakistan.js), Bangladesh (Day 94, src/globe-pack-bangladesh.js), Sri Lanka (Day 95, src/globe-pack-sri-lanka.js), Nepal (Day 96, src/globe-pack-nepal.js), India (Day 97, src/globe-pack-india.js), the China globe refinement (Day 98, src/globe-pack-china.js), the South Korea globe refinement (Day 99, src/globe-pack-south-korea.js), the Japan globe refinement (Day 100, src/globe-pack-japan.js), the Viet Nam globe refinement (Day 101, src/globe-pack-viet-nam.js), the Thailand globe refinement (Day 102, src/globe-pack-thailand.js), the Indonesia globe refinement (Day 103, src/globe-pack-indonesia.js) and the Iran globe refinement (Day 104, src/globe-pack-iran.js). Add a pack to PACKS to cover it. `PACK=<country>` checks one
+ * src/globe-pack-angola.js), Cameroon (Day 85, src/globe-pack-cameroon.js), Chad (Day 86, src/globe-pack-chad.js), Serbia (Day 87, src/globe-pack-serbia.js), Bulgaria (Day 88, src/globe-pack-bulgaria.js), Romania (Day 89, src/globe-pack-romania.js), Croatia (Day 90, src/globe-pack-croatia.js), Albania (Day 91, src/globe-pack-albania.js), the Greece refinement (Day 92, src/globe-pack-greece.js), Pakistan (Day 93, src/globe-pack-pakistan.js), Bangladesh (Day 94, src/globe-pack-bangladesh.js), Sri Lanka (Day 95, src/globe-pack-sri-lanka.js), Nepal (Day 96, src/globe-pack-nepal.js), India (Day 97, src/globe-pack-india.js), the China globe refinement (Day 98, src/globe-pack-china.js), the South Korea globe refinement (Day 99, src/globe-pack-south-korea.js), the Japan globe refinement (Day 100, src/globe-pack-japan.js), the Viet Nam globe refinement (Day 101, src/globe-pack-viet-nam.js), the Thailand globe refinement (Day 102, src/globe-pack-thailand.js), the Indonesia globe refinement (Day 103, src/globe-pack-indonesia.js), the Iran globe refinement (Day 104, src/globe-pack-iran.js) and the Türkiye globe refinement (Day 105, src/globe-pack-turkiye.js). Add a pack to PACKS to cover it. `PACK=<country>` checks one
  * pack.
  *  - every ring is closed and does not cross itself;
  *  - shapes stay on land: every vertex is on land or the coast, and ≥97% of an interior grid is
@@ -69,6 +69,7 @@ import { vietNamPolities, vietNamShapeFixes } from '../src/globe-pack-viet-nam.j
 import { thailandPolities, thailandShapeFixes } from '../src/globe-pack-thailand.js';
 import { indonesiaPolities, indonesiaShapeFixes } from '../src/globe-pack-indonesia.js';
 import { iranPolities, iranShapeFixes } from '../src/globe-pack-iran.js';
+import { turkiyePolities, turkiyeShapeFixes } from '../src/globe-pack-turkiye.js';
 import { MERGE_STATS } from '../src/globe-med-pieces.js';
 import { getActiveOverlaysAtYear, getOverlayPolygonFeatures, spatialEntities, resolveRegionRing } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
@@ -4081,6 +4082,92 @@ const PACKS = [
         'sufid-khwarazm', 'mughal-kabul', 'safavid-iraq', 'bukhara-khanate', 'khiva-khanate', 'safavid-herat', 'ottoman-iraq', 'merv-qajar',
         'safavid-herat-abbas', 'afrasiyab-basra', 'safavid-baghdad', 'khanate-of-kalat', 'hotaki-dynasty', 'abdali-herat', 'durrani-empire'],
       remnants: [],
+    },
+  },
+  {
+    // Day 105 — Türkiye: Hittites redrawn, Urartu, Phrygia, Lydia redrawn, Danishmends, Sultanate of Rum, Trebizond,
+    // Armenian Cilicia, Karamanids, west Anatolian beyliks, Candar and the early Ottoman beylik. The Mongol steppe and
+    // the Ottoman Anatolia ring are notched off pack pieces while Trebizond, Candar and Karaman last; Greek coastal and
+    // Assyrian/Mitanni rings are notched off the pack.
+    country: 'turkey',
+    polities: turkiyePolities,
+    fixes: turkiyeShapeFixes,
+    redrawn: {
+      'hittite-empire': ['hatti', 'hatti-empire', 'arzawa'],
+      lydia: ['core', 'realm', 'ionia'],
+    },
+    trimmed: ['ottoman-empire', 'mongol-empire', 'classical-greece', 'mycenaean-greece', 'assyria', 'mitanni'],
+    dropped: [],
+    capitals: [
+      ['hittite-empire', -1650, 34.62, 40.02, 'Hattusa'],
+      ['urartu', -780, 43.40, 38.50, 'Tushpa'],
+      ['phrygia', -740, 31.99, 39.65, 'Gordion'],
+      ['lydia', -600, 28.04, 38.49, 'Sardis'],
+      ['danishmends', 1097, 37.02, 39.75, 'Sivas'],
+      ['sultanate-of-rum', 1101, 32.48, 37.87, 'Konya'],
+      ['empire-of-trebizond', 1204, 40.0, 40.7, 'Trebizond hinterland'],
+      ['cilician-armenia', 1198, 35.80, 37.25, 'Sis'],
+      ['karamanids', 1300, 33.22, 37.18, 'Karaman'],
+      ['west-anatolian-beyliks', 1300, 29.98, 39.42, 'Kütahya'],
+      ['candar-beylik', 1330, 33.78, 41.39, 'Kastamonu'],
+      ['ottoman-beylik', 1326, 29.06, 40.19, 'Bursa'],
+      ['ottoman-beylik', 1443, 26.56, 41.68, 'Edirne'],
+    ],
+    on: {
+      [-1250]: ['hittite-empire'],
+      [-700]: ['urartu', 'phrygia'],
+      [-560]: ['lydia'],
+      1100: ['danishmends', 'sultanate-of-rum'],
+      1220: ['sultanate-of-rum', 'empire-of-trebizond', 'cilician-armenia'],
+      1300: ['karamanids', 'west-anatolian-beyliks', 'candar-beylik', 'empire-of-trebizond'],
+      1400: ['ottoman-beylik', 'karamanids', 'candar-beylik', 'empire-of-trebizond'],
+      1450: ['ottoman-beylik', 'karamanids', 'candar-beylik', 'empire-of-trebizond'],
+      1470: ['karamanids'],
+    },
+    gone: {
+      [-1652]: ['hittite-empire'],
+      [-1192]: ['hittite-empire'],
+      [-679]: ['phrygia'],
+      [-545]: ['lydia'],
+      [-589]: ['urartu'],
+      1177: ['danishmends'],
+      1301: ['sultanate-of-rum'],
+      1377: ['cilician-armenia'],
+      1390: ['west-anatolian-beyliks'],
+      1454: ['ottoman-beylik'],
+      1462: ['empire-of-trebizond', 'candar-beylik'],
+      1488: ['karamanids'],
+      1815: turkiyePolities.map((e) => e.id),
+    },
+    absent: [],
+    present: [
+      ['hittite-empire', -1250, 'syria'],
+      ['ottoman-empire', 1500, 'anatolia-balkans'],
+      ['ottoman-empire', 1520, 'jazira'],
+    ],
+    notOver: [
+      ['mongol-empire', 1280, 32.48, 37.87, 'Konya (Rum’s)'],
+      ['mongol-empire', 1300, 39.72, 41.00, 'Trebizond'],
+      ['classical-greece', -600, 28.04, 38.49, 'Sardis (Lydia’s)'],
+      ['mycenaean-greece', -1250, 27.34, 37.94, 'Ephesus (Hittite Arzawa)'],
+      ['assyria', -700, 43.34, 38.50, 'Tushpa (Urartu)'],
+      ['ottoman-empire', 1470, 33.22, 37.18, 'Karaman (Karamanids until 1487)'],
+      ['mitanni', -1300, 39.90, 41.28, 'Erzurum (Hittite)'],
+    ],
+    noOverlap: {
+      from: -1650,
+      to: 1500,
+      box: [26, 36, 44.5, 42.2],
+      planar: true,
+      with: ['hittite-empire', 'lydia', 'ottoman-empire', 'mongol-empire', 'classical-greece', 'mycenaean-greece', 'assyria', 'mitanni',
+        'byzantine-empire', 'achaemenid-empire', 'seleucid-empire', 'roman-empire', 'roman-republic', 'attalid-pergamon',
+        'safavid-empire', 'qara-qoyunlu', 'aq-qoyunlu', 'mosul-atabegs', 'abbasid-caliphate', 'umayyad-caliphate',
+        'sassanid-empire', 'parthian-empire', 'knights-hospitaller-rhodes', 'first-bulgarian-empire', 'second-bulgarian-empire'],
+      remnants: [
+        [1210, 'mosul-atabegs', 'mosul'], [1215, 'mosul-atabegs', 'mosul'], [1220, 'mosul-atabegs', 'mosul'],
+        [1225, 'mosul-atabegs', 'mosul'], [1230, 'mosul-atabegs', 'mosul'], [1235, 'mosul-atabegs', 'mosul'], [1240, 'mosul-atabegs', 'mosul'],
+        [1445, 'qara-qoyunlu', 'iraq'], [1450, 'qara-qoyunlu', 'iraq'],
+      ],
     },
   },
 ];

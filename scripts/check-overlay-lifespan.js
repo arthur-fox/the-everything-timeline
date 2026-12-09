@@ -41,6 +41,7 @@ import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
 import { thailandPolities } from '../src/globe-pack-thailand.js';
 import { indonesiaPolities } from '../src/globe-pack-indonesia.js';
 import { iranPolities } from '../src/globe-pack-iran.js';
+import { turkiyePolities } from '../src/globe-pack-turkiye.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -631,6 +632,19 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('rawwadids', 1000, TAB) && over('ilkhanate', 1300, TAB) && over('qara-qoyunlu', 1450, TAB) && over('aq-qoyunlu', 1480, TAB) && over('safavid-empire', 1510, TAB) && !over('ottoman-empire', 1650, TAB), 'Tabriz Rawwadid, Ilkhanid, Qara and Aq Qoyunlu, then Safavid');
     assert(over('buyids-iran', 950, SHZ) && over('salghurids', 1200, SHZ) && over('injuids', 1340, SHZ) && over('muzaffarids', 1380, SHZ) && over('zand-dynasty', 1770, SHZ) && over('qajar-dynasty', 1800, SHZ), 'Shiraz Buyid, Salghurid, Injuid, Muzaffarid, Zand, then Qajar');
     assert(over('tahirids', 850, MHD) && over('saffarids', 880, MHD) && over('afsharid-dynasty', 1760, MHD) && !over('mongol-empire', 1300, MHD), 'Mashhad Tahirid, Saffarid, then Afsharid; the Mongol ring off Khorasan');
+  }
+  // Day 105: Türkiye — Urartu, Phrygia, Danishmends, Rum, Trebizond, Cilician Armenia, Karamanids, west beyliks, Candar, early Ottomans; Hittite and Lydia redrawn.
+  assert(gIn('urartu', -860, -600) && gIn('phrygia', -800, -681) && gIn('danishmends', 1071, 1175), 'Urartu, Phrygia, Danishmends');
+  assert(gIn('sultanate-of-rum', 1077, 1299) && gIn('empire-of-trebizond', 1204, 1460) && gIn('ottoman-beylik', 1299, 1452), 'Rum, Trebizond, early Ottomans');
+  assert(idsAt(1300).has('karamanids') && idsAt(1300).has('west-anatolian-beyliks') && idsAt(1300).has('candar-beylik'), 'Beyliks together c. 1300');
+  assert(turkiyePolities.every((e) => !idsAt(1815).has(e.id)), 'Türkiye pack polities off at the 1815 nations hand-off');
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    const KON = [32.48, 37.87], TRB = [40.0, 40.7], BUR = [29.06, 40.19], VAN = [43.34, 38.50];
+    assert(over('sultanate-of-rum', 1220, KON) && over('karamanids', 1400, KON) && !over('mongol-empire', 1280, KON), 'Konya Rum then Karaman; Mongols off');
+    assert(over('empire-of-trebizond', 1300, TRB) && over('ottoman-empire', 1500, BUR) && !over('empire-of-trebizond', 1500, TRB), 'Trebizond then Ottoman');
+    assert(over('ottoman-beylik', 1330, BUR) && over('ottoman-empire', 1500, BUR), 'Bursa Ottoman beylik then empire');
+    assert(over('urartu', -700, VAN) && over('hittite-empire', -1250, [34.62, 40.02]), 'Van Urartian; Hattusa Hittite');
   }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);

@@ -1440,6 +1440,24 @@ export const CITIES = [
   C('soltaniyeh', 36.43, 48.80, 3, 1305, null, 'Soltaniyeh', { ranks: [[1400, 4]] }),
   C('bandar-abbas', 27.19, 56.27, 4, 1622, null, 'Bandar Abbas'),
   C('bushehr', 28.97, 50.84, 4, 1734, null, 'Bushehr'),
+  // Day 105 — Türkiye globe refinement (globe-pack-turkiye.js): Hittite and Phrygian seats, Seljuk and beylik
+  // capitals (Istanbul, Ankara, Bursa, İzmir, Konya, Trabzon, Edirne, Sardis, Ephesus, Troy, Hattusa, Gordion,
+  // Tarsus, Sinop, Pergamon, Miletus and Halicarnassus already exist).
+  C('amasya', 40.65, 35.83, 4, -300, null, 'Amaseia', 1100, 'Amasya'),
+  C('sivas', 39.75, 37.02, 3, -100, null, 'Sebasteia', 1100, 'Sivas'),
+  C('kayseri', 38.73, 35.49, 3, -100, null, 'Mazaca', 100, 'Caesarea', 1100, 'Kayseri'),
+  C('van', 38.50, 43.34, 3, -800, null, 'Tushpa', 600, 'Van'),
+  C('diyarbakir', 37.91, 40.23, 3, -300, null, 'Amida', 650, 'Diyar Bakr', 1930, 'Diyarbakır'),
+  C('antalya', 36.89, 30.71, 4, -150, null, 'Attaleia', 1100, 'Antalya'),
+  C('gaziantep', 37.07, 37.38, 4, 100, null, 'Ayntab', 1930, 'Gaziantep'),
+  C('erzurum', 39.90, 41.28, 3, 400, null, 'Theodosiopolis', 1100, 'Erzurum'),
+  C('mardin', 37.31, 40.73, 4, 400, null, 'Marida', 1100, 'Mardin'),
+  C('iznik', 40.43, 29.72, 3, -300, null, 'Nicaea', 1331, 'İznik', { ranks: [[1400, 4]] }),
+  C('izmit', 40.77, 29.92, 4, -250, null, 'Nicomedia', 1400, 'İzmit'),
+  C('karaman', 37.18, 33.22, 4, 1250, null, 'Larende', 1400, 'Karaman'),
+  C('sogut', 40.02, 30.18, 4, 1200, null, 'Söğüt'),
+  C('manzikert', 39.14, 42.46, 4, 800, null, 'Manzikert'),
+  C('sis', 37.25, 35.80, 4, 1080, 1375, 'Sis'),
 ];
 
 
