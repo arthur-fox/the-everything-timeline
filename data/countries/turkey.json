@@ -2,9 +2,29 @@
   "id": "turkey",
   "name": "Turkey",
   "flag": "🇹🇷",
-  "minYear": 1071,
+  "minYear": -2000,
   "maxYear": 2025,
   "categories": [
+    {
+      "id": "ancient",
+      "name": "Ancient Anatolia",
+      "color": "#B45309"
+    },
+    {
+      "id": "classical",
+      "name": "Classical & Hellenistic",
+      "color": "#1D4ED8"
+    },
+    {
+      "id": "byzantine",
+      "name": "Byzantine Anatolia",
+      "color": "#7C3AED"
+    },
+    {
+      "id": "seljuk",
+      "name": "Seljuks & Beyliks",
+      "color": "#0F766E"
+    },
     {
       "id": "ottoman",
       "name": "Ottoman Empire",
@@ -28,6 +48,428 @@
   ],
   "items": [
     {
+      "id": "tr-hittites",
+      "name": "The Hittites",
+      "start": -1650,
+      "end": -1180,
+      "region": "ancient",
+      "icon": "🗡️",
+      "description": "The Hittite kingdom of Hattusa ruled central Anatolia from the 17th century BCE; under Suppiluliuma I and Muwatalli II it became a Near Eastern empire that fought Egypt at Kadesh (c. 1274 BCE). The empire collapsed in the upheavals of c. 1200 BCE; Neo-Hittite city-states survived in the south-east.",
+      "sources": [
+        {
+          "name": "Wikipedia — Hittites",
+          "url": "https://en.wikipedia.org/wiki/Hittites"
+        },
+        {
+          "name": "Wikipedia — Hattusa",
+          "url": "https://en.wikipedia.org/wiki/Hattusa"
+        },
+        {
+          "name": "Wikipedia — Battle of Kadesh",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+        }
+      ]
+    },
+    {
+      "id": "tr-urartu",
+      "name": "Urartu",
+      "start": -860,
+      "end": -590,
+      "region": "ancient",
+      "icon": "🏔️",
+      "description": "The kingdom of Urartu (Biainili), centred on Tushpa (Van), rivalled Assyria for the Armenian Highlands and eastern Anatolia from the 9th to the 6th century BCE. Rusa II’s fortresses and canals mark its height; the Medes and Scythians ended it c. 590 BCE.",
+      "sources": [
+        {
+          "name": "Wikipedia — Urartu",
+          "url": "https://en.wikipedia.org/wiki/Urartu"
+        },
+        {
+          "name": "Wikipedia — Tushpa",
+          "url": "https://en.wikipedia.org/wiki/Tushpa"
+        },
+        {
+          "name": "Wikipedia — Rusa II",
+          "url": "https://en.wikipedia.org/wiki/Rusa_II"
+        }
+      ]
+    },
+    {
+      "id": "tr-phrygia",
+      "name": "Phrygia",
+      "start": -800,
+      "end": -650,
+      "region": "ancient",
+      "icon": "🪢",
+      "description": "Phrygia, with its capital at Gordion on the Sangarios, dominated west-central Anatolia after the Hittite collapse. King Midas (Mita) dealt with Assyria; Cimmerian invasions in the early 7th century BCE broke Phrygian power, and Lydia absorbed the west.",
+      "sources": [
+        {
+          "name": "Wikipedia — Phrygia",
+          "url": "https://en.wikipedia.org/wiki/Phrygia"
+        },
+        {
+          "name": "Wikipedia — Gordion",
+          "url": "https://en.wikipedia.org/wiki/Gordion"
+        },
+        {
+          "name": "Wikipedia — Midas",
+          "url": "https://en.wikipedia.org/wiki/Midas"
+        }
+      ]
+    },
+    {
+      "id": "tr-lydia",
+      "name": "Lydia",
+      "start": -680,
+      "end": -546,
+      "region": "ancient",
+      "icon": "🪙",
+      "description": "The Mermnad kings of Lydia, from Gyges to Croesus, ruled from Sardis and coined the first electrum money. Croesus held western Anatolia to the Halys until Cyrus the Great took Sardis (546 BCE) and made Lydia a Persian satrapy.",
+      "sources": [
+        {
+          "name": "Wikipedia — Lydia",
+          "url": "https://en.wikipedia.org/wiki/Lydia"
+        },
+        {
+          "name": "Wikipedia — Croesus",
+          "url": "https://en.wikipedia.org/wiki/Croesus"
+        },
+        {
+          "name": "Wikipedia — Sardis",
+          "url": "https://en.wikipedia.org/wiki/Sardis"
+        }
+      ]
+    },
+    {
+      "id": "tr-achaemenid-anatolia",
+      "name": "Persian Anatolia",
+      "start": -546,
+      "end": -334,
+      "region": "classical",
+      "icon": "🦅",
+      "description": "Under the Achaemenids Anatolia was divided into satrapies (Lydia, Phrygia, Cappadocia, Cilicia, Armenia). Greek cities of Ionia revolted (499–493 BCE); Alexander crossed at Abydos in 334 BCE and ended Persian rule after Granicus and Issus.",
+      "sources": [
+        {
+          "name": "Wikipedia — Achaemenid Empire",
+          "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+        },
+        {
+          "name": "Wikipedia — Ionian Revolt",
+          "url": "https://en.wikipedia.org/wiki/Ionian_Revolt"
+        },
+        {
+          "name": "Wikipedia — Battle of Granicus",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Granicus"
+        }
+      ]
+    },
+    {
+      "id": "tr-hellenistic",
+      "name": "Hellenistic Anatolia",
+      "start": -334,
+      "end": -130,
+      "region": "classical",
+      "icon": "🏛️",
+      "description": "Alexander’s successors and local dynasts carved Anatolia: Antigonus, Lysimachus, the Seleucids, Pergamon under the Attalids, Pontus, Cappadocia, Bithynia and Galatia. Rome inherited Pergamon in 133 BCE and steadily annexed the rest.",
+      "sources": [
+        {
+          "name": "Wikipedia — Attalid dynasty",
+          "url": "https://en.wikipedia.org/wiki/Attalid_dynasty"
+        },
+        {
+          "name": "Wikipedia — Kingdom of Pontus",
+          "url": "https://en.wikipedia.org/wiki/Kingdom_of_Pontus"
+        },
+        {
+          "name": "Wikipedia — Galatia",
+          "url": "https://en.wikipedia.org/wiki/Galatia"
+        }
+      ]
+    },
+    {
+      "id": "tr-roman-anatolia",
+      "name": "Roman Anatolia",
+      "start": -129,
+      "end": 395,
+      "region": "classical",
+      "icon": "🛡️",
+      "description": "Rome organised western Anatolia as Asia, Bithynia et Pontus, Galatia, Cappadocia, Lycia et Pamphylia and Cilicia. Cities such as Ephesus, Pergamon and Antioch flourished; Christianity spread from Paul’s journeys. The empire’s east became Byzantine after 395.",
+      "sources": [
+        {
+          "name": "Wikipedia — Asia (Roman province)",
+          "url": "https://en.wikipedia.org/wiki/Asia_(Roman_province)"
+        },
+        {
+          "name": "Wikipedia — Ephesus",
+          "url": "https://en.wikipedia.org/wiki/Ephesus"
+        },
+        {
+          "name": "Wikipedia — Cappadocia (Roman province)",
+          "url": "https://en.wikipedia.org/wiki/Cappadocia_(Roman_province)"
+        }
+      ]
+    },
+    {
+      "id": "tr-byzantine-anatolia",
+      "name": "Byzantine Anatolia",
+      "start": 395,
+      "end": 1071,
+      "region": "byzantine",
+      "icon": "☦️",
+      "description": "Anatolia was the demographic and military core of Byzantium: the themes of Opsikion, Anatolikon, Armeniakon and Thrakesion held the plateau against Arabs and later Turks. The Battle of Manzikert (1071) opened the plateau to the Seljuks.",
+      "sources": [
+        {
+          "name": "Wikipedia — Byzantine Empire",
+          "url": "https://en.wikipedia.org/wiki/Byzantine_Empire"
+        },
+        {
+          "name": "Wikipedia — Theme (Byzantine district)",
+          "url": "https://en.wikipedia.org/wiki/Theme_(Byzantine_district)"
+        },
+        {
+          "name": "Wikipedia — Battle of Manzikert",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert"
+        }
+      ]
+    },
+    {
+      "id": "tr-manzikert",
+      "name": "Manzikert and the Turkish settlement",
+      "start": 1071,
+      "end": 1097,
+      "region": "seljuk",
+      "icon": "⚔️",
+      "description": "Alp Arslan’s victory at Manzikert (1071) shattered Byzantine control of the plateau. Turkmen groups settled central and eastern Anatolia; Suleiman ibn Qutalmish founded the Seljuk Sultanate of Rum, while the Danishmendids held the north-east.",
+      "sources": [
+        {
+          "name": "Wikipedia — Battle of Manzikert",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert"
+        },
+        {
+          "name": "Wikipedia — Alp Arslan",
+          "url": "https://en.wikipedia.org/wiki/Alp_Arslan"
+        },
+        {
+          "name": "Wikipedia — Suleiman ibn Qutalmish",
+          "url": "https://en.wikipedia.org/wiki/Suleiman_ibn_Qutalmish"
+        }
+      ]
+    },
+    {
+      "id": "tr-danishmends",
+      "name": "The Danishmendids",
+      "start": 1071,
+      "end": 1178,
+      "region": "seljuk",
+      "icon": "🏰",
+      "description": "The Danishmendid beylik, founded by Danishmend Gazi after Manzikert, ruled from Sivas, Niksar and Amasya and contested the north-east with the Sultanate of Rum and Byzantium. Kilij Arslan II absorbed the last Danishmendid lands by 1178.",
+      "sources": [
+        {
+          "name": "Wikipedia — Danishmends",
+          "url": "https://en.wikipedia.org/wiki/Danishmends"
+        },
+        {
+          "name": "Wikipedia — Danishmend Gazi",
+          "url": "https://en.wikipedia.org/wiki/Danishmend_Gazi"
+        },
+        {
+          "name": "Wikipedia — Melik Danishmend",
+          "url": "https://en.wikipedia.org/wiki/Melik_Danishmend"
+        }
+      ]
+    },
+    {
+      "id": "tr-sultanate-of-rum",
+      "name": "Sultanate of Rum",
+      "start": 1077,
+      "end": 1308,
+      "region": "seljuk",
+      "icon": "🌙",
+      "description": "The Seljuk Sultanate of Rum, centred on Konya (Iconium), ruled most of Anatolia from the late 11th century. It peaked under Kilij Arslan II and Alaeddin Keykubad I; the Mongol victory at Köse Dağ (1243) made the sultans Ilkhanid vassals, and the sultanate dissolved into beyliks by 1308.",
+      "sources": [
+        {
+          "name": "Wikipedia — Sultanate of Rum",
+          "url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum"
+        },
+        {
+          "name": "Wikipedia — Kilij Arslan II",
+          "url": "https://en.wikipedia.org/wiki/Kilij_Arslan_II"
+        },
+        {
+          "name": "Wikipedia — Kayqubad I",
+          "url": "https://en.wikipedia.org/wiki/Kayqubad_I"
+        },
+        {
+          "name": "Wikipedia — Battle of Köse Dağ",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Köse_Dağ"
+        }
+      ]
+    },
+    {
+      "id": "tr-trebizond",
+      "name": "Empire of Trebizond",
+      "start": 1204,
+      "end": 1461,
+      "region": "byzantine",
+      "icon": "🦅",
+      "description": "When the Fourth Crusade took Constantinople (1204), the Komnenos brothers founded an empire at Trebizond on the Black Sea. It traded through the Silk Road, paid tribute to the Mongols and Turks, and fell to Mehmed II in 1461 — the last Byzantine Greek state.",
+      "sources": [
+        {
+          "name": "Wikipedia — Empire of Trebizond",
+          "url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond"
+        },
+        {
+          "name": "Wikipedia — Alexios I of Trebizond",
+          "url": "https://en.wikipedia.org/wiki/Alexios_I_of_Trebizond"
+        },
+        {
+          "name": "Wikipedia — David of Trebizond",
+          "url": "https://en.wikipedia.org/wiki/David_of_Trebizond"
+        }
+      ]
+    },
+    {
+      "id": "tr-cilician-armenia",
+      "name": "Armenian Cilicia",
+      "start": 1080,
+      "end": 1375,
+      "region": "seljuk",
+      "icon": "✝️",
+      "description": "Armenian lords under Ruben and then the Hetumids and Lusignans built a kingdom in Cilicia (from Tarsus and Sis). It allied with the Crusaders and Mongols; the Mamluks took Sis in 1375 and ended the kingdom.",
+      "sources": [
+        {
+          "name": "Wikipedia — Armenian Kingdom of Cilicia",
+          "url": "https://en.wikipedia.org/wiki/Armenian_Kingdom_of_Cilicia"
+        },
+        {
+          "name": "Wikipedia — Leo I, King of Armenia",
+          "url": "https://en.wikipedia.org/wiki/Leo_I,_King_of_Armenia"
+        },
+        {
+          "name": "Wikipedia — Sis (ancient city)",
+          "url": "https://en.wikipedia.org/wiki/Sis_(ancient_city)"
+        }
+      ]
+    },
+    {
+      "id": "tr-beyliks",
+      "name": "Anatolian beyliks",
+      "start": 1243,
+      "end": 1517,
+      "region": "seljuk",
+      "icon": "🗡️",
+      "description": "After Köse Dağ (1243) Anatolia fractured into Turkish beyliks: Karaman, Germiyan, Aydın, Menteşe, Saruhan, Candar, Hamid, Teke, Dulkadir and others. The Ottomans rose among them in Bithynia; Selim I absorbed the last (Dulkadir) in 1515–17.",
+      "sources": [
+        {
+          "name": "Wikipedia — Anatolian beyliks",
+          "url": "https://en.wikipedia.org/wiki/Anatolian_beyliks"
+        },
+        {
+          "name": "Wikipedia — Germiyanids",
+          "url": "https://en.wikipedia.org/wiki/Germiyanids"
+        },
+        {
+          "name": "Wikipedia — Aydinids",
+          "url": "https://en.wikipedia.org/wiki/Aydinids"
+        },
+        {
+          "name": "Wikipedia — Candar dynasty",
+          "url": "https://en.wikipedia.org/wiki/Candar_dynasty"
+        }
+      ]
+    },
+    {
+      "id": "tr-karamanids",
+      "name": "Karamanids",
+      "start": 1250,
+      "end": 1487,
+      "region": "seljuk",
+      "icon": "🏇",
+      "description": "The Karamanid beylik, centred on Larende (Karaman) and briefly Konya, was the strongest rival of the early Ottomans in Anatolia. Mehmed II and Bayezid II finally annexed it (1468–1487).",
+      "sources": [
+        {
+          "name": "Wikipedia — Karamanids",
+          "url": "https://en.wikipedia.org/wiki/Karamanids"
+        },
+        {
+          "name": "Wikipedia — Karaman",
+          "url": "https://en.wikipedia.org/wiki/Karaman"
+        },
+        {
+          "name": "Wikipedia — Mehmed II",
+          "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+        }
+      ]
+    },
+    {
+      "id": "tr-early-ottomans",
+      "name": "Early Ottoman beylik",
+      "start": 1299,
+      "end": 1453,
+      "region": "ottoman",
+      "icon": "🌙",
+      "description": "Osman I’s beylik around Söğüt and Bursa expanded under Orhan, Murad I and Bayezid I into Thrace and the Balkans. Timur defeated Bayezid at Ankara (1402); recovery under Mehmed I and Murad II led to Mehmed II’s conquest of Constantinople (1453).",
+      "sources": [
+        {
+          "name": "Wikipedia — Osman I",
+          "url": "https://en.wikipedia.org/wiki/Osman_I"
+        },
+        {
+          "name": "Wikipedia — Orhan",
+          "url": "https://en.wikipedia.org/wiki/Orhan"
+        },
+        {
+          "name": "Wikipedia — Bayezid I",
+          "url": "https://en.wikipedia.org/wiki/Bayezid_I"
+        },
+        {
+          "name": "Wikipedia — Battle of Ankara",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Ankara"
+        }
+      ]
+    },
+    {
+      "id": "tr-constantinople-1453",
+      "name": "The fall of Constantinople",
+      "start": 1453,
+      "end": 1453,
+      "region": "conflicts",
+      "icon": "🏰",
+      "description": "Mehmed II took Constantinople on 29 May 1453 after a 53-day siege, ending the Byzantine Empire. The city became the Ottoman capital (Kostantiniyye / Istanbul); Hagia Sophia was converted into a mosque.",
+      "sources": [
+        {
+          "name": "Wikipedia — Fall of Constantinople",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+        },
+        {
+          "name": "Wikipedia — Mehmed II",
+          "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+        }
+      ]
+    },
+    {
+      "id": "tr-selim-suleiman",
+      "name": "Selim and Suleiman",
+      "start": 1512,
+      "end": 1566,
+      "region": "ottoman",
+      "icon": "👑",
+      "description": "Selim I defeated the Safavids at Chaldiran (1514) and took the Mamluk lands (1516–17), adding Egypt, Syria and the Hijaz. Suleiman the Magnificent (1520–1566) besieged Vienna (1529), took Baghdad (1534) and issued the Kanunnames of the classical empire.",
+      "sources": [
+        {
+          "name": "Wikipedia — Selim I",
+          "url": "https://en.wikipedia.org/wiki/Selim_I"
+        },
+        {
+          "name": "Wikipedia — Suleiman the Magnificent",
+          "url": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+        },
+        {
+          "name": "Wikipedia — Battle of Chaldiran",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Chaldiran"
+        }
+      ]
+    },
+    {
       "id": "seljuk-anatolia",
       "name": "Seljuk & Pre-Ottoman Anatolia",
       "start": 1071,
@@ -45,6 +487,20 @@
           "name": "Mongol Domination",
           "start": 1243,
           "end": 1299
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia — Battle of Manzikert",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert"
+        },
+        {
+          "name": "Wikipedia — Sultanate of Rum",
+          "url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum"
+        },
+        {
+          "name": "Wikipedia — Anatolian beyliks",
+          "url": "https://en.wikipedia.org/wiki/Anatolian_beyliks"
         }
       ]
     },
@@ -72,6 +528,20 @@
           "start": 1520,
           "end": 1566
         }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia — Ottoman Empire",
+          "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+        },
+        {
+          "name": "Wikipedia — Fall of Constantinople",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+        },
+        {
+          "name": "Wikipedia — Suleiman the Magnificent",
+          "url": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+        }
       ]
     },
     {
@@ -97,6 +567,20 @@
           "name": "Continued Power",
           "start": 1572,
           "end": 1683
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia — Ottoman Empire",
+          "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+        },
+        {
+          "name": "Wikipedia — Battle of Lepanto",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+        },
+        {
+          "name": "Wikipedia — Treaty of Karlowitz",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz"
         }
       ]
     },
@@ -124,6 +608,20 @@
           "start": 1876,
           "end": 1908
         }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia — Ottoman Empire",
+          "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+        },
+        {
+          "name": "Wikipedia — Tanzimat",
+          "url": "https://en.wikipedia.org/wiki/Tanzimat"
+        },
+        {
+          "name": "Wikipedia — Young Turks",
+          "url": "https://en.wikipedia.org/wiki/Young_Turks"
+        }
       ]
     },
     {
@@ -150,6 +648,20 @@
           "start": 1919,
           "end": 1923
         }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia — Ottoman Empire",
+          "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+        },
+        {
+          "name": "Wikipedia — Armenian genocide",
+          "url": "https://en.wikipedia.org/wiki/Armenian_genocide"
+        },
+        {
+          "name": "Wikipedia — Turkish War of Independence",
+          "url": "https://en.wikipedia.org/wiki/Turkish_War_of_Independence"
+        }
       ]
     },
     {
@@ -175,6 +687,20 @@
           "name": "AKP Era",
           "start": 2002,
           "end": 2025
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia — Turkey",
+          "url": "https://en.wikipedia.org/wiki/Turkey"
+        },
+        {
+          "name": "Wikipedia — Mustafa Kemal Atatürk",
+          "url": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+        },
+        {
+          "name": "Wikipedia — Treaty of Lausanne",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Lausanne"
         }
       ]
     }

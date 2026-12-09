@@ -71,6 +71,7 @@ import { vietNamPolities, applyVietNamShapeFixes } from './globe-pack-viet-nam.j
 import { thailandPolities, applyThailandShapeFixes } from './globe-pack-thailand.js';
 import { indonesiaPolities, applyIndonesiaShapeFixes } from './globe-pack-indonesia.js';
 import { iranPolities, applyIranShapeFixes } from './globe-pack-iran.js';
+import { turkiyePolities, applyTurkiyeShapeFixes } from './globe-pack-turkiye.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6662,6 +6663,14 @@ for (const ent of iranPolities) {
   if (i >= 0) spatialEntities[i] = ent;
   else spatialEntities.push(ent);
 }
+// Day 105 — Türkiye globe refinement (globe-pack-turkiye.js): Urartu, Phrygia, the Danishmends, the Sultanate of Rum,
+// Trebizond, Armenian Cilicia, the Karamanids, the west Anatolian beyliks, Candar and the early Ottoman beylik
+// (−1650–1452); Hittite and Lydian Anatolia redrawn by applyTurkiyeShapeFixes.
+for (const ent of turkiyePolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
 
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
@@ -6789,6 +6798,9 @@ applyIndonesiaShapeFixes(spatialEntities, resolveRegionRing);
 // Saffarid, Seljuk, Jalayirid and Turkmen Iran added, the Mongol 'persia' ring dropped (the Ilkhanate is drawn) and the
 // rings over Iran trimmed off the pack; see globe-pack-iran.js.
 applyIranShapeFixes(spatialEntities, resolveRegionRing);
+// Day 105 — Hittite and Lydian Anatolia redrawn from the Türkiye pack's pieces; the Ottoman ring notched off
+// Trebizond, Candar and Karaman while those polities last; see globe-pack-turkiye.js.
+applyTurkiyeShapeFixes(spatialEntities, resolveRegionRing);
 
 export { peopleEntities, PEOPLE_PACK_IDS, presenceEntities, PRESENCE_PACK_IDS };
 
