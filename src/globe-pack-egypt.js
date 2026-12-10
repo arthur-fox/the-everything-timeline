@@ -280,6 +280,8 @@ export const EG_DROPPED = [['kush', 'egypt', -1000, -600], ['byzantine-empire', 
 // Held keyframes so trimmed rings step rather than morph across the pack
 const EG_HOLDS = {"ottoman-empire":{"1518":1501,"1806":1807},"sassanid-empire":{"618":400,"629":638},"achaemenid-empire":{"-526":-539,"-405":-449,"-344":-386}};
 const EG_GRACE = {};
+const EG_GAP_ID = 'egypt-pack-gap';
+const EG_GAP_ENTITIES = ['ancient-egypt', 'byzantine-egypt'];
 const checksum = (ring) => ring.reduce((s, [x, y]) => s + x * 7 + y * 13, 0);
 const copyRegion = (r) => (typeof r === 'string' ? r : { ...r, ring: r.ring && r.ring.map((q) => [...q]) });
 
@@ -364,5 +366,18 @@ export function applyEgyptShapeFixes(entities, resolveRegionRing) {
     const ent = entities.find((x) => x.id === id);
     if (!ent) throw new Error(`egypt fixes: no entity ${id}`);
     for (const o of ent.overlays) if (o.year >= from && o.year <= to) o.regions = o.regions.filter((q) => (typeof q === 'string' ? q : q.id) !== region);
+  }
+  // Schema: an overlay snapshot needs >= 1 region. Gap years that are meant to draw
+  // nothing (Ancient Egypt hidden while the Saite / native-dynasty pack polities rule;
+  // Byzantine Egypt during the Sasanian occupation 619–629) carry one undrawable gap
+  // marker instead of an empty list: it has no ring and no shared template, so the
+  // morph skips it exactly as it skipped the empty list.
+  // Scoped to the two entities whose snapshots the Egypt fixes empty (on main no
+  // entity has an empty snapshot); any other empty snapshot is left for CI to flag.
+  for (const ent of entities) {
+    if (!EG_GAP_ENTITIES.includes(ent.id)) continue;
+    for (const o of ent.overlays || []) {
+      if (Array.isArray(o.regions) && o.regions.length === 0) o.regions = [{ id: EG_GAP_ID, name: 'Gap (nothing drawn)' }];
+    }
   }
 }
