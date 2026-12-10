@@ -51,6 +51,39 @@
           "start": -2686,
           "end": -2181
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Early Dynastic Period of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Old Kingdom of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Narmer",
+          "url": "https://en.wikipedia.org/wiki/Narmer"
+        }
+      ]
+    },
+    {
+      "id": "eg-first-intermediate",
+      "name": "First Intermediate Period",
+      "start": -2181,
+      "end": -2055,
+      "region": "pharaonic",
+      "icon": "🌾",
+      "description": "After the Old Kingdom the central state broke down and local nomarchs ruled from Heracleopolis and Thebes. Mentuhotep II of Thebes reunited Egypt around 2055 BCE and began the Middle Kingdom.",
+      "sources": [
+        {
+          "title": "Wikipedia — First Intermediate Period of Egypt",
+          "url": "https://en.wikipedia.org/wiki/First_Intermediate_Period_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Mentuhotep II",
+          "url": "https://en.wikipedia.org/wiki/Mentuhotep_II"
+        }
       ]
     },
     {
@@ -77,6 +110,112 @@
           "start": -1550,
           "end": -1069
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Middle Kingdom of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — New Kingdom of Egypt",
+          "url": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Second Intermediate Period of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Second_Intermediate_Period_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "eg-hyksos",
+      "name": "The Hyksos",
+      "start": -1650,
+      "end": -1550,
+      "region": "pharaonic",
+      "icon": "🐎",
+      "description": "The Hyksos, rulers of West Asian origin, held the eastern Delta from Avaris during the Second Intermediate Period. The Theban kings Seqenenre Tao, Kamose and Ahmose I fought them; Ahmose took Avaris and founded the New Kingdom.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hyksos",
+          "url": "https://en.wikipedia.org/wiki/Hyksos"
+        },
+        {
+          "title": "Wikipedia — Avaris",
+          "url": "https://en.wikipedia.org/wiki/Avaris"
+        },
+        {
+          "title": "Wikipedia — Ahmose I",
+          "url": "https://en.wikipedia.org/wiki/Ahmose_I"
+        }
+      ]
+    },
+    {
+      "id": "eg-new-kingdom-empire",
+      "name": "New Kingdom Empire",
+      "start": -1550,
+      "end": -1069,
+      "region": "pharaonic",
+      "icon": "𓋹",
+      "description": "The New Kingdom pharaohs — Hatshepsut, Thutmose III, Akhenaten, Ramesses II — ruled from Thebes and built an empire reaching the Euphrates and deep into Nubia. Ramesses II fought the Hittites at Kadesh (c. 1274 BCE); the Bronze Age collapse and the Sea Peoples weakened Egypt at the end of the period.",
+      "sources": [
+        {
+          "title": "Wikipedia — New Kingdom of Egypt",
+          "url": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Thutmose III",
+          "url": "https://en.wikipedia.org/wiki/Thutmose_III"
+        },
+        {
+          "title": "Wikipedia — Battle of Kadesh",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+        }
+      ]
+    },
+    {
+      "id": "eg-third-intermediate",
+      "name": "Third Intermediate Period",
+      "start": -1069,
+      "end": -664,
+      "region": "pharaonic",
+      "icon": "🐍",
+      "description": "Egypt split between Tanis in the Delta and the high priests of Amun at Thebes, then Libyan dynasties. The Kushite 25th dynasty (Piye, Taharqa) ruled Egypt and Nubia until the Assyrians under Esarhaddon and Ashurbanipal invaded (671–663 BCE).",
+      "sources": [
+        {
+          "title": "Wikipedia — Third Intermediate Period of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Twenty-fifth Dynasty of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Assyrian conquest of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Assyrian_conquest_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "eg-saite",
+      "name": "Saite Egypt",
+      "start": -664,
+      "end": -525,
+      "region": "pharaonic",
+      "icon": "⚓",
+      "description": "Psamtik I of Sais reunited Egypt with Assyrian backing and threw off Assyrian control. The 26th dynasty opened Egypt to Greek traders at Naukratis; Cambyses II of Persia conquered Egypt in 525 BCE.",
+      "sources": [
+        {
+          "title": "Wikipedia — Twenty-sixth Dynasty of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Psamtik I",
+          "url": "https://en.wikipedia.org/wiki/Psamtik_I"
+        },
+        {
+          "title": "Wikipedia — Naukratis",
+          "url": "https://en.wikipedia.org/wiki/Naukratis"
+        }
       ]
     },
     {
@@ -98,6 +237,131 @@
           "start": -332,
           "end": 30
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Late Period of ancient Egypt",
+          "url": "https://en.wikipedia.org/wiki/Late_Period_of_ancient_Egypt"
+        },
+        {
+          "title": "Wikipedia — Ptolemaic Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Ptolemaic_Kingdom"
+        }
+      ]
+    },
+    {
+      "id": "eg-persian-egypt",
+      "name": "Persian Egypt",
+      "start": -525,
+      "end": -404,
+      "region": "classical",
+      "icon": "🦅",
+      "description": "Egypt became a satrapy of the Achaemenid Empire after Cambyses II defeated Psamtik III at Pelusium (525 BCE). Darius I built a canal from the Nile to the Red Sea. Egyptian revolts, backed at times by Athens, ended Persian rule in 404 BCE.",
+      "sources": [
+        {
+          "title": "Wikipedia — Twenty-seventh Dynasty of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Twenty-seventh_Dynasty_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Achaemenid conquest of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Achaemenid_conquest_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Canal of the Pharaohs",
+          "url": "https://en.wikipedia.org/wiki/Canal_of_the_Pharaohs"
+        }
+      ]
+    },
+    {
+      "id": "eg-native-revolts",
+      "name": "Last native dynasties",
+      "start": -404,
+      "end": -343,
+      "region": "pharaonic",
+      "icon": "🛡️",
+      "description": "Amyrtaeus of Sais expelled the Persians in 404 BCE. The 28th–30th dynasties (including Nectanebo I and II) held Egypt for sixty years, until Artaxerxes III reconquered it in 343 BCE.",
+      "sources": [
+        {
+          "title": "Wikipedia — Twenty-eighth Dynasty of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Twenty-eighth_Dynasty_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Thirtieth Dynasty of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Thirtieth_Dynasty_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Nectanebo II",
+          "url": "https://en.wikipedia.org/wiki/Nectanebo_II"
+        }
+      ]
+    },
+    {
+      "id": "eg-alexander",
+      "name": "Alexander and the Macedonians",
+      "start": -332,
+      "end": -305,
+      "region": "classical",
+      "icon": "🏛️",
+      "description": "Alexander the Great took Egypt from the Persians in 332 BCE, founded Alexandria and visited the oracle of Amun at Siwa. After his death Ptolemy, his satrap, became king in 305 BCE.",
+      "sources": [
+        {
+          "title": "Wikipedia — Alexander the Great",
+          "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+        },
+        {
+          "title": "Wikipedia — Alexandria",
+          "url": "https://en.wikipedia.org/wiki/Alexandria"
+        },
+        {
+          "title": "Wikipedia — Ptolemy I Soter",
+          "url": "https://en.wikipedia.org/wiki/Ptolemy_I_Soter"
+        }
+      ]
+    },
+    {
+      "id": "eg-ptolemaic",
+      "name": "Ptolemaic Kingdom",
+      "start": -305,
+      "end": -30,
+      "region": "classical",
+      "icon": "👑",
+      "description": "The Greek Ptolemaic dynasty ruled Egypt from Alexandria for nearly three centuries, building the Library and the Lighthouse. Cleopatra VII, the last ruler, died in 30 BCE and Rome annexed Egypt.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ptolemaic Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Ptolemaic_Kingdom"
+        },
+        {
+          "title": "Wikipedia — Library of Alexandria",
+          "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+        },
+        {
+          "title": "Wikipedia — Cleopatra",
+          "url": "https://en.wikipedia.org/wiki/Cleopatra"
+        }
+      ]
+    },
+    {
+      "id": "eg-roman-egypt",
+      "name": "Roman Egypt",
+      "start": -30,
+      "end": 395,
+      "region": "classical",
+      "icon": "🌾",
+      "description": "As a Roman province Egypt was the empire’s granary, governed by a prefect directly under the emperor. Alexandria remained a great centre of learning; Christianity spread early, and the Coptic Church traces its origins to St Mark.",
+      "sources": [
+        {
+          "title": "Wikipedia — Roman Egypt",
+          "url": "https://en.wikipedia.org/wiki/Roman_Egypt"
+        },
+        {
+          "title": "Wikipedia — Aegyptus (Roman province)",
+          "url": "https://en.wikipedia.org/wiki/Aegyptus_(Roman_province)"
+        },
+        {
+          "title": "Wikipedia — Coptic Orthodox Church",
+          "url": "https://en.wikipedia.org/wiki/Coptic_Orthodox_Church"
+        }
       ]
     },
     {
@@ -118,6 +382,58 @@
           "name": "Byzantine Egypt",
           "start": 395,
           "end": 641
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Roman Egypt",
+          "url": "https://en.wikipedia.org/wiki/Roman_Egypt"
+        },
+        {
+          "title": "Wikipedia — Byzantine Egypt",
+          "url": "https://en.wikipedia.org/wiki/Byzantine_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "eg-byzantine-egypt",
+      "name": "Byzantine Egypt",
+      "start": 395,
+      "end": 641,
+      "region": "classical",
+      "icon": "☦️",
+      "description": "After the division of the empire Egypt belonged to the Eastern Roman (Byzantine) Empire. Theological disputes between Chalcedonians and Miaphysites divided Alexandria. Arab armies under Amr ibn al-As conquered Egypt in 639–642.",
+      "sources": [
+        {
+          "title": "Wikipedia — Byzantine Egypt",
+          "url": "https://en.wikipedia.org/wiki/Byzantine_Egypt"
+        },
+        {
+          "title": "Wikipedia — Muslim conquest of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Amr ibn al-As",
+          "url": "https://en.wikipedia.org/wiki/Amr_ibn_al-As"
+        }
+      ]
+    },
+    {
+      "id": "eg-sasanian-occupation",
+      "name": "Sasanian occupation",
+      "start": 619,
+      "end": 629,
+      "region": "conflicts",
+      "icon": "⚔️",
+      "description": "The Sasanian Empire under Khosrow II conquered Egypt from Byzantium in 619 and held it for about ten years, until Heraclius’s victories forced a Persian withdrawal in 629.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sasanian conquest of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Sasanian_conquest_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Byzantine–Sasanian War of 602–628",
+          "url": "https://en.wikipedia.org/wiki/Byzantine–Sasanian_War_of_602–628"
         }
       ]
     },
@@ -145,6 +461,158 @@
           "start": 1171,
           "end": 1517
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Muslim conquest of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Fatimid Caliphate",
+          "url": "https://en.wikipedia.org/wiki/Fatimid_Caliphate"
+        },
+        {
+          "title": "Wikipedia — Mamluk Sultanate",
+          "url": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"
+        }
+      ]
+    },
+    {
+      "id": "eg-tulunids",
+      "name": "Tulunids",
+      "start": 868,
+      "end": 905,
+      "region": "classical",
+      "icon": "🕌",
+      "description": "Ahmad ibn Tulun, sent as Abbasid governor in 868, made Egypt autonomous, built the Ibn Tulun Mosque and took Syria. The Abbasids reconquered Egypt in 905.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tulunids",
+          "url": "https://en.wikipedia.org/wiki/Tulunids"
+        },
+        {
+          "title": "Wikipedia — Ahmad ibn Tulun",
+          "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Tulun"
+        },
+        {
+          "title": "Wikipedia — Mosque of Ibn Tulun",
+          "url": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun"
+        }
+      ]
+    },
+    {
+      "id": "eg-ikhshidids",
+      "name": "Ikhshidids",
+      "start": 935,
+      "end": 969,
+      "region": "classical",
+      "icon": "🐎",
+      "description": "Muhammad ibn Tughj al-Ikhshid founded an autonomous dynasty in Egypt in 935. The eunuch Kafur ruled after him until the Fatimid general Jawhar conquered Egypt in 969.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ikhshidid dynasty",
+          "url": "https://en.wikipedia.org/wiki/Ikhshidid_dynasty"
+        },
+        {
+          "title": "Wikipedia — Muhammad ibn Tughj al-Ikhshid",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Tughj_al-Ikhshid"
+        },
+        {
+          "title": "Wikipedia — Abu al-Misk Kafur",
+          "url": "https://en.wikipedia.org/wiki/Abu_al-Misk_Kafur"
+        }
+      ]
+    },
+    {
+      "id": "eg-fatimids",
+      "name": "Fatimid Caliphate",
+      "start": 969,
+      "end": 1171,
+      "region": "classical",
+      "icon": "🌙",
+      "description": "The Ismaili Fatimids conquered Egypt in 969 and founded Cairo and al-Azhar. At its height the caliphate stretched from North Africa to Syria; Saladin ended it in 1171.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fatimid Caliphate",
+          "url": "https://en.wikipedia.org/wiki/Fatimid_Caliphate"
+        },
+        {
+          "title": "Wikipedia — Cairo",
+          "url": "https://en.wikipedia.org/wiki/Cairo"
+        },
+        {
+          "title": "Wikipedia — Al-Azhar University",
+          "url": "https://en.wikipedia.org/wiki/Al-Azhar_University"
+        }
+      ]
+    },
+    {
+      "id": "eg-ayyubids",
+      "name": "Ayyubid Sultanate",
+      "start": 1171,
+      "end": 1250,
+      "region": "classical",
+      "icon": "🏰",
+      "description": "Saladin founded the Ayyubid dynasty in Egypt, built the Cairo Citadel and defeated the Crusaders at Hattin (1187). The Mamluks seized power in 1250.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ayyubid dynasty",
+          "url": "https://en.wikipedia.org/wiki/Ayyubid_dynasty"
+        },
+        {
+          "title": "Wikipedia — Saladin",
+          "url": "https://en.wikipedia.org/wiki/Saladin"
+        },
+        {
+          "title": "Wikipedia — Cairo Citadel",
+          "url": "https://en.wikipedia.org/wiki/Cairo_Citadel"
+        }
+      ]
+    },
+    {
+      "id": "eg-mamluks",
+      "name": "Mamluk Sultanate",
+      "start": 1250,
+      "end": 1517,
+      "region": "classical",
+      "icon": "🐎",
+      "description": "The Mamluk sultans ruled Egypt, Syria and the Hejaz from Cairo, defeated the Mongols at Ain Jalut (1260) and took Acre (1291). Selim I conquered Egypt in 1517.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mamluk Sultanate",
+          "url": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"
+        },
+        {
+          "title": "Wikipedia — Battle of Ain Jalut",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+        },
+        {
+          "title": "Wikipedia — Ottoman–Mamluk War (1516–1517)",
+          "url": "https://en.wikipedia.org/wiki/Ottoman–Mamluk_War_(1516–1517)"
+        }
+      ]
+    },
+    {
+      "id": "eg-ottoman-egypt",
+      "name": "Ottoman Egypt",
+      "start": 1517,
+      "end": 1798,
+      "region": "ottoman",
+      "icon": "🕌",
+      "description": "After 1517 Egypt was an Ottoman province governed by a pasha, while Mamluk households kept much local power. Rivalries among the beys weakened Ottoman control in the 18th century.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ottoman Egypt",
+          "url": "https://en.wikipedia.org/wiki/Ottoman_Egypt"
+        },
+        {
+          "title": "Wikipedia — Selim I",
+          "url": "https://en.wikipedia.org/wiki/Selim_I"
+        },
+        {
+          "title": "Wikipedia — Mamluk",
+          "url": "https://en.wikipedia.org/wiki/Mamluk"
+        }
       ]
     },
     {
@@ -171,6 +639,66 @@
           "start": 1882,
           "end": 1952
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Ottoman Egypt",
+          "url": "https://en.wikipedia.org/wiki/Ottoman_Egypt"
+        },
+        {
+          "title": "Wikipedia — Muhammad Ali of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Khedivate of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "eg-french-expedition",
+      "name": "French expedition to Egypt",
+      "start": 1798,
+      "end": 1801,
+      "region": "conflicts",
+      "icon": "⛵",
+      "description": "Napoleon Bonaparte invaded Egypt in 1798 and won the Battle of the Pyramids, but Nelson destroyed the French fleet at the Nile. The French left in 1801; the expedition’s scholars produced the Description de l’Égypte and found the Rosetta Stone.",
+      "sources": [
+        {
+          "title": "Wikipedia — French campaign in Egypt and Syria",
+          "url": "https://en.wikipedia.org/wiki/French_campaign_in_Egypt_and_Syria"
+        },
+        {
+          "title": "Wikipedia — Battle of the Nile",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Nile"
+        },
+        {
+          "title": "Wikipedia — Rosetta Stone",
+          "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+        }
+      ]
+    },
+    {
+      "id": "eg-muhammad-ali",
+      "name": "Muhammad Ali’s Egypt",
+      "start": 1805,
+      "end": 1848,
+      "region": "ottoman",
+      "icon": "🏗️",
+      "description": "Muhammad Ali Pasha, Ottoman governor from 1805, eliminated the Mamluk beys in 1811 and built a modern army, schools and industries, making Egypt effectively autonomous.",
+      "sources": [
+        {
+          "title": "Wikipedia — Muhammad Ali of Egypt",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_of_Egypt"
+        },
+        {
+          "title": "Wikipedia — Muhammad Ali dynasty",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_dynasty"
+        },
+        {
+          "title": "Wikipedia — Citadel of Cairo",
+          "url": "https://en.wikipedia.org/wiki/Citadel_of_Cairo"
+        }
       ]
     },
     {
@@ -196,6 +724,16 @@
           "name": "Arab Spring & Modern",
           "start": 2011,
           "end": 2025
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt"
+        },
+        {
+          "title": "Wikipedia — Egyptian revolution of 1952",
+          "url": "https://en.wikipedia.org/wiki/Egyptian_revolution_of_1952"
         }
       ]
     }
