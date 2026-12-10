@@ -40,6 +40,7 @@ import { japanPolities } from '../src/globe-pack-japan.js';
 import { vietNamPolities } from '../src/globe-pack-viet-nam.js';
 import { thailandPolities } from '../src/globe-pack-thailand.js';
 import { indonesiaPolities } from '../src/globe-pack-indonesia.js';
+import { iranPolities } from '../src/globe-pack-iran.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -615,6 +616,21 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('medang-kingdom', 800, KG) && over('majapahit-empire', 1350, KG) && over('mataram-sultanate', 1700, KG) && !over('dutch-republic', 1700, KG), 'Kotagede Medang, Majapahit, then Mataram');
     assert(over('surabaya', 1600, SBY) && over('mataram-sultanate', 1700, SBY) && over('voc', 1750, SBY), 'Surabaya, Mataram, then the VOC from 1743');
     assert(over('srivijaya', 850, [104.76, -2.98]) && over('majapahit-empire', 1380, [104.76, -2.98]) && over('pagaruyung', 1600, [100.62, -0.47]), 'Palembang Srivijaya’s, then Majapahit’s; Pagaruyung');
+  }
+  // Day 104: Iran — Elam, Mannaea, the Medes, Anshan, the Dabuyids, Tahirids, Alids, Sajids, Ziyarids, Buyids, Sallarids,
+  // Rawwadids, Kakuyids, Kerman Seljuks, Eldiguzids, Salghurids, Qutlugh-Khanids, the Ilkhanate, Chobanids, Injuids,
+  // Muzaffarids, Sarbadars, Afsharids, Zands and Qajars, with the Sasanian, caliphal, Timurid and Safavid Iran redrawn.
+  assert(gIn('elam', -2700, -551) && gIn('median-kingdom', -678, -551) && gIn('buyids-iran', 934, 1061), 'Elam to Cyrus, the Medes to 550, the Buyids 934–1062');
+  assert(gIn('ilkhanate', 1256, 1335) && gIn('zand-dynasty', 1751, 1793) && gIn('qajar-dynasty', 1779, 1813), 'The Ilkhanate 1256–1335, the Zands 1751–1794, the Qajars from 1779');
+  assert(idsAt(1000).has('buyids-iran') && idsAt(1000).has('ziyarids') && idsAt(1000).has('rawwadids') && !idsAt(1300).has('chobanids'), 'Buyids, Ziyarids and Rawwadids together; no Chobanids under the Ilkhans');
+  assert(iranPolities.every((e) => !idsAt(1815).has(e.id)), 'Iran pack polities off at the 1815 nations hand-off');
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    const ISF = [51.67, 32.65], TAB = [46.29, 38.08], SHZ = [52.54, 29.61], MHD = [59.60, 36.30];
+    assert(over('buyids-iran', 1000, ISF) && over('kakuyids', 1030, ISF) && over('seljuk-empire', 1100, ISF) && over('ilkhanate', 1300, ISF) && over('safavid-empire', 1650, ISF) && !over('mongol-empire', 1300, ISF), 'Isfahan Buyid, Kakuyid, Seljuk, Ilkhanid, then Safavid');
+    assert(over('rawwadids', 1000, TAB) && over('ilkhanate', 1300, TAB) && over('qara-qoyunlu', 1450, TAB) && over('aq-qoyunlu', 1480, TAB) && over('safavid-empire', 1510, TAB) && !over('ottoman-empire', 1650, TAB), 'Tabriz Rawwadid, Ilkhanid, Qara and Aq Qoyunlu, then Safavid');
+    assert(over('buyids-iran', 950, SHZ) && over('salghurids', 1200, SHZ) && over('injuids', 1340, SHZ) && over('muzaffarids', 1380, SHZ) && over('zand-dynasty', 1770, SHZ) && over('qajar-dynasty', 1800, SHZ), 'Shiraz Buyid, Salghurid, Injuid, Muzaffarid, Zand, then Qajar');
+    assert(over('tahirids', 850, MHD) && over('saffarids', 880, MHD) && over('afsharid-dynasty', 1760, MHD) && !over('mongol-empire', 1300, MHD), 'Mashhad Tahirid, Saffarid, then Afsharid; the Mongol ring off Khorasan');
   }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);

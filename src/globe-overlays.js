@@ -70,6 +70,7 @@ import { japanPolities, applyJapanShapeFixes } from './globe-pack-japan.js';
 import { vietNamPolities, applyVietNamShapeFixes } from './globe-pack-viet-nam.js';
 import { thailandPolities, applyThailandShapeFixes } from './globe-pack-thailand.js';
 import { indonesiaPolities, applyIndonesiaShapeFixes } from './globe-pack-indonesia.js';
+import { iranPolities, applyIranShapeFixes } from './globe-pack-iran.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6652,6 +6653,15 @@ for (const ent of indonesiaPolities) {
   if (i >= 0) spatialEntities[i] = ent;
   else spatialEntities.push(ent);
 }
+// Day 104 — Iran globe refinement (globe-pack-iran.js): Elam, Mannaea, the Medes, Anshan, the Dabuyids, Tahirids,
+// Alids, Sajids, Ziyarids, Buyids, Sallarids, Rawwadids, Kakuyids, Kerman Seljuks, Eldiguzids, Salghurids,
+// Qutlugh-Khanids, the Ilkhanate, Chobanids, Injuids, Muzaffarids, Sarbadars, the late Safavids, Afsharids, Zands and
+// Qajars (−3200–1813); the Sasanian, caliphal, Timurid and Safavid Iran rings are redrawn by applyIranShapeFixes.
+for (const ent of iranPolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
 
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
@@ -6775,6 +6785,10 @@ applyThailandShapeFixes(spatialEntities, resolveRegionRing);
 // Day 103 — Srivijaya redrawn (keeping its peninsula regions) and the rings over Indonesia trimmed off the
 // Indonesia pack; see globe-pack-indonesia.js.
 applyIndonesiaShapeFixes(spatialEntities, resolveRegionRing);
+// Day 104 — the Sasanian, Umayyad, Abbasid, Timurid and Safavid Iran rings redrawn from the Iran pack's pieces,
+// Saffarid, Seljuk, Jalayirid and Turkmen Iran added, the Mongol 'persia' ring dropped (the Ilkhanate is drawn) and the
+// rings over Iran trimmed off the pack; see globe-pack-iran.js.
+applyIranShapeFixes(spatialEntities, resolveRegionRing);
 
 export { peopleEntities, PEOPLE_PACK_IDS, presenceEntities, PRESENCE_PACK_IDS };
 

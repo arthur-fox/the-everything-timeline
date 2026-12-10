@@ -73,6 +73,7 @@ const SAMPLES = [
   ['jakarta', 1700, 'Batavia'], ['jakarta', 1950, 'Jakarta'], ['ho-chi-minh-city', 1970, 'Saigon'], ['ho-chi-minh-city', 1980, 'Ho Chi Minh City'],
   ['lamphun', 1000, 'Haripunchai'], ['lamphun', 1400, 'Lamphun'], ['lopburi', 900, 'Lavo'], ['lopburi', 1700, 'Lopburi'], ['nakhon-si-thammarat', 1000, 'Tambralinga'], ['nakhon-si-thammarat', 1500, 'Nakhon Si Thammarat'],
   ['bogor', 1500, 'Pakuan Pajajaran'], ['bogor', 1800, 'Buitenzorg'], ['kediri', 1100, 'Daha'], ['kediri', 1600, 'Kediri'], ['samudera-pasai', 1600, null], ['bengkulu', 1700, 'Bencoolen'],
+  ['ahvaz', 300, 'Hormizd-Ardashir'], ['ahvaz', 900, 'Ahvaz'], ['firuzabad', 500, 'Ardashir-Khwarrah'], ['firuzabad', 1200, 'Firuzabad'], ['rayy', 300, 'Rhagae'], ['rayy', 1000, 'Rayy'], ['rayy', 1300, null], ['kerman', 500, 'Veh-Ardashir'], ['astarabad', 1800, 'Astarabad'], ['siraf', 1200, null],
   ['seoul', 1920, 'Keijō'], ['kyoto', 1000, 'Heian-kyō'], ['xian', 700, "Chang'an"],
   ['huamanga', 1700, 'Huamanga'], ['huamanga', 1900, 'Ayacucho'], ['huari', 1200, null],
   ['teotihuacan', 400, 'Teotihuacan'], ['teotihuacan', 700, null], ['angkor', 1500, null], ['brasilia', 1950, null],
