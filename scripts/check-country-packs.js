@@ -4285,7 +4285,12 @@ for (const pack of PACKS.filter((p) => !process.env.PACK || p.country === proces
     if (byId.get(e.id) !== e) fail(`${e.id} not wired into spatialEntities`);
     for (const o of e.overlays) {
       if (o.year > 1815) fail(`${e.id} has a keyframe after 1815 (${o.year})`);
-      for (const r of o.regions) checkRing(`${e.id} ${o.year} ${r.id}`, r.ring);
+      for (const r of o.regions) {
+        // Day 106: the Egypt pack marks intentional gap years with an undrawable
+        // 'egypt-pack-gap' region (no ring) because the schema needs >= 1 region.
+        if (r.id === 'egypt-pack-gap' && !r.ring && !r.bbox) continue;
+        checkRing(`${e.id} ${o.year} ${r.id}`, r.ring);
+      }
     }
     if (!e.confidence?.level || !e.confidence?.reason) fail(`${e.id} missing confidence`);
     if (!(e.sources || []).length) fail(`${e.id} has no sources`);
