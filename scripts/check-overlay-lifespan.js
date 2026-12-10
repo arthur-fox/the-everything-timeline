@@ -42,6 +42,7 @@ import { thailandPolities } from '../src/globe-pack-thailand.js';
 import { indonesiaPolities } from '../src/globe-pack-indonesia.js';
 import { iranPolities } from '../src/globe-pack-iran.js';
 import { turkiyePolities } from '../src/globe-pack-turkiye.js';
+import { egyptPolities } from '../src/globe-pack-egypt.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -645,6 +646,19 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('empire-of-trebizond', 1300, TRB) && over('ottoman-empire', 1500, BUR) && !over('empire-of-trebizond', 1500, TRB), 'Trebizond then Ottoman');
     assert(over('ottoman-beylik', 1330, BUR) && over('ottoman-empire', 1500, BUR), 'Bursa Ottoman beylik then empire');
     assert(over('urartu', -700, VAN) && over('hittite-empire', -1250, [34.62, 40.02]), 'Van Urartian; Hattusa Hittite');
+  }
+  // Day 106: Egypt — Hyksos, Late Period Egypt, Roman and Byzantine Egypt, Tulunids, Ikhshidids, Fatimids, Ayyubids,
+  // Mamluks, Muhammad Ali's Egypt; Ancient Egypt redrawn.
+  assert(gIn('hyksos', -1650, -1551) && gIn('late-period-egypt', -663, -526) && gIn('native-dynasties-egypt', -403, -346) && gIn('roman-egypt', -30, 393), 'Hyksos, Late Period, Roman Egypt');
+  assert(gIn('byzantine-egypt', 395, 639) && gIn('tulunids', 868, 905) && gIn('ikhshidids', 935, 968), 'Byzantine Egypt, Tulunids, Ikhshidids');
+  assert(gIn('fatimid-caliphate-egypt', 969, 1170) && gIn('ayyubid-sultanate', 1171, 1249) && gIn('mamluk-sultanate', 1250, 1516), 'Fatimids, Ayyubids, Mamluks');
+  assert(gIn('muhammad-ali-egypt', 1805, 1813) && egyptPolities.every((e) => !idsAt(1815).has(e.id)), 'Muhammad Ali; Egypt pack off at the 1815 nations hand-off');
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    const CAI = [31.25, 30.04], AVA = [31.82, 30.79];
+    assert(over('mamluk-sultanate', 1400, CAI) && !over('ottoman-empire', 1400, CAI) && over('ottoman-empire', 1600, CAI), 'Cairo Mamluk then Ottoman');
+    assert(over('hyksos', -1600, AVA) && !over('ancient-egypt', -1600, AVA), 'Avaris Hyksos, not Theban Egypt');
+    assert(over('muhammad-ali-egypt', 1810, CAI) && !over('ottoman-empire', 1810, CAI), 'Cairo Muhammad Ali, Ottoman ring notched');
   }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);

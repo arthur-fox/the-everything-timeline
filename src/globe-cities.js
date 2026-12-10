@@ -1458,6 +1458,20 @@ export const CITIES = [
   C('sogut', 40.02, 30.18, 4, 1200, null, 'Söğüt'),
   C('manzikert', 39.14, 42.46, 4, 800, null, 'Manzikert'),
   C('sis', 37.25, 35.80, 4, 1080, 1375, 'Sis'),
+  // Day 106 — Egypt globe refinement (globe-pack-egypt.js): Delta, oasis and Nubian-frontier sites (Memphis, Thebes,
+  // Abydos, Amarna, Alexandria, Cairo, Fustat and Aswan already exist).
+  C('heliopolis', 30.13, 31.30, 3, -2600, null, 'Heliopolis'),
+  C('sais', 30.97, 30.77, 4, -3000, null, 'Sais'),
+  C('tanis', 30.98, 31.88, 4, -1070, null, 'Tanis'),
+  C('avaris', 30.79, 31.82, 4, -1800, -1530, 'Avaris'),
+  C('pi-ramesses', 30.80, 31.83, 3, -1279, -1069, 'Pi-Ramesses'),
+  C('heracleopolis', 29.09, 30.93, 4, -2200, null, 'Heracleopolis'),
+  C('akhmim', 26.56, 31.75, 4, -2300, null, 'Akhmim'),
+  C('elephantine', 24.09, 32.89, 4, -3000, null, 'Elephantine'),
+  C('siwa', 29.20, 25.52, 4, -700, null, 'Siwa'),
+  C('pelusium', 31.04, 32.55, 4, -1000, null, 'Pelusium'),
+  C('damietta', 31.42, 31.81, 4, 640, null, 'Damietta'),
+  C('rosetta', 31.40, 30.42, 4, 870, null, 'Rosetta'),
 ];
 
 

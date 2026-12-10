@@ -72,6 +72,7 @@ import { thailandPolities, applyThailandShapeFixes } from './globe-pack-thailand
 import { indonesiaPolities, applyIndonesiaShapeFixes } from './globe-pack-indonesia.js';
 import { iranPolities, applyIranShapeFixes } from './globe-pack-iran.js';
 import { turkiyePolities, applyTurkiyeShapeFixes } from './globe-pack-turkiye.js';
+import { egyptPolities, applyEgyptShapeFixes } from './globe-pack-egypt.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6671,6 +6672,14 @@ for (const ent of turkiyePolities) {
   if (i >= 0) spatialEntities[i] = ent;
   else spatialEntities.push(ent);
 }
+// Day 106 — Egypt globe refinement (globe-pack-egypt.js): the Hyksos, Late Period Egypt, Roman and Byzantine Egypt,
+// the Tulunids, Ikhshidids, Fatimids, Ayyubids, Mamluks and Muhammad Ali's Egypt (−1650–1813); Ancient Egypt's box
+// redrawn by applyEgyptShapeFixes.
+for (const ent of egyptPolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
 
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
@@ -7352,3 +7361,7 @@ export function getActiveOverlaysAtYear(year, entities = entitiesForLayer()) {
   results.sort((a, b) => a.distance - b.distance || a.entity.name.localeCompare(b.entity.name));
   return results;
 }
+
+// Day 106 — Ancient Egypt redrawn from the Egypt pack's pieces (without the eastern Delta under the Hyksos); the
+// Kushite, Persian, Sasanian, Byzantine, Abbasid and Ottoman 'egypt' rings fixed or trimmed; see globe-pack-egypt.js.
+applyEgyptShapeFixes(spatialEntities, resolveRegionRing);
