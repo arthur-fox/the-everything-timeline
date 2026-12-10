@@ -70,6 +70,7 @@ import { thailandPolities, thailandShapeFixes } from '../src/globe-pack-thailand
 import { indonesiaPolities, indonesiaShapeFixes } from '../src/globe-pack-indonesia.js';
 import { iranPolities, iranShapeFixes } from '../src/globe-pack-iran.js';
 import { turkiyePolities, turkiyeShapeFixes } from '../src/globe-pack-turkiye.js';
+import { egyptPolities, egyptShapeFixes } from '../src/globe-pack-egypt.js';
 import { MERGE_STATS } from '../src/globe-med-pieces.js';
 import { getActiveOverlaysAtYear, getOverlayPolygonFeatures, spatialEntities, resolveRegionRing } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
@@ -4168,6 +4169,87 @@ const PACKS = [
         [1225, 'mosul-atabegs', 'mosul'], [1230, 'mosul-atabegs', 'mosul'], [1235, 'mosul-atabegs', 'mosul'], [1240, 'mosul-atabegs', 'mosul'],
         [1445, 'qara-qoyunlu', 'iraq'], [1450, 'qara-qoyunlu', 'iraq'],
       ],
+    },
+  },
+  {
+    // Day 106 — Egypt: Ancient Egypt redrawn from 18 pieces; the Hyksos, Late Period Egypt, Roman and Byzantine Egypt,
+    // the Tulunids, Ikhshidids, Fatimids, Ayyubids, Mamluks and Muhammad Ali's Egypt. The Kushite, Byzantine and
+    // pre-1517 Ottoman 'egypt' rings are dropped; Roman, Persian, Sasanian, Abbasid and Ottoman rings are notched or held.
+    country: 'egypt',
+    polities: egyptPolities,
+    fixes: egyptShapeFixes,
+    redrawn: {
+      'ancient-egypt': ['egypt'],
+    },
+    trimmed: ['roman-empire', 'ottoman-empire', 'byzantine-empire', 'abbasid-caliphate', 'sassanid-empire'],
+    dropped: [['kush', 'egypt'], ['byzantine-empire', 'egypt']],
+    capitals: [
+      ['hyksos', -1650, 31.82, 30.79, 'Avaris'],
+      ['late-period-egypt', -663, 30.77, 30.97, 'Sais'],
+      ['native-dynasties-egypt', -403, 31.25, 29.85, 'Memphis'],
+      ['roman-egypt', -30, 29.92, 31.20, 'Alexandria'],
+      ['byzantine-egypt', 395, 29.92, 31.20, 'Alexandria'],
+      ['tulunids', 868, 31.25, 30.02, 'al-Qata’i'],
+      ['ikhshidids', 935, 31.23, 30.01, 'Fustat'],
+      ['fatimid-caliphate-egypt', 969, 31.24, 30.05, 'Cairo'],
+      ['ayyubid-sultanate', 1171, 31.26, 30.03, 'Cairo'],
+      ['mamluk-sultanate', 1250, 31.26, 30.03, 'Cairo'],
+      ['muhammad-ali-egypt', 1805, 31.26, 30.03, 'Cairo'],
+    ],
+    on: {
+      [-1600]: ['hyksos', 'ancient-egypt'],
+      [-600]: ['late-period-egypt'],
+      [-380]: ['native-dynasties-egypt'],
+      200: ['roman-egypt'],
+      500: ['byzantine-egypt'],
+      625: ['sassanid-empire'],
+      880: ['tulunids'],
+      950: ['ikhshidids'],
+      1100: ['fatimid-caliphate-egypt'],
+      1200: ['ayyubid-sultanate'],
+      1400: ['mamluk-sultanate'],
+      1600: ['ottoman-empire'],
+      1810: ['muhammad-ali-egypt'],
+    },
+    gone: {
+      [-1652]: ['hyksos'],
+      [-1549]: ['hyksos'],
+      [-524]: ['late-period-egypt'],
+      [-406]: ['native-dynasties-egypt'],
+      [-344]: ['native-dynasties-egypt'],
+      642: ['byzantine-egypt'],
+      866: ['tulunids'],
+      907: ['tulunids'],
+      933: ['ikhshidids'],
+      970: ['ikhshidids'],
+      1172: ['fatimid-caliphate-egypt'],
+      1251: ['ayyubid-sultanate'],
+      1519: ['mamluk-sultanate'],
+      1815: egyptPolities.map((e) => e.id),
+    },
+    absent: [],
+    present: [
+      ['ancient-egypt', -2500, 'egypt'],
+      ['ancient-egypt', -1600, 'egypt'],
+      ['ottoman-empire', 1600, 'egypt'],
+    ],
+    notOver: [
+      ['ottoman-empire', 1500, 31.25, 30.04, 'Cairo (Mamluk until 1517)'],
+      ['ottoman-empire', 1810, 31.25, 30.04, 'Cairo (Muhammad Ali)'],
+      ['kush', -700, 31.25, 30.04, 'Cairo (Ancient Egypt)'],
+      ['byzantine-empire', 600, 31.25, 30.04, 'Cairo (Byzantine Egypt pack)'],
+      ['roman-empire', 200, 31.25, 29.85, 'Memphis (Roman Egypt pack)'],
+      ['abbasid-caliphate', 880, 31.25, 30.04, 'Cairo (Tulunids)'],
+      ['sassanid-empire', 635, 31.25, 30.04, 'Cairo (Byzantine Egypt after 630)'],
+    ],
+    noOverlap: {
+      from: -3000,
+      to: 1813,
+      box: [24.7, 22.0, 36.9, 31.7],
+      planar: true,
+      with: ['ancient-egypt', 'kush', 'achaemenid-empire', 'macedonian-empire', 'ptolemaic-kingdom', 'roman-empire', 'sassanid-empire',
+        'byzantine-empire', 'umayyad-caliphate', 'abbasid-caliphate', 'ottoman-empire'],
+      remnants: [],
     },
   },
 ];
