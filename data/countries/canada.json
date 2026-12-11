@@ -16,6 +16,11 @@
       "color": "#78716C"
     },
     {
+      "id": "conflicts",
+      "name": "Wars & Conquest",
+      "color": "#B91C1C"
+    },
+    {
       "id": "dominion",
       "name": "Dominion of Canada",
       "color": "#EF4444"
@@ -56,6 +61,43 @@
           "start": 1000,
           "end": 1500
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Indigenous peoples in Canada",
+          "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Canada"
+        },
+        {
+          "title": "Wikipedia — First Nations in Canada",
+          "url": "https://en.wikipedia.org/wiki/First_Nations_in_Canada"
+        },
+        {
+          "title": "Wikipedia — Inuit",
+          "url": "https://en.wikipedia.org/wiki/Inuit"
+        }
+      ]
+    },
+    {
+      "id": "ca-norse-vinland",
+      "name": "Norse at L'Anse aux Meadows",
+      "start": 1000,
+      "end": 1025,
+      "region": "colonial",
+      "icon": "🛶",
+      "description": "Norse Greenlanders built a short-lived camp at L'Anse aux Meadows on the northern tip of Newfoundland around 1000 CE — the only confirmed Norse site in the Americas. The sagas call the land Vinland; tree rings date the woodworking to 1021.",
+      "sources": [
+        {
+          "title": "Wikipedia — L'Anse aux Meadows",
+          "url": "https://en.wikipedia.org/wiki/L'Anse_aux_Meadows"
+        },
+        {
+          "title": "Wikipedia — Vinland",
+          "url": "https://en.wikipedia.org/wiki/Vinland"
+        },
+        {
+          "title": "Wikipedia — Norse colonization of North America",
+          "url": "https://en.wikipedia.org/wiki/Norse_colonization_of_North_America"
+        }
       ]
     },
     {
@@ -81,6 +123,112 @@
           "name": "Early Fishing & Trade",
           "start": 1500,
           "end": 1600
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — L'Anse aux Meadows",
+          "url": "https://en.wikipedia.org/wiki/L'Anse_aux_Meadows"
+        },
+        {
+          "title": "Wikipedia — John Cabot",
+          "url": "https://en.wikipedia.org/wiki/John_Cabot"
+        },
+        {
+          "title": "Wikipedia — Jacques Cartier",
+          "url": "https://en.wikipedia.org/wiki/Jacques_Cartier"
+        }
+      ]
+    },
+    {
+      "id": "ca-wendat",
+      "name": "Wendat (Huron) Confederacy",
+      "start": 1420,
+      "end": 1650,
+      "region": "indigenous",
+      "icon": "🌽",
+      "description": "Four (later five) Iroquoian nations formed the Wendat Confederacy in Wendake (Huronia), between Georgian Bay and Lake Simcoe: some 20,000–30,000 farmers in palisaded longhouse villages. Allied with Champlain from 1609, they hosted the Jesuit mission of Sainte-Marie; epidemics and Haudenosaunee attacks dispersed them in 1649.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wyandot people",
+          "url": "https://en.wikipedia.org/wiki/Wyandot_people"
+        },
+        {
+          "title": "Wikipedia — Huronia (region)",
+          "url": "https://en.wikipedia.org/wiki/Huronia_(region)"
+        },
+        {
+          "title": "Wikipedia — Sainte-Marie among the Hurons",
+          "url": "https://en.wikipedia.org/wiki/Sainte-Marie_among_the_Hurons"
+        }
+      ]
+    },
+    {
+      "id": "ca-cabot-cartier",
+      "name": "Cabot and Cartier",
+      "start": 1497,
+      "end": 1542,
+      "region": "colonial",
+      "icon": "🧭",
+      "description": "John Cabot reached Newfoundland or Cape Breton for England in 1497. Jacques Cartier sailed into the Gulf of St Lawrence in 1534, claimed Gaspé for France and in 1535 reached Stadacona (Quebec) and Hochelaga (Montreal); his 1541–42 colony at Cap-Rouge failed.",
+      "sources": [
+        {
+          "title": "Wikipedia — John Cabot",
+          "url": "https://en.wikipedia.org/wiki/John_Cabot"
+        },
+        {
+          "title": "Wikipedia — Jacques Cartier",
+          "url": "https://en.wikipedia.org/wiki/Jacques_Cartier"
+        },
+        {
+          "title": "Wikipedia — Stadacona",
+          "url": "https://en.wikipedia.org/wiki/Stadacona"
+        }
+      ]
+    },
+    {
+      "id": "ca-acadia",
+      "name": "Acadia",
+      "start": 1604,
+      "end": 1713,
+      "region": "colonial",
+      "icon": "⚓",
+      "description": "Pierre Dugua de Mons and Champlain founded Île Sainte-Croix (1604) and Port-Royal (1605). Acadia — the Maritimes and parts of Maine — changed hands several times between France and England; the British took Port-Royal in 1710 and the Treaty of Utrecht (1713) gave them peninsular Nova Scotia.",
+      "sources": [
+        {
+          "title": "Wikipedia — Acadia",
+          "url": "https://en.wikipedia.org/wiki/Acadia"
+        },
+        {
+          "title": "Wikipedia — Port-Royal (Acadia)",
+          "url": "https://en.wikipedia.org/wiki/Port-Royal_(Acadia)"
+        },
+        {
+          "title": "Wikipedia — Siege of Port Royal (1710)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Port_Royal_(1710)"
+        }
+      ]
+    },
+    {
+      "id": "ca-champlain-quebec",
+      "name": "Champlain founds Quebec",
+      "start": 1608,
+      "end": 1663,
+      "region": "colonial",
+      "icon": "🏰",
+      "description": "Samuel de Champlain founded Quebec in 1608 and allied with the Wendat, Algonquin and Innu against the Haudenosaunee. Trois-Rivières (1634) and Ville-Marie (Montreal, 1642) followed; the colony was run by fur-trade companies until 1663.",
+      "sources": [
+        {
+          "title": "Wikipedia — Samuel de Champlain",
+          "url": "https://en.wikipedia.org/wiki/Samuel_de_Champlain"
+        },
+        {
+          "title": "Wikipedia — Quebec City",
+          "url": "https://en.wikipedia.org/wiki/Quebec_City"
+        },
+        {
+          "title": "Wikipedia — Company of One Hundred Associates",
+          "url": "https://en.wikipedia.org/wiki/Company_of_One_Hundred_Associates"
         }
       ]
     },
@@ -108,6 +256,181 @@
           "start": 1713,
           "end": 1763
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — New France",
+          "url": "https://en.wikipedia.org/wiki/New_France"
+        },
+        {
+          "title": "Wikipedia — Samuel de Champlain",
+          "url": "https://en.wikipedia.org/wiki/Samuel_de_Champlain"
+        },
+        {
+          "title": "Wikipedia — Battle of the Plains of Abraham",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
+        }
+      ]
+    },
+    {
+      "id": "ca-royal-new-france",
+      "name": "Royal province of New France",
+      "start": 1663,
+      "end": 1713,
+      "region": "colonial",
+      "icon": "👑",
+      "description": "Louis XIV made New France a royal province in 1663. The intendant Jean Talon promoted settlement (the Filles du Roi) and Governor Frontenac pushed the fur trade west; the Great Peace of Montreal (1701) ended a century of war with the Haudenosaunee.",
+      "sources": [
+        {
+          "title": "Wikipedia — New France",
+          "url": "https://en.wikipedia.org/wiki/New_France"
+        },
+        {
+          "title": "Wikipedia — Jean Talon",
+          "url": "https://en.wikipedia.org/wiki/Jean_Talon"
+        },
+        {
+          "title": "Wikipedia — Great Peace of Montreal",
+          "url": "https://en.wikipedia.org/wiki/Great_Peace_of_Montreal"
+        }
+      ]
+    },
+    {
+      "id": "ca-hudsons-bay-company",
+      "name": "Hudson's Bay Company and Rupert's Land",
+      "start": 1670,
+      "end": 1870,
+      "region": "colonial",
+      "icon": "🦫",
+      "description": "Charles II chartered the Hudson's Bay Company in 1670 with a trade monopoly over Rupert's Land, every river draining into Hudson Bay. Its bayside posts (Moose Factory, York Factory, Fort Prince of Wales) traded with the Cree; from Cumberland House (1774) it moved inland. Canada bought Rupert's Land in 1870.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hudson's Bay Company",
+          "url": "https://en.wikipedia.org/wiki/Hudson's_Bay_Company"
+        },
+        {
+          "title": "Wikipedia — Rupert's Land",
+          "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
+        },
+        {
+          "title": "Wikipedia — York Factory",
+          "url": "https://en.wikipedia.org/wiki/York_Factory"
+        }
+      ]
+    },
+    {
+      "id": "ca-utrecht-louisbourg",
+      "name": "Utrecht and Louisbourg",
+      "start": 1713,
+      "end": 1758,
+      "region": "colonial",
+      "icon": "🏯",
+      "description": "The Treaty of Utrecht (1713) gave Britain Nova Scotia, Newfoundland and Hudson Bay. France kept Île Royale (Cape Breton), where it built the fortress of Louisbourg, and Île Saint-Jean (Prince Edward Island).",
+      "sources": [
+        {
+          "title": "Wikipedia — Treaty of Utrecht",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Utrecht"
+        },
+        {
+          "title": "Wikipedia — Fortress of Louisbourg",
+          "url": "https://en.wikipedia.org/wiki/Fortress_of_Louisbourg"
+        },
+        {
+          "title": "Wikipedia — Île Royale (New France)",
+          "url": "https://en.wikipedia.org/wiki/Île_Royale_(New_France)"
+        }
+      ]
+    },
+    {
+      "id": "ca-mikmaq-treaties",
+      "name": "Mi'kmaq Peace and Friendship Treaties",
+      "start": 1725,
+      "end": 1779,
+      "region": "indigenous",
+      "icon": "🤝",
+      "description": "The Mi'kmaq, Wolastoqiyik (Maliseet) and Passamaquoddy signed a series of Peace and Friendship Treaties with the British (1725–1779). They did not cede land; the Supreme Court of Canada upheld their fishing rights under the 1760–61 treaties in R v Marshall (1999).",
+      "sources": [
+        {
+          "title": "Wikipedia — Peace and Friendship Treaties",
+          "url": "https://en.wikipedia.org/wiki/Peace_and_Friendship_Treaties"
+        },
+        {
+          "title": "Wikipedia — Mi'kmaq",
+          "url": "https://en.wikipedia.org/wiki/Mi'kmaq"
+        },
+        {
+          "title": "Wikipedia — R v Marshall",
+          "url": "https://en.wikipedia.org/wiki/R_v_Marshall"
+        }
+      ]
+    },
+    {
+      "id": "ca-conquest",
+      "name": "Conquest of New France",
+      "start": 1754,
+      "end": 1763,
+      "region": "conflicts",
+      "icon": "⚔️",
+      "description": "In the Seven Years' War the British took Louisbourg (1758) and Quebec after the Battle of the Plains of Abraham (1759), where Wolfe and Montcalm were both killed. Montreal capitulated in 1760 and the Treaty of Paris (1763) ceded Canada to Britain.",
+      "sources": [
+        {
+          "title": "Wikipedia — French and Indian War",
+          "url": "https://en.wikipedia.org/wiki/French_and_Indian_War"
+        },
+        {
+          "title": "Wikipedia — Battle of the Plains of Abraham",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
+        },
+        {
+          "title": "Wikipedia — Treaty of Paris (1763)",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)"
+        }
+      ]
+    },
+    {
+      "id": "ca-acadian-expulsion",
+      "name": "Expulsion of the Acadians",
+      "start": 1755,
+      "end": 1764,
+      "region": "colonial",
+      "icon": "⛓️",
+      "description": "After taking Fort Beauséjour in 1755, British and New England forces deported some 11,500 Acadians from Nova Scotia, Île Saint-Jean and Île Royale to the Thirteen Colonies, Britain and France — the Grand Dérangement. Many later settled in Louisiana as Cajuns.",
+      "sources": [
+        {
+          "title": "Wikipedia — Expulsion of the Acadians",
+          "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Acadians"
+        },
+        {
+          "title": "Wikipedia — Battle of Fort Beauséjour",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Beauséjour"
+        },
+        {
+          "title": "Wikipedia — Cajuns",
+          "url": "https://en.wikipedia.org/wiki/Cajuns"
+        }
+      ]
+    },
+    {
+      "id": "ca-province-of-quebec",
+      "name": "Province of Quebec",
+      "start": 1763,
+      "end": 1791,
+      "region": "colonial",
+      "icon": "📜",
+      "description": "The Royal Proclamation of 1763 created the Province of Quebec and recognised Indigenous title west of the settled colonies. The Quebec Act (1774) kept French civil law and the Catholic Church, and enlarged the province to Labrador and the Great Lakes.",
+      "sources": [
+        {
+          "title": "Wikipedia — Province of Quebec (1763–1791)",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Quebec_(1763–1791)"
+        },
+        {
+          "title": "Wikipedia — Royal Proclamation of 1763",
+          "url": "https://en.wikipedia.org/wiki/Royal_Proclamation_of_1763"
+        },
+        {
+          "title": "Wikipedia — Quebec Act",
+          "url": "https://en.wikipedia.org/wiki/Quebec_Act"
+        }
       ]
     },
     {
@@ -133,6 +456,158 @@
           "name": "Responsible Government",
           "start": 1840,
           "end": 1867
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Province of Quebec (1763–1791)",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Quebec_(1763–1791)"
+        },
+        {
+          "title": "Wikipedia — The Canadas",
+          "url": "https://en.wikipedia.org/wiki/The_Canadas"
+        },
+        {
+          "title": "Wikipedia — Responsible government",
+          "url": "https://en.wikipedia.org/wiki/Responsible_government"
+        }
+      ]
+    },
+    {
+      "id": "ca-north-west-company",
+      "name": "North West Company",
+      "start": 1779,
+      "end": 1821,
+      "region": "colonial",
+      "icon": "🛶",
+      "description": "Montreal merchants formed the North West Company to rival the Hudson's Bay Company. Its voyageurs carried furs from the Athabasca country through Grand Portage and Fort William; its partners Alexander Mackenzie, Simon Fraser and David Thompson mapped the north-west. It merged into the HBC in 1821.",
+      "sources": [
+        {
+          "title": "Wikipedia — North West Company",
+          "url": "https://en.wikipedia.org/wiki/North_West_Company"
+        },
+        {
+          "title": "Wikipedia — Fort Chipewyan",
+          "url": "https://en.wikipedia.org/wiki/Fort_Chipewyan"
+        },
+        {
+          "title": "Wikipedia — Fort William (fur trade post)",
+          "url": "https://en.wikipedia.org/wiki/Fort_William_(fur_trade_post)"
+        }
+      ]
+    },
+    {
+      "id": "ca-loyalists",
+      "name": "Loyalists and New Brunswick",
+      "start": 1783,
+      "end": 1791,
+      "region": "colonial",
+      "icon": "🏳️",
+      "description": "About 40,000 Loyalists left the United States for British North America after 1783. New Brunswick and Cape Breton were split from Nova Scotia in 1784, and Haudenosaunee Loyalists under Joseph Brant settled the Six Nations of the Grand River.",
+      "sources": [
+        {
+          "title": "Wikipedia — United Empire Loyalist",
+          "url": "https://en.wikipedia.org/wiki/United_Empire_Loyalist"
+        },
+        {
+          "title": "Wikipedia — New Brunswick",
+          "url": "https://en.wikipedia.org/wiki/New_Brunswick"
+        },
+        {
+          "title": "Wikipedia — Six Nations of the Grand River",
+          "url": "https://en.wikipedia.org/wiki/Six_Nations_of_the_Grand_River"
+        }
+      ]
+    },
+    {
+      "id": "ca-nootka",
+      "name": "Nootka Crisis",
+      "start": 1789,
+      "end": 1795,
+      "region": "colonial",
+      "icon": "⛵",
+      "description": "Spain seized British ships at Nootka Sound, the Nuu-chah-nulth village of Yuquot on Vancouver Island, in 1789. The Nootka Conventions (1790–1794) opened the Pacific Northwest coast to British trade; George Vancouver charted it in 1792–94.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nootka Crisis",
+          "url": "https://en.wikipedia.org/wiki/Nootka_Crisis"
+        },
+        {
+          "title": "Wikipedia — Nootka Convention",
+          "url": "https://en.wikipedia.org/wiki/Nootka_Convention"
+        },
+        {
+          "title": "Wikipedia — Yuquot",
+          "url": "https://en.wikipedia.org/wiki/Yuquot"
+        }
+      ]
+    },
+    {
+      "id": "ca-mackenzie-fraser",
+      "name": "Mackenzie, Fraser and Thompson",
+      "start": 1789,
+      "end": 1811,
+      "region": "colonial",
+      "icon": "🗺️",
+      "description": "Alexander Mackenzie followed the Mackenzie River to the Arctic Ocean (1789) and crossed the Rockies to the Pacific (1793). Simon Fraser built the New Caledonia posts and descended the Fraser River (1808); David Thompson mapped the Columbia (1807–1811).",
+      "sources": [
+        {
+          "title": "Wikipedia — Alexander Mackenzie (explorer)",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Mackenzie_(explorer)"
+        },
+        {
+          "title": "Wikipedia — Simon Fraser (explorer)",
+          "url": "https://en.wikipedia.org/wiki/Simon_Fraser_(explorer)"
+        },
+        {
+          "title": "Wikipedia — David Thompson (explorer)",
+          "url": "https://en.wikipedia.org/wiki/David_Thompson_(explorer)"
+        }
+      ]
+    },
+    {
+      "id": "ca-upper-lower-canada",
+      "name": "Upper and Lower Canada",
+      "start": 1791,
+      "end": 1841,
+      "region": "colonial",
+      "icon": "🏛️",
+      "description": "The Constitutional Act (1791) split Quebec into English-speaking Upper Canada (Ontario) under John Graves Simcoe and French-speaking Lower Canada (Quebec), each with an elected assembly. York (Toronto) became Upper Canada’s capital in 1796.",
+      "sources": [
+        {
+          "title": "Wikipedia — Constitutional Act 1791",
+          "url": "https://en.wikipedia.org/wiki/Constitutional_Act_1791"
+        },
+        {
+          "title": "Wikipedia — Upper Canada",
+          "url": "https://en.wikipedia.org/wiki/Upper_Canada"
+        },
+        {
+          "title": "Wikipedia — Lower Canada",
+          "url": "https://en.wikipedia.org/wiki/Lower_Canada"
+        }
+      ]
+    },
+    {
+      "id": "ca-war-of-1812",
+      "name": "War of 1812",
+      "start": 1812,
+      "end": 1815,
+      "region": "conflicts",
+      "icon": "🎖️",
+      "description": "American armies invaded Upper and Lower Canada. British regulars, Canadian militia and Indigenous allies under Tecumseh held them at Detroit (1812), Queenston Heights (1812), Châteauguay and Crysler's Farm (1813); the Treaty of Ghent (1814) restored the pre-war borders.",
+      "sources": [
+        {
+          "title": "Wikipedia — War of 1812",
+          "url": "https://en.wikipedia.org/wiki/War_of_1812"
+        },
+        {
+          "title": "Wikipedia — Battle of Queenston Heights",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Queenston_Heights"
+        },
+        {
+          "title": "Wikipedia — Tecumseh",
+          "url": "https://en.wikipedia.org/wiki/Tecumseh"
         }
       ]
     },
@@ -160,6 +635,20 @@
           "start": 1914,
           "end": 1945
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Canadian Confederation",
+          "url": "https://en.wikipedia.org/wiki/Canadian_Confederation"
+        },
+        {
+          "title": "Wikipedia — Canadian Pacific Railway",
+          "url": "https://en.wikipedia.org/wiki/Canadian_Pacific_Railway"
+        },
+        {
+          "title": "Wikipedia — Statute of Westminster 1931",
+          "url": "https://en.wikipedia.org/wiki/Statute_of_Westminster_1931"
+        }
       ]
     },
     {
@@ -186,6 +675,20 @@
           "start": 1968,
           "end": 1980
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Quiet Revolution",
+          "url": "https://en.wikipedia.org/wiki/Quiet_Revolution"
+        },
+        {
+          "title": "Wikipedia — Official Languages Act (Canada)",
+          "url": "https://en.wikipedia.org/wiki/Official_Languages_Act_(Canada)"
+        },
+        {
+          "title": "Wikipedia — Pierre Trudeau",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Trudeau"
+        }
       ]
     },
     {
@@ -211,6 +714,20 @@
           "name": "Reconciliation & Modern Politics",
           "start": 2015,
           "end": 2025
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Constitution Act, 1982",
+          "url": "https://en.wikipedia.org/wiki/Constitution_Act,_1982"
+        },
+        {
+          "title": "Wikipedia — 1995 Quebec referendum",
+          "url": "https://en.wikipedia.org/wiki/1995_Quebec_referendum"
+        },
+        {
+          "title": "Wikipedia — Truth and Reconciliation Commission of Canada",
+          "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_of_Canada"
         }
       ]
     }
