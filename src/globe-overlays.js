@@ -73,6 +73,7 @@ import { indonesiaPolities, applyIndonesiaShapeFixes } from './globe-pack-indone
 import { iranPolities, applyIranShapeFixes } from './globe-pack-iran.js';
 import { turkiyePolities, applyTurkiyeShapeFixes } from './globe-pack-turkiye.js';
 import { egyptPolities, applyEgyptShapeFixes } from './globe-pack-egypt.js';
+import { canadaPolities, applyCanadaShapeFixes } from './globe-pack-canada.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6680,6 +6681,13 @@ for (const ent of egyptPolities) {
   if (i >= 0) spatialEntities[i] = ent;
   else spatialEntities.push(ent);
 }
+// Day 107 — Canada globe refinement (globe-pack-canada.js): the Wendat Confederacy, New France, British North
+// America, Rupert's Land (Hudson's Bay Company) and the North West Company (1450–1813).
+for (const ent of canadaPolities) {
+  const i = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (i >= 0) spatialEntities[i] = ent;
+  else spatialEntities.push(ent);
+}
 
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
@@ -7365,3 +7373,6 @@ export function getActiveOverlaysAtYear(year, entities = entitiesForLayer()) {
 // Day 106 — Ancient Egypt redrawn from the Egypt pack's pieces (without the eastern Delta under the Hyksos); the
 // Kushite, Persian, Sasanian, Byzantine, Abbasid and Ottoman 'egypt' rings fixed or trimmed; see globe-pack-egypt.js.
 applyEgyptShapeFixes(spatialEntities, resolveRegionRing);
+// Day 107 — the older rough Canada rings (British, French, colonial) dropped; the Thirteen Colonies, British
+// Atlantic and Haudenosaunee rings notched out of the Canada pack; see globe-pack-canada.js.
+applyCanadaShapeFixes(spatialEntities, resolveRegionRing);
