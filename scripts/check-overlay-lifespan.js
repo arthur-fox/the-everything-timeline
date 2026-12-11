@@ -43,6 +43,7 @@ import { indonesiaPolities } from '../src/globe-pack-indonesia.js';
 import { iranPolities } from '../src/globe-pack-iran.js';
 import { turkiyePolities } from '../src/globe-pack-turkiye.js';
 import { egyptPolities } from '../src/globe-pack-egypt.js';
+import { canadaPolities } from '../src/globe-pack-canada.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -660,6 +661,16 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
     assert(over('hyksos', -1600, AVA) && !over('ancient-egypt', -1600, AVA), 'Avaris Hyksos, not Theban Egypt');
     assert(over('muhammad-ali-egypt', 1810, CAI) && !over('ottoman-empire', 1810, CAI), 'Cairo Muhammad Ali, Ottoman ring notched');
   }
+  // Day 107: Canada — Wendat Confederacy, New France, British North America, Rupert's Land, North West Company.
+  assert(gIn('wendat-confederacy', 1450, 1649) && gIn('new-france', 1604, 1759) && gIn('british-north-america', 1713, 1813), 'Wendat, New France, British North America');
+  assert(gIn('hudsons-bay-company', 1670, 1813) && gIn('north-west-company', 1779, 1813) && canadaPolities.every((e) => !idsAt(1815).has(e.id)), "Rupert's Land, North West Company; Canada pack off at the 1815 nations hand-off");
+  {
+    const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
+    const QUE = [-72.48, 45.88], HAL = [-63.28, 45.37], STM = [-79.84, 44.74];
+    assert(over('new-france', 1700, QUE) && !over('new-france', 1765, QUE) && over('british-north-america', 1765, QUE), 'Drummondville (St Lawrence valley) New France then British');
+    assert(over('british-north-america', 1750, HAL) && !over('british-empire', 1750, HAL), 'Truro (Nova Scotia) British North America, Thirteen Colonies ring notched');
+    assert(over('wendat-confederacy', 1620, STM) && !over('haudenosaunee', 1620, STM), 'Wendake Wendat, Haudenosaunee ring notched');
+  }
   assertNoOceanSpan('spanish-empire', 1550, 55);
   assertNoOceanSpan('spanish-empire', 1700, 55);
 
@@ -676,8 +687,8 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
   assertNoOceanSpan('french-colonial', 1914, 55);
   const fr1700 = regionIds('french-colonial', 1700);
   assert(
-    fr1700.includes('canada-east') && fr1700.includes('frankish-west'),
-    'French 1700 keeps metro + New France separate',
+    !fr1700.includes('canada-east') && fr1700.includes('frankish-west'),
+    'French 1700 keeps metro; New France is the Canada pack polity (Day 107)',
   );
 
   // Day 94: the British Empire holds its 1700 shape to 1765 (the Bengal diwani), so the 1780 footholds fade in from 1765.

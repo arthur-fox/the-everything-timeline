@@ -71,6 +71,7 @@ import { indonesiaPolities, indonesiaShapeFixes } from '../src/globe-pack-indone
 import { iranPolities, iranShapeFixes } from '../src/globe-pack-iran.js';
 import { turkiyePolities, turkiyeShapeFixes } from '../src/globe-pack-turkiye.js';
 import { egyptPolities, egyptShapeFixes } from '../src/globe-pack-egypt.js';
+import { canadaPolities, canadaShapeFixes } from '../src/globe-pack-canada.js';
 import { MERGE_STATS } from '../src/globe-med-pieces.js';
 import { getActiveOverlaysAtYear, getOverlayPolygonFeatures, spatialEntities, resolveRegionRing } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
@@ -4249,6 +4250,74 @@ const PACKS = [
       planar: true,
       with: ['ancient-egypt', 'kush', 'achaemenid-empire', 'macedonian-empire', 'ptolemaic-kingdom', 'roman-empire', 'sassanid-empire',
         'byzantine-empire', 'umayyad-caliphate', 'abbasid-caliphate', 'ottoman-empire'],
+      remnants: [],
+    },
+  },
+  {
+    // Day 107 — Canada: the Wendat Confederacy, New France, British North America, Rupert's Land (HBC) and the North
+    // West Company from 22 pieces. The rough British / French / colonial Canada rings are dropped; the Thirteen
+    // Colonies, British Atlantic and Haudenosaunee rings are notched (the Haudenosaunee 1500 ring held to 1649).
+    country: 'canada',
+    polities: canadaPolities,
+    fixes: canadaShapeFixes,
+    redrawn: {},
+    trimmed: ['british-empire', 'colonial-americas', 'haudenosaunee'],
+    dropped: [['french-colonial', 'canada-east'], ['colonial-americas', 'new-france']],
+    capitals: [
+      ['wendat-confederacy', 1615, -79.98, 44.63, 'Ossossané'],
+      ['new-france', 1604, -65.61, 44.71, 'Port-Royal'],
+      ['new-france', 1608, -71.21, 46.81, 'Quebec'],
+      ['british-north-america', 1713, -65.52, 44.74, 'Annapolis Royal'],
+      ['british-north-america', 1791, -71.21, 46.81, 'Quebec'],
+      ['british-north-america', 1813, -79.38, 43.65, 'York'],
+      ['hudsons-bay-company', 1670, -78.76, 51.48, 'Charles Fort (Waskaganish)'],
+      ['hudsons-bay-company', 1774, -102.27, 53.96, 'Cumberland House'],
+      ['north-west-company', 1789, -111.15, 58.71, 'Fort Chipewyan'],
+      ['north-west-company', 1807, -124.25, 54.44, 'Fort St. James'],
+    ],
+    on: {
+      1500: ['wendat-confederacy', 'haudenosaunee'],
+      1620: ['wendat-confederacy', 'new-france'],
+      1700: ['new-france', 'hudsons-bay-company'],
+      1720: ['new-france', 'british-north-america'],
+      1790: ['british-north-america', 'hudsons-bay-company', 'north-west-company'],
+      1810: ['british-north-america', 'hudsons-bay-company', 'north-west-company'],
+    },
+    gone: {
+      1448: ['wendat-confederacy'],
+      1652: ['wendat-confederacy'],
+      1602: ['new-france'],
+      1762: ['new-france'],
+      1711: ['british-north-america'],
+      1668: ['hudsons-bay-company'],
+      1777: ['north-west-company'],
+      1815: canadaPolities.map((e) => e.id),
+    },
+    absent: [
+      ['french-colonial', 1750, 'canada-east'],
+      ['british-empire', 1800, 'canada-east'],
+      ['colonial-americas', 1750, 'new-france'],
+    ],
+    present: [
+      ['british-empire', 1750, 'east-north-america'],
+      ['haudenosaunee', 1700, 'haud'],
+      ['new-france', 1700, 'canada'],
+      ['british-north-america', 1800, 'upper-canada'],
+    ],
+    notOver: [
+      ['british-empire', 1700, -63.28, 45.37, 'Truro (Nova Scotia)'],
+      ['british-empire', 1770, -66.06, 45.27, 'Saint John (Nova Scotia, later New Brunswick)'],
+      ['colonial-americas', 1750, -73.57, 45.50, 'Montreal (New France pack)'],
+      ['haudenosaunee', 1620, -79.84, 44.74, 'Sainte-Marie (Wendake)'],
+      ['haudenosaunee', 1800, -79.38, 43.65, 'York (Upper Canada)'],
+      ['french-colonial', 1750, -71.21, 46.81, 'Quebec (New France pack)'],
+    ],
+    noOverlap: {
+      from: 1450,
+      to: 1813,
+      box: [-84, 41.6, -52.5, 52.5],
+      planar: true,
+      with: ['british-empire', 'french-colonial', 'colonial-americas', 'haudenosaunee'],
       remnants: [],
     },
   },

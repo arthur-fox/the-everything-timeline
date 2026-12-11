@@ -1472,6 +1472,27 @@ export const CITIES = [
   C('pelusium', 31.04, 32.55, 4, -1000, null, 'Pelusium'),
   C('damietta', 31.42, 31.81, 4, 640, null, 'Damietta'),
   C('rosetta', 31.40, 30.42, 4, 870, null, 'Rosetta'),
+  // Day 107 — Canada globe refinement (globe-pack-canada.js): Norse, Wendat, New France and fur-trade sites
+  // (Quebec, Montreal, Toronto, Halifax and Ottawa already exist).
+  C('lanse-aux-meadows', 51.60, -55.53, 4, 1000, 1025, "L'Anse aux Meadows"),
+  C('sainte-marie-hurons', 44.74, -79.84, 4, 1639, 1649, 'Sainte-Marie among the Hurons'),
+  C('tadoussac', 48.14, -69.72, 4, 1600, null, 'Tadoussac'),
+  C('port-royal-acadia', 44.71, -65.61, 4, 1605, null, 'Port-Royal', 1710, 'Annapolis Royal'),
+  C('trois-rivieres', 46.35, -72.55, 4, 1634, null, 'Trois-Rivières'),
+  C('st-johns-nl', 47.56, -52.71, 4, 1630, null, "St. John's"),
+  C('louisbourg', 45.92, -59.97, 4, 1713, 1768, 'Louisbourg'),
+  C('moose-factory', 51.26, -80.61, 4, 1673, null, 'Moose Factory'),
+  C('york-factory', 57.00, -92.30, 4, 1684, null, 'York Factory'),
+  C('churchill', 58.77, -94.17, 4, 1717, null, 'Fort Prince of Wales', 1783, 'Churchill'),
+  C('kingston-ontario', 44.23, -76.49, 4, 1673, null, 'Fort Frontenac', 1788, 'Kingston', { ne: 'Kingston' }),
+  C('charlottetown', 46.24, -63.13, 4, 1765, null, 'Charlottetown'),
+  C('cumberland-house', 53.96, -102.27, 4, 1774, null, 'Cumberland House'),
+  C('fredericton', 45.96, -66.64, 4, 1785, null, 'Fredericton'),
+  C('fort-chipewyan', 58.71, -111.15, 4, 1788, null, 'Fort Chipewyan'),
+  C('edmonton', 53.54, -113.49, 4, 1795, null, 'Edmonton House', 1904, 'Edmonton', { ranks: [[1950, 3]] }),
+  C('fort-william', 48.38, -89.25, 4, 1803, null, 'Fort William', 1970, 'Thunder Bay'),
+  C('fort-st-james', 54.44, -124.25, 4, 1806, null, 'Fort St. James'),
+  C('yuquot', 49.59, -126.62, 4, 1000, null, 'Yuquot'),
 ];
 
 
