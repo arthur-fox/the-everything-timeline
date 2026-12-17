@@ -77,6 +77,7 @@ import { australiaPolities, australiaShapeFixes } from '../src/globe-pack-austra
 import { ethiopiaPolities, ethiopiaShapeFixes } from '../src/globe-pack-ethiopia.js';
 import { nigeriaPolities, nigeriaShapeFixes } from '../src/globe-pack-nigeria.js';
 import { polandPolities, polandShapeFixes } from '../src/globe-pack-poland.js';
+import { russiaPolities, russiaShapeFixes } from '../src/globe-pack-russia.js';
 import { MERGE_STATS } from '../src/globe-med-pieces.js';
 import { getActiveOverlaysAtYear, getOverlayPolygonFeatures, spatialEntities, resolveRegionRing } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
@@ -4662,6 +4663,83 @@ const PACKS = [
       with: ['holy-roman-empire', 'viking-age'],
       // Fade-out remnants (12% size) in hand-over years: Chełmno land to the Teutonic Order (1230), Podlasie to Lithuania and Greater Poland into the reunited Crown (1320), the Neumark sold back to Brandenburg (1455).
       remnants: [[1230, 'duchy-of-masovia', 'chelmno'], [1320, 'red-ruthenia', 'podlasie'], [1320, 'kingdom-of-poland', 'greater'], [1455, 'teutonic-order', 'neumark']],
+    },
+  },
+  {
+    // Day 113 — Russian Federation: 19 pre-1815 polities on 79 Natural Earth federal-subject pieces (several split on
+    // straight lines). Older schematic rings over Russia (Kievan Rus, the Kimek–Kipchak steppe, the Mongol steppe, the
+    // Ottoman Kuban edge, the Kazakh and Nogai borders, Qing Mongolia, the schematic Russian Empire) are notched off the
+    // pieces; the Kievan Rus north and Volga fringe rings, wholly inside the pieces, are dropped. Pack stops by 1813.
+    country: 'russia',
+    polities: russiaPolities,
+    fixes: russiaShapeFixes,
+    redrawn: {},
+    trimmed: ['kievan-rus', 'kimek-kipchak', 'ottoman-empire', 'kazakh-khanate-early', 'nogai-horde', 'qing-china', 'mongol-empire', 'russian-empire'],
+    dropped: [],
+    capitals: [
+      ['rus-principalities', 882, 32.30, 60.00, 'Ladoga'],
+      ['rus-principalities', 1097, 32.05, 54.78, 'Smolensk'],
+      ['novgorod-republic', 1200, 31.28, 58.52, 'Novgorod'],
+      ['pskov-republic', 1400, 28.33, 57.82, 'Pskov'],
+      ['vladimir-suzdal', 1212, 40.41, 56.13, 'Vladimir'],
+      ['tver-principality', 1327, 35.92, 56.86, 'Tver'],
+      ['ryazan-principality', 1350, 39.74, 54.63, 'Ryazan'],
+      ['lithuania-western-rus', 1404, 32.05, 54.78, 'Smolensk (Lithuanian)'],
+      ['polish-lithuanian-smolensk', 1634, 32.05, 54.78, 'Smolensk (Polish-Lithuanian)'],
+      ['volga-bulgaria', 1100, 49.03, 54.98, 'Bolghar'],
+      ['kazan-khanate', 1521, 49.11, 55.80, 'Kazan'],
+      ['golden-horde', 1380, 46.03, 51.53, 'Sarai area (Saratov)'],
+      ['sibir-khanate', 1563, 68.25, 58.20, 'Kashlyk (Tobolsk)'],
+      ['grand-duchy-of-moscow', 1392, 37.62, 55.75, 'Moscow'],
+      ['grand-duchy-of-moscow', 1598, 68.25, 58.20, 'Tobolsk'],
+      ['grand-duchy-of-moscow', 1699, 92.17, 58.45, 'Yeniseysk'],
+      ['grand-duchy-of-moscow', 1795, 30.31, 59.94, 'Saint Petersburg'],
+      ['prussia-konigsberg', 1525, 20.51, 54.71, 'Königsberg'],
+    ],
+    on: {
+      900: ['rus-principalities', 'volga-bulgaria'],
+      1100: ['rus-principalities', 'novgorod-republic', 'volga-bulgaria', 'cuman-kipchak-steppe'],
+      1300: ['novgorod-republic', 'vladimir-suzdal', 'tver-principality', 'ryazan-principality', 'golden-horde', 'grand-duchy-of-moscow', 'prussia-konigsberg'],
+      1470: ['novgorod-republic', 'pskov-republic', 'ryazan-principality', 'golden-horde', 'kazan-khanate', 'astrakhan-khanate', 'grand-duchy-of-moscow', 'lithuania-western-rus', 'prussia-konigsberg'],
+      1650: ['grand-duchy-of-moscow', 'polish-lithuanian-smolensk', 'swedish-ingria', 'nogai-kuban', 'kalmyk-khanate', 'prussia-konigsberg'],
+      1800: ['grand-duchy-of-moscow', 'prussia-konigsberg'],
+    },
+    gone: {
+      850: ['rus-principalities'],
+      1240: ['rus-principalities', 'volga-bulgaria', 'cuman-kipchak-steppe'],
+      1480: ['novgorod-republic'],
+      1512: ['pskov-republic', 'lithuania-western-rus', 'golden-horde'],
+      1522: ['ryazan-principality'],
+      1557: ['kazan-khanate', 'astrakhan-khanate'],
+      1587: ['sibir-khanate'],
+      1655: ['polish-lithuanian-smolensk'],
+      1722: ['swedish-ingria'],
+      1772: ['kalmyk-khanate'],
+      1784: ['nogai-kuban'],
+      1815: russiaPolities.map((e) => e.id),
+    },
+    absent: [],
+    present: [],
+    notOver: [
+      ['kievan-rus', 1100, 31.28, 58.52, 'Novgorod (Novgorod land)'],
+      ['kievan-rus', 1100, 40.41, 56.13, 'Vladimir (Volga fringe)'],
+      ['mongol-empire', 1250, 46.03, 51.53, 'the lower Volga (Golden Horde)'],
+      ['qing-china', 1700, 107.6, 51.8, 'Buryatia (Moscow’s Siberia)'],
+      ['russian-empire', 1750, 37.62, 55.75, 'Moscow (drawn by the pack)'],
+      ['kimek-kipchak', 1100, 44.22, 49.60, 'the lower Volga steppe (Cuman pack shape)'],
+      ['ottoman-empire', 1700, 39.21, 45.42, 'the Kuban (Nogai pack shape)'],
+      ['kazakh-khanate-early', 1600, 60.33, 54.38, 'the southern Urals (Moscow’s Siberia)'],
+      ['kazakh-khanate-early', 1790, 55.94, 51.98, 'Orenburg (Moscow)'],
+      ['nogai-horde', 1600, 55.94, 51.98, 'Orenburg (Moscow)'],
+      ['russian-empire', 1800, 68.25, 58.20, 'Tobolsk (drawn by the pack)'],
+    ],
+    noOverlap: {
+      from: 865,
+      to: 1813,
+      box: [19.5, 41.0, 180.0, 78.0],
+      planar: true,
+      with: ['kievan-rus', 'kimek-kipchak', 'ottoman-empire', 'kazakh-khanate-early', 'nogai-horde', 'qing-china', 'mongol-empire', 'russian-empire',
+        'kingdom-of-poland', 'old-prussians', 'duchy-of-pomerania', 'duchy-of-pomerelia', 'silesian-duchies', 'duchy-of-masovia', 'red-ruthenia', 'grand-duchy-of-lithuania', 'teutonic-order', 'margraviate-of-brandenburg', 'swedish-pomerania', 'duchy-of-prussia', 'kingdom-of-prussia', 'habsburg-galicia', 'duchy-of-warsaw', 'bialystok-oblast'],
     },
   },
 ];

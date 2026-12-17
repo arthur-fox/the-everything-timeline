@@ -79,6 +79,7 @@ import { australiaPolities, applyAustraliaShapeFixes } from './globe-pack-austra
 import { ethiopiaPolities, applyEthiopiaShapeFixes } from './globe-pack-ethiopia.js';
 import { nigeriaPolities, applyNigeriaShapeFixes } from './globe-pack-nigeria.js';
 import { polandPolities, applyPolandShapeFixes } from './globe-pack-poland.js';
+import { russiaPolities, applyRussiaShapeFixes } from './globe-pack-russia.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6736,6 +6737,17 @@ for (const ent of polandPolities) {
   else spatialEntities.push(ent);
 }
 
+// Day 113 — Russian Federation globe refinement (globe-pack-russia.js): nineteen new polities on federal-
+// subject pieces — the Rus' principalities, Novgorod, Pskov, Vladimir-Suzdal, Tver, Ryazan, Lithuania's and
+// Poland–Lithuania's western Rus' lands, Volga Bulgaria, the Cumans, the Golden Horde, Kazan, Astrakhan, the
+// Kuban Nogai, the Kalmyk Khanate, Sibir, Moscow / the Tsardom / the Empire, Swedish Ingria and Prussia at
+// Königsberg (862–1813).
+for (const ent of russiaPolities) {
+  const k = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (k >= 0) spatialEntities[k] = ent;
+  else spatialEntities.push(ent);
+}
+
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
  * the Delian League" from 478). Entities without `nameAt` always use `name`.
@@ -7436,3 +7448,6 @@ applyNigeriaShapeFixes(spatialEntities, resolveRegionRing);
 
 // Day 112 — Poland pack shape fixes: Holy Roman Empire and Viking-age rings notched off the pieces.
 applyPolandShapeFixes(spatialEntities, resolveRegionRing);
+
+// Day 113 — Russia pack shape fixes: older schematic rings notched off the Russia pieces.
+applyRussiaShapeFixes(spatialEntities, resolveRegionRing);
