@@ -80,6 +80,7 @@ import { ethiopiaPolities, applyEthiopiaShapeFixes } from './globe-pack-ethiopia
 import { nigeriaPolities, applyNigeriaShapeFixes } from './globe-pack-nigeria.js';
 import { polandPolities, applyPolandShapeFixes } from './globe-pack-poland.js';
 import { russiaPolities, applyRussiaShapeFixes } from './globe-pack-russia.js';
+import { swedenPolities, applySwedenShapeFixes } from './globe-pack-sweden.js';
 
 export { resolveRegionHoles, SEA_HOLE_RINGS };
 
@@ -6748,6 +6749,15 @@ for (const ent of russiaPolities) {
   else spatialEntities.push(ent);
 }
 
+// Day 114 — Sweden globe refinement (globe-pack-sweden.js): nine pre-1815 polities on Swedish county pieces —
+// Svear Realm, Götar Lands, Gutnish Commonwealth, Jämtland Commonwealth, Sápmi (Northern Siidas),
+// Danish Skåneland, Denmark (Skåneland & Gotland), Norway (Bohuslän & Jämtland), and Kingdom of Sweden (600–1813).
+for (const ent of swedenPolities) {
+  const k = spatialEntities.findIndex((e) => e.id === ent.id);
+  if (k >= 0) spatialEntities[k] = ent;
+  else spatialEntities.push(ent);
+}
+
 /**
  * Day 56 — the name an entity went by in `year` (e.g. "Archaic Greece" before 480 BCE, "Athens and
  * the Delian League" from 478). Entities without `nameAt` always use `name`.
@@ -7451,3 +7461,6 @@ applyPolandShapeFixes(spatialEntities, resolveRegionRing);
 
 // Day 113 — Russia pack shape fixes: older schematic rings notched off the Russia pieces.
 applyRussiaShapeFixes(spatialEntities, resolveRegionRing);
+
+// Day 114 — Sweden pack shape fixes: Viking-age Scandinavia ring notched off the Sweden pieces.
+applySwedenShapeFixes(spatialEntities, resolveRegionRing);

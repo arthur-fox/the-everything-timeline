@@ -56,6 +56,135 @@
           "start": 1000,
           "end": 1100
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Prehistory of Sweden",
+          "url": "https://en.wikipedia.org/wiki/Prehistory_of_Sweden"
+        },
+        {
+          "title": "Wikipedia — Viking Age",
+          "url": "https://en.wikipedia.org/wiki/Viking_Age"
+        },
+        {
+          "title": "Wikipedia — Varangians",
+          "url": "https://en.wikipedia.org/wiki/Varangians"
+        }
+      ]
+    },
+    {
+      "id": "se-vendel-uppsala",
+      "name": "Vendel Period & Gamla Uppsala",
+      "start": 550,
+      "end": 800,
+      "region": "viking",
+      "icon": "🛡️",
+      "description": "During the Vendel Period (c. 550–800 CE), the Svear kings of Lake Mälaren raised the three great royal burial mounds at Gamla Uppsala and buried chieftains in richly furnished boat graves at Vendel and Valsgärde. Distinctive crested helmets, gilded bronze fittings and trade links across the Baltic laid the maritime foundation for the Viking Age.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vendel Period",
+          "url": "https://en.wikipedia.org/wiki/Vendel_Period"
+        },
+        {
+          "title": "Wikipedia — Gamla Uppsala",
+          "url": "https://en.wikipedia.org/wiki/Gamla_Uppsala"
+        },
+        {
+          "title": "Wikipedia — Valsgärde",
+          "url": "https://en.wikipedia.org/wiki/Valsg%C3%A4rde"
+        }
+      ]
+    },
+    {
+      "id": "se-sapmi-siidas",
+      "name": "Sápmi & Northern Siida Communities",
+      "start": 600,
+      "end": 1606,
+      "region": "viking",
+      "icon": "🦌",
+      "description": "Across northern Norrland and Lapland, indigenous Sámi communities organised hunting, fishing and reindeer-herding territories in self-governing siidas. Medieval Swedish kings taxed the interior indirectly through coastal birkarl traders before royal churches and winter markets penetrated inland Lapland in the seventeenth century.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sápmi",
+          "url": "https://en.wikipedia.org/wiki/S%C3%A1pmi"
+        },
+        {
+          "title": "Wikipedia — Siida",
+          "url": "https://en.wikipedia.org/wiki/Siida"
+        },
+        {
+          "title": "Wikipedia — Birkarls",
+          "url": "https://en.wikipedia.org/wiki/Birkarls"
+        }
+      ]
+    },
+    {
+      "id": "se-birka-trade",
+      "name": "Birka & the Varangian Trade Routes",
+      "start": 750,
+      "end": 975,
+      "region": "viking",
+      "icon": "⛵",
+      "description": "Founded around 750 on the island of Björkö in Lake Mälaren, Birka grew into Sweden’s earliest urban trading emporium, linking fur and iron exports to silver dirhams from the Abbasid Caliphate via the Rus river networks. Frankish missionary Ansgar preached there in 829–830 before trade shifted to Sigtuna around 975.",
+      "sources": [
+        {
+          "title": "Wikipedia — Birka",
+          "url": "https://en.wikipedia.org/wiki/Birka"
+        },
+        {
+          "title": "Wikipedia — Ansgar",
+          "url": "https://en.wikipedia.org/wiki/Ansgar"
+        },
+        {
+          "title": "Wikipedia — Trade route from the Varangians to the Greeks",
+          "url": "https://en.wikipedia.org/wiki/Trade_route_from_the_Varangians_to_the_Greeks"
+        }
+      ]
+    },
+    {
+      "id": "se-jamtamot-froson",
+      "name": "Jämtland Commonwealth & Frösö Runestone",
+      "start": 800,
+      "end": 1178,
+      "region": "viking",
+      "icon": "🪨",
+      "description": "Inland Jämtland around Lake Storsjön functioned as an independent peasant commonwealth governed by the Jamtamot assembly on the island of Frösön. The eleventh-century Frösö Runestone — the world’s northernmost runestone — records its Christianisation before King Sverre of Norway annexed Jämtland after the Battle of Storsjön in 1178.",
+      "sources": [
+        {
+          "title": "Wikipedia — Jämtland",
+          "url": "https://en.wikipedia.org/wiki/J%C3%A4mtland"
+        },
+        {
+          "title": "Wikipedia — Jamtamot",
+          "url": "https://en.wikipedia.org/wiki/Jamtamot"
+        },
+        {
+          "title": "Wikipedia — Frösö Runestone",
+          "url": "https://en.wikipedia.org/wiki/Fr%C3%B6s%C3%B6_Runestone"
+        }
+      ]
+    },
+    {
+      "id": "se-olof-skotkonung",
+      "name": "Olof Skötkonung & Sigtuna Coinage",
+      "start": 995,
+      "end": 1022,
+      "region": "medieval",
+      "icon": "🪙",
+      "description": "Olof Skötkonung (r. c. 995–1022) was the first ruler reliably attested as king of both the Svear and the Götar. Baptised at Husaby in Västergötland, he minted Sweden’s earliest coins at Sigtuna and founded the first Swedish bishopric at Skara around 1014, anchoring Christian monarchy.",
+      "sources": [
+        {
+          "title": "Wikipedia — Olof Skötkonung",
+          "url": "https://en.wikipedia.org/wiki/Olof_Sk%C3%B6tkonung"
+        },
+        {
+          "title": "Wikipedia — Sigtuna",
+          "url": "https://en.wikipedia.org/wiki/Sigtuna"
+        },
+        {
+          "title": "Wikipedia — Husaby",
+          "url": "https://en.wikipedia.org/wiki/Husaby"
+        }
       ]
     },
     {
@@ -82,6 +211,204 @@
           "start": 1520,
           "end": 1521
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — History of Sweden (800–1521)",
+          "url": "https://en.wikipedia.org/wiki/History_of_Sweden_(800%E2%80%931521)"
+        },
+        {
+          "title": "Wikipedia — Kalmar Union",
+          "url": "https://en.wikipedia.org/wiki/Kalmar_Union"
+        },
+        {
+          "title": "Wikipedia — Stockholm Bloodbath",
+          "url": "https://en.wikipedia.org/wiki/Stockholm_Bloodbath"
+        }
+      ]
+    },
+    {
+      "id": "se-skaneland-lund",
+      "name": "Archdiocese of Lund & Danish Skåneland",
+      "start": 1104,
+      "end": 1332,
+      "region": "medieval",
+      "icon": "⛪",
+      "description": "Skåne, Halland and Blekinge formed the eastern heartland of medieval Denmark across the Øresund. In 1104 Pope Paschal II elevated Lund to metropolitan archdiocese for all of Scandinavia, and the Scanian Law (Skånske Lov) codified provincial self-government centuries before the provinces passed to Sweden.",
+      "sources": [
+        {
+          "title": "Wikipedia — Archdiocese of Lund",
+          "url": "https://en.wikipedia.org/wiki/Archdiocese_of_Lund"
+        },
+        {
+          "title": "Wikipedia — Skåneland",
+          "url": "https://en.wikipedia.org/wiki/Sk%C3%A5neland"
+        },
+        {
+          "title": "Wikipedia — Scanian Law",
+          "url": "https://en.wikipedia.org/wiki/Scanian_Law"
+        }
+      ]
+    },
+    {
+      "id": "se-visby-hanseatic",
+      "name": "Gutnish Commonwealth & Hanseatic Visby",
+      "start": 1150,
+      "end": 1361,
+      "region": "medieval",
+      "icon": "🏰",
+      "description": "The Baltic island of Gotland thrived as an autonomous Gutnish commonwealth under its own law (Gutalagen) and assembly (Gutnalting). Walled Visby became a premier hub of the Hanseatic League, mediating trade between Lübeck, Novgorod and Stockholm until tensions between town burghers and island farmers invited Danish intervention.",
+      "sources": [
+        {
+          "title": "Wikipedia — Visby",
+          "url": "https://en.wikipedia.org/wiki/Visby"
+        },
+        {
+          "title": "Wikipedia — Gotland",
+          "url": "https://en.wikipedia.org/wiki/Gotland"
+        },
+        {
+          "title": "Wikipedia — Gutalagen",
+          "url": "https://en.wikipedia.org/wiki/Gutalagen"
+        }
+      ]
+    },
+    {
+      "id": "se-birger-jarl-stockholm",
+      "name": "Birger Jarl & the Founding of Stockholm",
+      "start": 1248,
+      "end": 1266,
+      "region": "medieval",
+      "icon": "🏛️",
+      "description": "Regent Birger Jarl consolidated Folkung royal authority, promulgated the Peace Laws (Fridslagarna) protecting homes, churches, assemblies and women, and fortified Stockholm on Stadsholmen around 1252 to lock Lake Mälaren against Baltic raiders and anchor Hanseatic iron and copper exports.",
+      "sources": [
+        {
+          "title": "Wikipedia — Birger Jarl",
+          "url": "https://en.wikipedia.org/wiki/Birger_Jarl"
+        },
+        {
+          "title": "Wikipedia — History of Stockholm",
+          "url": "https://en.wikipedia.org/wiki/History_of_Stockholm"
+        },
+        {
+          "title": "Wikipedia — House of Bjelbo",
+          "url": "https://en.wikipedia.org/wiki/House_of_Bjelbo"
+        }
+      ]
+    },
+    {
+      "id": "se-magnus-eriksson",
+      "name": "Magnus Eriksson’s National Law & Skåneland",
+      "start": 1319,
+      "end": 1364,
+      "region": "medieval",
+      "icon": "📜",
+      "description": "King Magnus Eriksson ruled Sweden and Norway in personal union, purchased pawned Skåne, Halland and Blekinge from Holstein counts in 1332, abolished thralldom in 1335, and issued Sweden’s first unified National Law (Magnus Erikssons landslag, c. 1350) replacing separate provincial codes.",
+      "sources": [
+        {
+          "title": "Wikipedia — Magnus IV of Sweden",
+          "url": "https://en.wikipedia.org/wiki/Magnus_IV_of_Sweden"
+        },
+        {
+          "title": "Wikipedia — Magnus Erikssons landslag",
+          "url": "https://en.wikipedia.org/wiki/Magnus_Erikssons_landslag"
+        },
+        {
+          "title": "Wikipedia — Treaty of Nöteborg",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_N%C3%B6teborg"
+        }
+      ]
+    },
+    {
+      "id": "se-valdemar-visby",
+      "name": "Valdemar Atterdag & the Battle of Visby",
+      "start": 1360,
+      "end": 1361,
+      "region": "medieval",
+      "icon": "⚔️",
+      "description": "King Valdemar IV Atterdag of Denmark reconquered Skåneland in 1360 and invaded Gotland in July 1361. Outside the walls of Visby, his professional army slaughtered an unarmoured levy of Gutnish yeomen, ending Gotland’s medieval autonomy and bringing the island under the Danish crown for nearly three centuries.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Visby",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Visby"
+        },
+        {
+          "title": "Wikipedia — Valdemar IV of Denmark",
+          "url": "https://en.wikipedia.org/wiki/Valdemar_IV_of_Denmark"
+        },
+        {
+          "title": "Wikipedia — Visby City Wall",
+          "url": "https://en.wikipedia.org/wiki/Visby_City_Wall"
+        }
+      ]
+    },
+    {
+      "id": "se-kalmar-union",
+      "name": "Kalmar Union & Engelbrekt’s Rebellion",
+      "start": 1397,
+      "end": 1523,
+      "region": "medieval",
+      "icon": "👑",
+      "description": "Crowned at Kalmar in 1397 under Queen Margaret I’s leadership, the Kalmar Union joined Sweden, Denmark and Norway under one monarch. Swedish nobles and Bergslagen miners repeatedly resisted Danish royal bailiffs — notably in Engelbrekt’s Rebellion (1434–36), which helped establish the four-estate Riksdag, and at the Battle of Brunkeberg (1471).",
+      "sources": [
+        {
+          "title": "Wikipedia — Kalmar Union",
+          "url": "https://en.wikipedia.org/wiki/Kalmar_Union"
+        },
+        {
+          "title": "Wikipedia — Engelbrekt rebellion",
+          "url": "https://en.wikipedia.org/wiki/Engelbrekt_rebellion"
+        },
+        {
+          "title": "Wikipedia — Battle of Brunkeberg",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Brunkeberg"
+        }
+      ]
+    },
+    {
+      "id": "se-uppsala-university",
+      "name": "Founding of Uppsala University",
+      "start": 1477,
+      "end": 1477,
+      "region": "medieval",
+      "icon": "🎓",
+      "description": "Chartered by papal bull of Sixtus IV on 27 February 1477 on the initiative of Archbishop Jakob Ulvsson and Regent Sten Sture the Elder, Uppsala University became the oldest university in Scandinavia, later richly endowed by Gustavus Adolphus to train clergy, jurists and crown administrators.",
+      "sources": [
+        {
+          "title": "Wikipedia — Uppsala University",
+          "url": "https://en.wikipedia.org/wiki/Uppsala_University"
+        },
+        {
+          "title": "Wikipedia — Jakob Ulvsson",
+          "url": "https://en.wikipedia.org/wiki/Jakob_Ulvsson"
+        },
+        {
+          "title": "Wikipedia — Sten Sture the Elder",
+          "url": "https://en.wikipedia.org/wiki/Sten_Sture_the_Elder"
+        }
+      ]
+    },
+    {
+      "id": "se-gustav-vasa",
+      "name": "Stockholm Bloodbath, Gustav Vasa & Reformation",
+      "start": 1520,
+      "end": 1560,
+      "region": "medieval",
+      "icon": "🔥",
+      "description": "After Christian II of Denmark executed over eighty Swedish nobles and burghers in the Stockholm Bloodbath (November 1520), Gustav Eriksson Vasa rallied Dalarna, drove out Danish garrisons, and was elected king at Strängnäs on 6 June 1523. At the Riksdag of Västerås (1527) he broke with Rome, seized Church revenues and made the crown hereditary (1544).",
+      "sources": [
+        {
+          "title": "Wikipedia — Stockholm Bloodbath",
+          "url": "https://en.wikipedia.org/wiki/Stockholm_Bloodbath"
+        },
+        {
+          "title": "Wikipedia — Gustav I of Sweden",
+          "url": "https://en.wikipedia.org/wiki/Gustav_I_of_Sweden"
+        },
+        {
+          "title": "Wikipedia — Swedish War of Liberation",
+          "url": "https://en.wikipedia.org/wiki/Swedish_War_of_Liberation"
+        }
       ]
     },
     {
@@ -102,6 +429,66 @@
           "name": "Later Vasa Conflicts",
           "start": 1560,
           "end": 1611
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Gustav I of Sweden",
+          "url": "https://en.wikipedia.org/wiki/Gustav_I_of_Sweden"
+        },
+        {
+          "title": "Wikipedia — Reformation in Sweden",
+          "url": "https://en.wikipedia.org/wiki/Reformation_in_Sweden"
+        },
+        {
+          "title": "Wikipedia — Vasa (ship)",
+          "url": "https://en.wikipedia.org/wiki/Vasa_(ship)"
+        }
+      ]
+    },
+    {
+      "id": "se-lapland-parishes",
+      "name": "Charles IX’s Lapland Parishes & Falu Copper",
+      "start": 1607,
+      "end": 1621,
+      "region": "empire",
+      "icon": "⛏️",
+      "description": "In 1607 King Charles IX decreed permanent Swedish churches, royal courts and winter trading centres across inland Lapland at Lycksele, Arvidsjaur, Jokkmokk and Enontekiö. Meanwhile, the Great Copper Mountain at Falun supplied up to two-thirds of Europe’s copper, underwriting Sweden’s seventeenth-century military rise, alongside the founding of Gothenburg (1621).",
+      "sources": [
+        {
+          "title": "Wikipedia — Charles IX of Sweden",
+          "url": "https://en.wikipedia.org/wiki/Charles_IX_of_Sweden"
+        },
+        {
+          "title": "Wikipedia — Falun Mine",
+          "url": "https://en.wikipedia.org/wiki/Falun_Mine"
+        },
+        {
+          "title": "Wikipedia — Gothenburg",
+          "url": "https://en.wikipedia.org/wiki/Gothenburg"
+        }
+      ]
+    },
+    {
+      "id": "se-gustavus-adolphus",
+      "name": "Gustavus Adolphus & the Thirty Years’ War",
+      "start": 1611,
+      "end": 1648,
+      "region": "empire",
+      "icon": "🦁",
+      "description": "Gustav II Adolf (r. 1611–1632) and Chancellor Axel Oxenstierna modernised Swedish administration and combined-arms warfare. Landing in Pomerania in 1630, Gustavus Adolphus crushed Imperial forces at Breitenfeld (1631) before falling at Lützen (1632); the Peace of Westphalia (1648) left Sweden a guarantor of the Empire holding Western Pomerania and Bremen-Verden.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gustavus Adolphus",
+          "url": "https://en.wikipedia.org/wiki/Gustavus_Adolphus"
+        },
+        {
+          "title": "Wikipedia — Battle of Breitenfeld (1631)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1631)"
+        },
+        {
+          "title": "Wikipedia — Peace of Westphalia",
+          "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
         }
       ]
     },
@@ -129,6 +516,89 @@
           "start": 1697,
           "end": 1721
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Swedish Empire",
+          "url": "https://en.wikipedia.org/wiki/Swedish_Empire"
+        },
+        {
+          "title": "Wikipedia — Gustavus Adolphus",
+          "url": "https://en.wikipedia.org/wiki/Gustavus_Adolphus"
+        },
+        {
+          "title": "Wikipedia — Battle of Poltava",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava"
+        }
+      ]
+    },
+    {
+      "id": "se-treaty-bromsebro",
+      "name": "Second Treaty of Brömsebro",
+      "start": 1645,
+      "end": 1645,
+      "region": "empire",
+      "icon": "📜",
+      "description": "Ending the Torstenson War (1643–45) between Sweden and Denmark–Norway, the Second Treaty of Brömsebro (13 August 1645) ceded the Norwegian provinces of Jämtland and Härjedalen, the Baltic islands of Gotland and Ösel, and Halland (initially for thirty years) to Sweden, while exempting Swedish shipping from the Sound Dues.",
+      "sources": [
+        {
+          "title": "Wikipedia — Second Treaty of Brömsebro",
+          "url": "https://en.wikipedia.org/wiki/Second_Treaty_of_Br%C3%B6msebro"
+        },
+        {
+          "title": "Wikipedia — Torstenson War",
+          "url": "https://en.wikipedia.org/wiki/Torstenson_War"
+        },
+        {
+          "title": "Wikipedia — Axel Oxenstierna",
+          "url": "https://en.wikipedia.org/wiki/Axel_Oxenstierna"
+        }
+      ]
+    },
+    {
+      "id": "se-treaty-roskilde",
+      "name": "March Across the Belts & Treaty of Roskilde",
+      "start": 1658,
+      "end": 1660,
+      "region": "empire",
+      "icon": "❄️",
+      "description": "In the bitter winter of 1658, King Charles X Gustav led his army across the frozen Little and Great Belts onto Zealand, forcing Denmark–Norway to sign the Treaty of Roskilde (26 February 1658). Confirmed at Copenhagen (1660), the cession of Skåne, Blekinge, Bohuslän and Halland permanently established modern Sweden’s southern and western borders.",
+      "sources": [
+        {
+          "title": "Wikipedia — Treaty of Roskilde",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Roskilde"
+        },
+        {
+          "title": "Wikipedia — March Across the Belts",
+          "url": "https://en.wikipedia.org/wiki/March_Across_the_Belts"
+        },
+        {
+          "title": "Wikipedia — Charles X Gustav",
+          "url": "https://en.wikipedia.org/wiki/Charles_X_Gustav"
+        }
+      ]
+    },
+    {
+      "id": "se-great-northern-war",
+      "name": "Great Northern War: Narva, Poltava & Nystad",
+      "start": 1700,
+      "end": 1721,
+      "region": "empire",
+      "icon": "⚔️",
+      "description": "Attacked by Russia, Denmark–Norway and Saxony–Poland in 1700, teenage King Charles XII stunned Europe at Narva (1700) before his Russian campaign ended in disaster at Poltava (1709). After Charles XII’s death at Fredriksten (1718), the Treaty of Nystad (1721) ceded Ingria, Estonia and Livonia to Peter the Great, ending Sweden’s imperial era.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Northern War",
+          "url": "https://en.wikipedia.org/wiki/Great_Northern_War"
+        },
+        {
+          "title": "Wikipedia — Charles XII",
+          "url": "https://en.wikipedia.org/wiki/Charles_XII"
+        },
+        {
+          "title": "Wikipedia — Treaty of Nystad",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Nystad"
+        }
       ]
     },
     {
@@ -154,6 +624,112 @@
           "name": "Bernadotte Dynasty & Industrialisation",
           "start": 1818,
           "end": 1900
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Age of Liberty",
+          "url": "https://en.wikipedia.org/wiki/Age_of_Liberty"
+        },
+        {
+          "title": "Wikipedia — Gustav III",
+          "url": "https://en.wikipedia.org/wiki/Gustav_III"
+        },
+        {
+          "title": "Wikipedia — Charles XIV John",
+          "url": "https://en.wikipedia.org/wiki/Charles_XIV_John"
+        }
+      ]
+    },
+    {
+      "id": "se-age-of-liberty-press",
+      "name": "Age of Liberty & 1766 Freedom of the Press Act",
+      "start": 1719,
+      "end": 1772,
+      "region": "modern",
+      "icon": "📰",
+      "description": "Following Charles XII’s death, the four-estate Riksdag stripped the monarchy of absolutism during the Age of Liberty (Frihetstiden), contested by the Hat and Cap parliamentary factions. In December 1766 Sweden enacted the world’s first constitutional Freedom of the Press Act (Tryckfrihetsförordningen), abolishing censorship and opening public records, before Gustav III’s 1772 coup.",
+      "sources": [
+        {
+          "title": "Wikipedia — Age of Liberty",
+          "url": "https://en.wikipedia.org/wiki/Age_of_Liberty"
+        },
+        {
+          "title": "Wikipedia — Freedom of the Press Act of 1766",
+          "url": "https://en.wikipedia.org/wiki/Freedom_of_the_Press_Act_of_1766"
+        },
+        {
+          "title": "Wikipedia — Riksdag of the Estates",
+          "url": "https://en.wikipedia.org/wiki/Riksdag_of_the_Estates"
+        }
+      ]
+    },
+    {
+      "id": "se-linnaeus-science",
+      "name": "Linnaeus & the Royal Swedish Academy of Sciences",
+      "start": 1735,
+      "end": 1778,
+      "region": "modern",
+      "icon": "🌿",
+      "description": "Botanist Carl Linnaeus published Systema Naturae (1735), introducing modern binomial nomenclature, and co-founded the Royal Swedish Academy of Sciences in 1739 alongside Anders Celsius and Jonas Alströmer. Sweden’s eighteenth-century scientific flowering also produced chemist Carl Wilhelm Scheele and astronomer Anders Celsius.",
+      "sources": [
+        {
+          "title": "Wikipedia — Carl Linnaeus",
+          "url": "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+        },
+        {
+          "title": "Wikipedia — Royal Swedish Academy of Sciences",
+          "url": "https://en.wikipedia.org/wiki/Royal_Swedish_Academy_of_Sciences"
+        },
+        {
+          "title": "Wikipedia — Anders Celsius",
+          "url": "https://en.wikipedia.org/wiki/Anders_Celsius"
+        }
+      ]
+    },
+    {
+      "id": "se-finnish-war-1809",
+      "name": "Finnish War, 1809 Constitution & Bernadotte",
+      "start": 1808,
+      "end": 1814,
+      "region": "modern",
+      "icon": "⚖️",
+      "description": "In the Finnish War (1808–09) Russia conquered Finland — part of the Swedish realm for six centuries — triggering the deposition of Gustav IV Adolf and the 1809 Instrument of Government, which separated executive, legislative and judicial powers. In 1810 the Riksdag elected French Marshal Jean-Baptiste Bernadotte crown prince; in 1814 Sweden entered a personal union with Norway (until 1905), inaugurating over two centuries of peace.",
+      "sources": [
+        {
+          "title": "Wikipedia — Finnish War",
+          "url": "https://en.wikipedia.org/wiki/Finnish_War"
+        },
+        {
+          "title": "Wikipedia — Instrument of Government (1809)",
+          "url": "https://en.wikipedia.org/wiki/Instrument_of_Government_(1809)"
+        },
+        {
+          "title": "Wikipedia — Union between Sweden and Norway",
+          "url": "https://en.wikipedia.org/wiki/Union_between_Sweden_and_Norway"
+        }
+      ]
+    },
+    {
+      "id": "se-saltsjobaden-folkhem",
+      "name": "Industrialisation, Suffrage & Saltsjöbaden (1938)",
+      "start": 1870,
+      "end": 1938,
+      "region": "welfare",
+      "icon": "🏭",
+      "description": "Rapid late-nineteenth-century industrialisation (timber, iron ore, ball bearings, telephones and dynamite — funding the Nobel Prizes from 1901) transformed an agrarian country that saw over a million citizens emigrate to North America. Universal suffrage took effect in 1921, and the 1938 Saltsjöbaden Agreement between unions and employers anchored Sweden’s consensus labour market and Folkhemmet welfare state.",
+      "sources": [
+        {
+          "title": "Wikipedia — Saltsjöbaden Agreement",
+          "url": "https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement"
+        },
+        {
+          "title": "Wikipedia — Swedish emigration to the United States",
+          "url": "https://en.wikipedia.org/wiki/Swedish_emigration_to_the_United_States"
+        },
+        {
+          "title": "Wikipedia — Nobel Prize",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize"
         }
       ]
     },
@@ -181,6 +757,20 @@
           "start": 1939,
           "end": 1945
         }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Sweden during World War I",
+          "url": "https://en.wikipedia.org/wiki/Sweden_during_World_War_I"
+        },
+        {
+          "title": "Wikipedia — Sweden during World War II",
+          "url": "https://en.wikipedia.org/wiki/Sweden_during_World_War_II"
+        },
+        {
+          "title": "Wikipedia — Raoul Wallenberg",
+          "url": "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
+        }
       ]
     },
     {
@@ -206,6 +796,43 @@
           "name": "EU Membership & NATO",
           "start": 1995,
           "end": 2025
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Folkhemmet",
+          "url": "https://en.wikipedia.org/wiki/Folkhemmet"
+        },
+        {
+          "title": "Wikipedia — Nordic model",
+          "url": "https://en.wikipedia.org/wiki/Nordic_model"
+        },
+        {
+          "title": "Wikipedia — Sweden–NATO relations",
+          "url": "https://en.wikipedia.org/wiki/Sweden%E2%80%93NATO_relations"
+        }
+      ]
+    },
+    {
+      "id": "se-eu-nato-modern",
+      "name": "EU Membership & 2024 NATO Accession",
+      "start": 1995,
+      "end": 2025,
+      "region": "welfare",
+      "icon": "🌐",
+      "description": "Sweden joined the European Union in 1995 while retaining the krona after a 2003 referendum, and built an export-driven high-tech and green-industry economy. Following Russia’s 2022 full-scale invasion of Ukraine, Sweden ended more than two centuries of military non-alignment and formally became NATO’s 32nd member on 7 March 2024.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sweden in the European Union",
+          "url": "https://en.wikipedia.org/wiki/Sweden_in_the_European_Union"
+        },
+        {
+          "title": "Wikipedia — Accession of Sweden to NATO",
+          "url": "https://en.wikipedia.org/wiki/Accession_of_Sweden_to_NATO"
+        },
+        {
+          "title": "Wikipedia — Economy of Sweden",
+          "url": "https://en.wikipedia.org/wiki/Economy_of_Sweden"
         }
       ]
     }

@@ -78,6 +78,7 @@ import { ethiopiaPolities, ethiopiaShapeFixes } from '../src/globe-pack-ethiopia
 import { nigeriaPolities, nigeriaShapeFixes } from '../src/globe-pack-nigeria.js';
 import { polandPolities, polandShapeFixes } from '../src/globe-pack-poland.js';
 import { russiaPolities, russiaShapeFixes } from '../src/globe-pack-russia.js';
+import { swedenPolities, swedenShapeFixes } from '../src/globe-pack-sweden.js';
 import { MERGE_STATS } from '../src/globe-med-pieces.js';
 import { getActiveOverlaysAtYear, getOverlayPolygonFeatures, spatialEntities, resolveRegionRing } from '../src/globe-overlays.js';
 import { civilisations } from '../src/civilisations.js';
@@ -4740,6 +4741,90 @@ const PACKS = [
       planar: true,
       with: ['kievan-rus', 'kimek-kipchak', 'ottoman-empire', 'kazakh-khanate-early', 'nogai-horde', 'qing-china', 'mongol-empire', 'russian-empire',
         'kingdom-of-poland', 'old-prussians', 'duchy-of-pomerania', 'duchy-of-pomerelia', 'silesian-duchies', 'duchy-of-masovia', 'red-ruthenia', 'grand-duchy-of-lithuania', 'teutonic-order', 'margraviate-of-brandenburg', 'swedish-pomerania', 'duchy-of-prussia', 'kingdom-of-prussia', 'habsburg-galicia', 'duchy-of-warsaw', 'bialystok-oblast'],
+    },
+  },
+  {
+    // Day 114 — Sweden: 9 pre-1815 polities on 24 Natural Earth county pieces (three straight-line splits:
+    // Bohuslän off Västra Götaland, and Bothnian coast vs inland Lapland in Västerbotten and Norrbotten).
+    // The Viking-age Scandinavia ring is notched off the pieces; pack stops by 1813.
+    country: 'sweden',
+    polities: swedenPolities,
+    fixes: swedenShapeFixes,
+    redrawn: {},
+    trimmed: ['viking-age'],
+    dropped: [],
+    fineLand: true,
+    capitals: [
+      ['svear-realm', 600, 17.63, 59.90, 'Gamla Uppsala'],
+      ['svear-realm', 800, 17.55, 59.33, 'Birka'],
+      ['gotar-lands', 600, 13.44, 58.39, 'Skara'],
+      ['gotar-lands', 800, 15.62, 58.41, 'Linköping'],
+      ['gotland-gutes', 1150, 18.29, 57.64, 'Visby'],
+      ['jamtland-republic', 1050, 14.64, 63.18, 'Frösön (Storsjön)'],
+      ['sapmi-north', 600, 17.94, 62.63, 'Härnösand coast'],
+      ['sapmi-north', 1323, 18.68, 64.60, 'Lycksele (inland Lapland)'],
+      ['denmark-skaneland', 1104, 13.19, 55.70, 'Lund'],
+      ['denmark-skaneland', 800, 12.86, 56.67, 'Halmstad'],
+      ['denmark-union-skaneland', 1361, 13.00, 55.60, 'Malmö'],
+      ['denmark-union-skaneland', 1361, 18.29, 57.64, 'Visby (Danish Gotland)'],
+      ['denmark-union-skaneland', 1645, 13.19, 55.70, 'Lund'],
+      ['norway-jamtland-bohuslan', 872, 11.94, 58.35, 'Uddevalla (Bohuslän)'],
+      ['norway-jamtland-bohuslan', 1178, 14.64, 63.18, 'Frösön (Jämtland)'],
+      ['kingdom-of-sweden', 995, 17.72, 59.62, 'Sigtuna'],
+      ['kingdom-of-sweden', 1250, 18.07, 59.33, 'Stockholm'],
+      ['kingdom-of-sweden', 1332, 13.19, 55.70, 'Lund (Magnus Eriksson)'],
+      ['kingdom-of-sweden', 1607, 18.68, 64.60, 'Lycksele (Lapland parishes)'],
+      ['kingdom-of-sweden', 1645, 18.29, 57.64, 'Visby (Brömsebro)'],
+      ['kingdom-of-sweden', 1645, 14.64, 63.18, 'Frösön (Brömsebro)'],
+      ['kingdom-of-sweden', 1658, 13.19, 55.70, 'Lund (Roskilde)'],
+      ['kingdom-of-sweden', 1658, 11.94, 58.35, 'Uddevalla (Roskilde)'],
+      ['kingdom-of-sweden', 1813, 18.07, 59.33, 'Stockholm'],
+    ],
+    on: {
+      850: ['svear-realm', 'gotar-lands', 'gotland-gutes', 'jamtland-republic', 'sapmi-north', 'denmark-skaneland'],
+      1050: ['kingdom-of-sweden', 'gotland-gutes', 'jamtland-republic', 'sapmi-north', 'denmark-skaneland', 'norway-jamtland-bohuslan'],
+      1250: ['kingdom-of-sweden', 'gotland-gutes', 'sapmi-north', 'denmark-skaneland', 'norway-jamtland-bohuslan'],
+      1340: ['kingdom-of-sweden', 'gotland-gutes', 'sapmi-north', 'norway-jamtland-bohuslan'],
+      1500: ['kingdom-of-sweden', 'sapmi-north', 'denmark-union-skaneland', 'norway-jamtland-bohuslan'],
+      1650: ['kingdom-of-sweden', 'denmark-union-skaneland', 'norway-jamtland-bohuslan'],
+      1750: ['kingdom-of-sweden'],
+      1810: ['kingdom-of-sweden'],
+    },
+    gone: {
+      550: swedenPolities.map((e) => e.id),
+      996: ['svear-realm', 'gotar-lands'],
+      1179: ['jamtland-republic'],
+      1333: ['denmark-skaneland'],
+      1362: ['gotland-gutes'],
+      1608: ['sapmi-north'],
+      1659: ['denmark-union-skaneland', 'norway-jamtland-bohuslan'],
+      1815: swedenPolities.map((e) => e.id),
+    },
+    absent: [
+      ['denmark-union-skaneland', 1650, 'gotland'],
+      ['norway-jamtland-bohuslan', 1650, 'jamtland'],
+    ],
+    present: [
+      ['denmark-union-skaneland', 1400, 'gotland'],
+      ['kingdom-of-sweden', 1650, 'gotland'],
+      ['kingdom-of-sweden', 1800, 'gotland'],
+    ],
+    notOver: [
+      ['viking-age', 800, 18.07, 59.33, 'Stockholm (Svear Realm)'],
+      ['viking-age', 900, 18.29, 57.64, 'Visby (Gotland)'],
+      ['viking-age', 1000, 17.72, 59.62, 'Sigtuna (Kingdom of Sweden)'],
+      ['viking-age', 1060, 13.19, 55.70, 'Lund (Danish Skåneland)'],
+      ['denmark-union-skaneland', 1650, 12.86, 56.67, 'Halmstad (Swedish after Brömsebro)'],
+      ['norway-jamtland-bohuslan', 1650, 14.64, 63.18, 'Frösön (Swedish after Brömsebro)'],
+    ],
+    noOverlap: {
+      from: 600,
+      to: 1813,
+      box: [10.5, 55.0, 24.5, 69.5],
+      planar: true,
+      with: ['viking-age', 'swedish-pomerania'],
+      // Fade-out remnants (12% size) in the 1645 Treaty of Brömsebro hand-over year.
+      remnants: [[1645, 'denmark-union-skaneland', 'gotland'], [1645, 'norway-jamtland-bohuslan', 'jamtland']],
     },
   },
 ];

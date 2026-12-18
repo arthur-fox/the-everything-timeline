@@ -1582,6 +1582,29 @@ export const CITIES = [
   C('natchez', 31.56, -91.4, 4, 1716, null, 'Natchez'),
   C('cahokia-city', 38.66, -90.06, 4, 1000, 1400, 'Cahokia'),
   C('kaskaskia', 37.92, -89.84, 4, 1703, null, 'Kaskaskia'),
+
+  // Day 114 — Sweden globe refinement cities
+  C('birka', 59.33, 17.55, 3, 750, 975, 'Birka'),
+  C('sigtuna', 59.62, 17.72, 3, 980, null, 'Sigtuna'),
+  C('skara', 58.39, 13.44, 3, 988, null, 'Skara'),
+  C('lund', 55.70, 13.19, 3, 990, null, 'Lund'),
+  C('visby', 57.64, 18.29, 3, 900, null, 'Visby', { island: true }),
+  C('vasteras', 59.61, 16.55, 3, 990, null, 'Västerås'),
+  C('kalmar', 56.66, 16.36, 3, 1100, null, 'Kalmar'),
+  C('linkoping', 58.41, 15.62, 3, 1120, null, 'Linköping'),
+  C('orebro', 59.27, 15.21, 3, 1200, null, 'Örebro'),
+  C('malmo', 55.60, 13.00, 3, 1250, null, 'Malmö'),
+  C('halmstad', 56.67, 12.86, 4, 1307, null, 'Halmstad'),
+  C('gavle', 60.67, 17.14, 4, 1446, null, 'Gävle'),
+  C('uddevalla', 58.35, 11.94, 4, 1498, null, 'Uddevalla'),
+  C('harnosand', 62.63, 17.94, 4, 1585, null, 'Härnösand'),
+  C('lycksele', 64.60, 18.68, 4, 1607, null, 'Lycksele'),
+  C('gothenburg', 57.71, 11.97, 2, 1621, null, 'Gothenburg'),
+  C('lulea', 65.58, 22.15, 4, 1621, null, 'Luleå'),
+  C('umea', 63.83, 20.26, 4, 1622, null, 'Umeå'),
+  C('falun', 60.61, 15.63, 4, 1641, null, 'Falun'),
+  C('karlskrona', 56.16, 15.59, 4, 1680, null, 'Karlskrona'),
+  C('ostersund', 63.18, 14.64, 4, 1786, null, 'Östersund'),
 ];
 
 

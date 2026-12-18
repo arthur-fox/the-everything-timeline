@@ -3262,6 +3262,32 @@ export const EVENT_PINS = [
   P('country:australia:au-blue-mountains', 1813, -33.73, 150.31, 'Blue Mountains', 'Blaxland party crosses'),
   P('country:australia:convict-colonial', 1788, -29.04, 167.95, 'Norfolk Island', 'Norfolk Island convict station', { island: true }),
   P('country:australia:aboriginal-history', -5000, -25.34, 131.03, 'Uluru', 'Anangu Country'),
+
+  // Day 114 — Sweden globe refinement pins
+  P('country:sweden:se-vendel-uppsala', 600, 59.90, 17.63, 'Gamla Uppsala', 'Royal mounds of Gamla Uppsala'),
+  P('country:sweden:se-birka-trade', 829, 59.33, 17.55, 'Birka', 'Ansgar preaches at Birka'),
+  P('country:sweden:se-olof-skotkonung', 995, 59.62, 17.72, 'Sigtuna', 'Olof Skötkonung mints coins'),
+  P('country:sweden:se-olof-skotkonung', 1008, 58.53, 13.38, 'Husaby', 'Baptism of Olof Skötkonung'),
+  P('country:sweden:se-jamtamot-froson', 1050, 63.18, 14.64, 'Frösön', 'Frösö Runestone raised'),
+  P('country:sweden:se-skaneland-lund', 1104, 55.70, 13.19, 'Lund', 'Archdiocese of Lund founded'),
+  P('country:sweden:se-visby-hanseatic', 1161, 57.64, 18.29, 'Visby', 'Artlenburg Privilege for Visby', { island: true }),
+  P('country:sweden:se-jamtamot-froson', 1178, 63.18, 14.64, 'Storsjön', 'King Sverre annexes Jämtland'),
+  P('country:sweden:se-birger-jarl-stockholm', 1252, 59.33, 18.07, 'Stockholm', 'Birger Jarl founds Stockholm'),
+  P('country:sweden:se-magnus-eriksson', 1332, 55.70, 13.19, 'Skåne', 'Magnus Eriksson buys Skåneland'),
+  P('country:sweden:se-valdemar-visby', 1361, 57.64, 18.29, 'Visby', 'Battle of Visby', { island: true }),
+  P('country:sweden:se-kalmar-union', 1397, 56.66, 16.36, 'Kalmar', 'Kalmar Union crowned'),
+  P('country:sweden:se-kalmar-union', 1471, 59.33, 18.07, 'Brunkeberg', 'Battle of Brunkeberg'),
+  P('country:sweden:se-uppsala-university', 1477, 59.86, 17.64, 'Uppsala', 'Uppsala University founded'),
+  P('country:sweden:se-gustav-vasa', 1520, 59.33, 18.07, 'Stockholm', 'Stockholm Bloodbath'),
+  P('country:sweden:se-gustav-vasa', 1523, 59.38, 17.03, 'Strängnäs', 'Gustav Vasa elected king'),
+  P('country:sweden:se-gustav-vasa', 1527, 59.61, 16.55, 'Västerås', 'Riksdag of Västerås Reformation'),
+  P('country:sweden:se-lapland-parishes', 1607, 64.60, 18.68, 'Lycksele', 'Charles IX Lapland parishes'),
+  P('country:sweden:se-lapland-parishes', 1621, 57.71, 11.97, 'Gothenburg', 'Gothenburg chartered'),
+  P('country:sweden:se-treaty-bromsebro', 1645, 56.30, 16.03, 'Brömsebro', 'Second Treaty of Brömsebro'),
+  P('country:sweden:se-treaty-roskilde', 1658, 55.60, 13.00, 'Skåne', 'Treaty of Roskilde borders'),
+  P('country:sweden:se-linnaeus-science', 1739, 59.33, 18.07, 'Stockholm', 'Royal Swedish Academy founded'),
+  P('country:sweden:se-age-of-liberty-press', 1766, 59.33, 18.07, 'Stockholm', 'Freedom of the Press Act'),
+  P('country:sweden:se-saltsjobaden-folkhem', 1938, 59.28, 18.30, 'Saltsjöbaden', 'Saltsjöbaden Agreement'),
 ];
 
 

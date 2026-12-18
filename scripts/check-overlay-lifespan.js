@@ -50,6 +50,7 @@ import { ethiopiaPolities } from '../src/globe-pack-ethiopia.js';
 import { nigeriaPolities } from '../src/globe-pack-nigeria.js';
 import { polandPolities } from '../src/globe-pack-poland.js';
 import { russiaPolities } from '../src/globe-pack-russia.js';
+import { swedenPolities } from '../src/globe-pack-sweden.js';
 import {
   lerpRings,
   MORPH_RING_SAMPLES,
@@ -693,6 +694,9 @@ assert(idsAt(-500).size >= 3, `−500 still has ≥3 overlays (got ${idsAt(-500)
   // Day 113: Russia — Rus’ principalities, Novgorod, the Golden Horde, Moscow from 1283 to 1813, the khanates; off at 1815.
   assert(gIn('rus-principalities', 862, 1237) && gIn('novgorod-republic', 988, 1477) && gIn('golden-horde', 1240, 1501) && gIn('grand-duchy-of-moscow', 1283, 1813) && gIn('kazan-khanate', 1438, 1551), 'Rus’ 862–1237, Novgorod 988–1477, Golden Horde 1240–1501, Moscow 1283–1813, Kazan');
   assert(gIn('sibir-khanate', 1490, 1585) && gIn('swedish-ingria', 1617, 1720) && gIn('prussia-konigsberg', 1255, 1813) && russiaPolities.every((e) => !idsAt(1815).has(e.id)), 'Sibir, Swedish Ingria, East Prussia; Russia pack off at the 1815 nations hand-off');
+  // Day 114: Sweden — Svear Realm, Götar Lands, Gutnish Commonwealth, Jämtland, Sápmi, Danish Skåneland, Norway (Bohuslän & Jämtland), Kingdom of Sweden; off at 1815.
+  assert(gIn('svear-realm', 600, 994) && gIn('gotar-lands', 600, 994) && gIn('gotland-gutes', 600, 1360) && gIn('jamtland-republic', 800, 1177) && gIn('sapmi-north', 600, 1606), 'Svear, Götar, Gotland, Jämtland, Sápmi');
+  assert(gIn('denmark-skaneland', 800, 1331) && gIn('denmark-union-skaneland', 1360, 1657) && gIn('norway-jamtland-bohuslan', 872, 1657) && gIn('kingdom-of-sweden', 995, 1813) && swedenPolities.every((e) => !idsAt(1815).has(e.id)), 'Danish Skåneland, Norway border provinces, Kingdom of Sweden 995–1813; Sweden pack off at the 1815 nations hand-off');
   {
     const over = (id, y, pt) => getOverlayPolygonFeatures(y).some((f) => f.entityId === id && geoContains(f, pt));
     const KAN = [8.52, 12.0], OYO = [4.15, 8.95];
