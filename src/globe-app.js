@@ -25,6 +25,7 @@ export {
   setGlobeLidarEnabled,
   getGlobeCameraAt,
   flyGlobeTo,
+  setOnGlobeUserInteract,
   prefetchGlobe,
   getGlobeLoadSteps,
   snapshotGlobeCanvas,
@@ -39,3 +40,4 @@ export {
   isNationActiveAtYear,
   nearestNationYear,
 } from './globe-nations.js';
+export { getTourStops } from './globe-tour.js';

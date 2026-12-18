@@ -54,6 +54,7 @@ import { initSupport } from './support.js';
 import { initShare } from './share.js';
 import { initMobileMenu } from './mobile-menu.js';
 import { initGlobeInfoToggle } from './globe-info-toggle.js';
+import { createGlobeTourController } from './globe-tour-ui.js';
 import { cradleHighlightSpec, CRADLE_TIMELINE_IDS } from './cradles.js';
 import { initCradlesPanel } from './cradles-ui.js';
 import { confidenceForEntity, confidenceForNationPeriod, CONFIDENCE_LABEL, CONFIDENCE_DRAWING } from './globe-confidence.js';
@@ -645,6 +646,28 @@ function syncDeepLinkUrl() {
   }
 }
 
+function getActiveTimelineYear() {
+  if (currentView === 'globe') return globeYear;
+  if (currentView === 'cosmic') {
+    if (selectedEvent && Number.isFinite(selectedEvent.year)) return Math.round(selectedEvent.year);
+    return Math.round(logToYear((viewStart + viewEnd) / 2));
+  }
+  const state = currentSwimState();
+  if (!state) return null;
+  if (state.selectedItem && Number.isFinite(state.selectedItem.start)) {
+    const s = state.selectedItem.start;
+    const e = Number.isFinite(state.selectedItem.end) ? state.selectedItem.end : s;
+    return Math.round((s + e) / 2);
+  }
+  if (currentView === 'cosmic-history') {
+    return Math.round(logToYear((state.viewStart + state.viewEnd) / 2));
+  }
+  if (Number.isFinite(state.viewStart) && Number.isFinite(state.viewEnd)) {
+    return Math.round((state.viewStart + state.viewEnd) / 2);
+  }
+  return null;
+}
+
 function centerTimelineOnYear(yearRaw) {
   const year = Number(yearRaw);
   if (!Number.isFinite(year)) return;
@@ -655,8 +678,9 @@ function centerTimelineOnYear(yearRaw) {
   }
 
   if (currentView === 'cosmic') {
-    const center = yearToLog(year);
-    // Focused window so a shared year is actually visible, not full cosmic span
+    const clamped = Math.max(MIN_YEAR, Math.min(MAX_YEAR, year));
+    const center = yearToLog(clamped);
+    // Focused window so a shared or synced year is actually visible, not full cosmic span
     const range = Math.max(LOG_RANGE * 0.08, 0.45);
     targetViewStart = center - range / 2;
     targetViewEnd = center + range / 2;
@@ -666,19 +690,23 @@ function centerTimelineOnYear(yearRaw) {
     const state = currentSwimState();
     if (!state) return;
     if (currentView === 'cosmic-history') {
-      const center = yearToLog(year);
+      const clamped = Math.max(MIN_YEAR, Math.min(MAX_YEAR, year));
+      const center = yearToLog(clamped);
       const range = 0.85;
       state.targetStart = center - range / 2;
       state.targetEnd = center + range / 2;
     } else {
+      const minY = state.defaults.minYear;
+      const maxY = state.defaults.maxYear;
+      const clamped = Math.max(minY, Math.min(maxY, year));
       // ~600y window (clamped) so year=117 lands in a readable historical slice
       const range = Math.min(
         Math.max(400, state.defaults.yearRange * 0.1),
         Math.max(600, state.defaults.yearRange * 0.2),
         state.defaults.yearRange
       );
-      state.targetStart = year - range / 2;
-      state.targetEnd = year + range / 2;
+      state.targetStart = clamped - range / 2;
+      state.targetEnd = clamped + range / 2;
     }
     state.viewStart = state.targetStart;
     state.viewEnd = state.targetEnd;
@@ -813,6 +841,8 @@ function activateViewForDeepLink(viewId, { clearSelection = true } = {}) {
   }
 }
 
+let arrivedViaGlobeDeepLink = false;
+
 function applyDeepLinkFromUrl() {
   const params = new URLSearchParams(location.search);
   const comparePair = parseComparePair(params.get('compare'));
@@ -833,6 +863,10 @@ function applyDeepLinkFromUrl() {
   const constellationsRaw = params.get('constellations');
   const lidarRaw = params.get('lidar');
   const cradlesRaw = params.get('cradles');
+  const atRaw = params.get('at');
+  if ((year != null && year !== '') || (atRaw != null && atRaw !== '') || (entityRaw != null && entityRaw !== '') || (id != null && id !== '') || (cradlesRaw != null && cradlesRaw !== '') || (fullscreenRaw != null && /^(0|off|false|no)$/i.test(fullscreenRaw.trim()))) {
+    arrivedViaGlobeDeepLink = true;
+  }
   if (cradlesRaw != null && cradlesRaw !== '') setCradlesOn(!/^(0|off|false|no|none)$/i.test(cradlesRaw.trim()), { syncUrl: false });
 
   if (!comparePair && !resolved && !id && (year == null || year === '') && (filtersRaw == null || filtersRaw === '') && (layerRaw == null || layerRaw === '') && (entityRaw == null || entityRaw === '') && (fullscreenRaw == null || fullscreenRaw === '') && (hideRaw == null || hideRaw === '') && (labelsRaw == null || labelsRaw === '') && (certaintyRaw == null || certaintyRaw === '') && (citiesRaw == null || citiesRaw === '') && (eventsRaw == null || eventsRaw === '') && (flowsRaw == null || flowsRaw === '') && (migrationsRaw == null || migrationsRaw === '') && (constellationsRaw == null || constellationsRaw === '') && (lidarRaw == null || lidarRaw === '')) {
@@ -2238,9 +2272,25 @@ function switchView(view) {
     exitCompareMode({ restoreView: false });
   }
 
+  const prevView = currentView;
+  const syncedYear = !_syncingFromUrl
+    ? (view === 'globe' && prevView !== 'globe'
+      ? getActiveTimelineYear()
+      : (view !== 'globe' && prevView === 'globe' ? globeYear : null))
+    : null;
+
+  if (view === 'globe' && prevView !== 'globe' && Number.isFinite(syncedYear)) {
+    setGlobeYear(syncedYear, { syncUrl: false });
+    ensureScrubWindowContains(globeYear);
+  }
+
   currentView = view;
   eraNav.style.display = view === 'cosmic' ? 'flex' : 'none';
   setGlobeModeActive(view === 'globe');
+
+  if (view !== 'globe' && prevView === 'globe' && Number.isFinite(syncedYear)) {
+    centerTimelineOnYear(syncedYear);
+  }
   updateActiveViewChrome();
 
   // Close detail panel on switch
@@ -2656,10 +2706,20 @@ function closeCountryPicker() {
 function selectCountry(countryId) {
   closeCountryPicker();
   if (compareMode) exitCompareMode({ restoreView: false });
-  getOrCreateCountryState(countryId);
+  const leavingGlobeYear = currentView === 'globe' && !_syncingFromUrl ? globeYear : null;
+  const existingState = swimStates[countryId];
+  getOrCreateCountryState(countryId, () => {
+    if (leavingGlobeYear != null && currentView === countryId) {
+      centerTimelineOnYear(leavingGlobeYear);
+      draw();
+    }
+  });
   currentView = countryId;
   eraNav.style.display = 'none';
   setGlobeModeActive(false); // Day 47: leaving the globe for a country timeline (switch or picker)
+  if (leavingGlobeYear != null && existingState) {
+    centerTimelineOnYear(leavingGlobeYear);
+  }
   updateActiveViewChrome();
   document.getElementById('event-detail').classList.add('hidden');
   tooltip.classList.remove('visible');
@@ -3460,12 +3520,18 @@ function setGlobeModeActive(active) {
     Promise.all([loadGlobeApp(), new Promise((r) => requestAnimationFrame(r))]).then(() => {
       if (!isGlobeView()) return;
       updateGlobeYearUI();
+      G.setOnGlobeUserInteract(() => {
+        if (globeTour) globeTour.handleUserCameraInteract();
+      });
       G.mountGlobe(host, {
         year: globeYear,
         onPolygonClick: (entityId) => {
           selectGlobeEntity(entityId, { syncUrl: true, openDetail: true });
         },
-      }).then(() => syncGlobeLoading()).catch((err) => {
+      }).then(() => {
+        syncGlobeLoading();
+        if (globeTour) globeTour.showWelcomeIfEligible({ skipForDeepLink: arrivedViaGlobeDeepLink });
+      }).catch((err) => {
         hideGlobeLoading({ immediate: true });
         console.error('Failed to mount Globe.gl:', err);
         if (host && !host.dataset.globeError) {
@@ -3484,6 +3550,10 @@ function setGlobeModeActive(active) {
       console.error('Failed to load the globe:', err);
     });
   } else {
+    if (globeTour) {
+      globeTour.stopTour({ syncUrl: false });
+      globeTour.hideWelcome(false);
+    }
     setGlobeFullscreen(false, { syncUrl: false });
     // Full dispose so switching views never leaks a WebGL context
     clearGlobeEntitySelection({ syncUrl: false, closeDetail: false });
@@ -4366,6 +4436,7 @@ function setGlobeYear(yearRaw, { syncUrl = true } = {}) {
       showGlobeNationDetail(G.getNationEntityById(selectedGlobeEntityId, year));
     }
   }
+  if (globeTour) globeTour.handleUserManualScrub();
   updateGlobeYearUI();
   if (syncUrl) syncDeepLinkUrl();
 }
@@ -4629,6 +4700,15 @@ window.addEventListener('resize', () => {
   if (filtersPanel && !filtersPanel.classList.contains('hidden')) positionFiltersPanel();
   if (bookmarksPanel && !bookmarksPanel.classList.contains('hidden')) positionBookmarksPanel();
 });
+var globeTour = createGlobeTourController({
+  getGlobeApp: loadGlobeApp,
+  isGlobeView,
+  setGlobeYear,
+  getGlobeYear: () => globeYear,
+  ensureYearInScrubWindow: ensureScrubWindowContains,
+  onSyncUrl: syncDeepLinkUrl,
+});
+
 applyDeepLinkFromUrl();
 updateFiltersUI();
 updateBookmarksUI();

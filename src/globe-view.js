@@ -449,7 +449,13 @@ let pendingAt = null;
  * @param {number} lng
  * @param {number} [altitude] globe radii
  */
-export function flyGlobeTo(lat, lng, altitude = 0.8) {
+let onUserInteractCb = null;
+
+export function setOnGlobeUserInteract(fn) {
+  onUserInteractCb = typeof fn === 'function' ? fn : null;
+}
+
+export function flyGlobeTo(lat, lng, altitude = 0.8, durationMs = 1200) {
   if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
   const minAlt = MIN_CAMERA_DISTANCE / 100 - 1;
   const at = { lat, lng, altitude: Math.max(minAlt, Math.min(4, Number(altitude) || 0.8)) };
@@ -460,7 +466,8 @@ export function flyGlobeTo(lat, lng, altitude = 0.8) {
   try {
     const controls = globe.controls();
     if (controls) controls.autoRotate = false;
-    globe.pointOfView(at, 1200);
+    const ms = Number.isFinite(durationMs) ? Math.max(0, durationMs) : 1200;
+    globe.pointOfView(at, ms);
   } catch (_) {
     // ignore
   }
@@ -491,6 +498,7 @@ let globe = null;
 let hostEl = null;
 let resizeObserver = null;
 let onControlsStart = null;
+let onHostInteract = null;
 let mounted = false;
 let currentPolygonYear = null;
 /** @type {string|null} */
@@ -1766,6 +1774,7 @@ export async function mountGlobe(container, opts = {}) {
 
     onControlsStart = () => {
       if (controls.autoRotate) controls.autoRotate = false;
+      if (onUserInteractCb) onUserInteractCb();
     };
     controls.addEventListener('start', onControlsStart);
   }
@@ -1782,6 +1791,16 @@ export async function mountGlobe(container, opts = {}) {
   } catch (_) {
     // ignore
   }
+
+  onHostInteract = () => {
+    try {
+      const pov = globe?.pointOfView?.();
+      if (pov && Number.isFinite(pov.lat)) globe.pointOfView(pov, 0);
+    } catch (_) { /* ignore */ }
+    if (onUserInteractCb) onUserInteractCb();
+  };
+  hostEl.addEventListener('pointerdown', onHostInteract, { passive: true });
+  hostEl.addEventListener('wheel', onHostInteract, { passive: true });
 
   if (typeof ResizeObserver !== 'undefined') {
     resizeObserver = new ResizeObserver(() => scheduleSizeToHost());
@@ -1923,6 +1942,11 @@ export function destroyGlobe() {
       // ignore
     }
     onControlsStart = null;
+    if (hostEl && onHostInteract) {
+      hostEl.removeEventListener('pointerdown', onHostInteract);
+      hostEl.removeEventListener('wheel', onHostInteract);
+    }
+    onHostInteract = null;
 
     try {
       globe.polygonsData([]);
