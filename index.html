@@ -48,8 +48,8 @@
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="./favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-  <script type="module" crossorigin src="/assets/index-C_3wQ2nG.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-rBpWQIMU.css">
+  <script type="module" crossorigin src="/assets/index-8OuWO96I.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BmipqQHw.css">
 </head>
 <body>
   <div id="app-loader" class="app-loader" role="status" aria-live="polite">
@@ -279,7 +279,7 @@
           <h2 class="globe-title">Globe mode</h2>
           <div class="globe-copy-intro">
             <p class="globe-lede">Timeline shows <em>what happened when</em>. Globe mode shows <em>where</em>.</p>
-            <p class="globe-note">A crisp edge is a state or empire; a soft glow is a people living roughly there, with no border because nobody drew one. Before 1815 every shape is approximate. From 1815 the hand-drawn empires give way to real state borders (Natural Earth, regrouped by year), with colonies and vassal states shown paler in their ruler's colour; before 1914, land outside any state is left to the peoples layer. Labels name each state as it was called that year (Prussia, Siam, Persia, Zaire …); more appear as you zoom in, with seas, mountain ranges and deserts close up. Cities carry the name they had in the slider year (Byzantium, Constantinople, Istanbul …) and appear as you zoom in; event pins mark timeline moments near that year where they happened. Tap a pin for its story.</p>
+            <p class="globe-note">A crisp edge is a state or empire; a soft glow is a people living roughly there, with no border because nobody drew one. Before 1815 every shape is approximate. States fill in as they took shape from the 1500s on; from 1815 every state has a detailed border (Natural Earth, regrouped by year), with colonies and vassal states shown paler in their ruler's colour; before 1914, land outside any state is left to the peoples layer. Labels name each state as it was called that year (Prussia, Siam, Persia, Zaire …); more appear as you zoom in, with seas, mountain ranges and deserts close up. Cities carry the name they had in the slider year (Byzantium, Constantinople, Istanbul …) and appear as you zoom in; event pins mark timeline moments near that year where they happened. Tap a pin for its story.</p>
           </div>
           <p class="globe-hint">Drag to rotate · Pinch to zoom · Tap a region for details</p>
           <p id="globe-year-caption" class="globe-year-caption" aria-live="polite"></p>
@@ -291,6 +291,11 @@
         </div>
       </div>
       <div class="globe-scrubber" role="group" aria-label="Globe year">
+        <!-- Shown once a visit, when the reader moves the year past 1815 (setGlobeYear) -->
+        <div id="globe-era-note" class="globe-era-note" role="status" hidden>
+          <p><strong>From 1815, borders come from detailed maps.</strong> Nations didn’t appear overnight. On this map, states claim about 23% of the world’s land in 1600, 45% in 1750, 76% in 1815 and 99% by 1900.</p>
+          <button type="button" id="globe-era-note-close" aria-label="Close">×</button>
+        </div>
         <div class="globe-year-row">
           <span class="globe-year-heading">Year</span>
           <span id="globe-year-label" class="globe-year-label">117 CE</span>
